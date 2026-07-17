@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "pocket-lamp",
+  "name": "Pocket Lamp",
+  "description": "A compact rechargeable table lamp with a weighted base, satin body, warm diffuser, and front dimmer control.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T04:53:21.273430+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/pocket-lamp/model_spec.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "pocket-lamp.glb",
+    "blend": "pocket-lamp.blend",
+    "sha256": "a1a20527c635728b07c4a8d5016fc1b6a39f3f2e4c1f680d749b8ae36e66f2ee",
+    "bytes": 289880
+  },
+  "geometry": {
+    "meshCount": 11,
+    "vertexCount": 5540,
+    "polygonCount": 5230,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.04500000178813934,
+        -0.04500000178813934,
+        0.0
+      ],
+      "max": [
+        0.04500000178813934,
+        0.04500000178813934,
+        0.2199999988079071
+      ],
+      "size": [
+        0.09000000357627869,
+        0.09000000357627869,
+        0.2199999988079071
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.09,
+      "depth": 0.09,
+      "height": 0.22
+    }
+  },
+  "metadata": {
+    "category": "lighting",
+    "tags": [
+      "lamp",
+      "portable",
+      "tabletop",
+      "everyday-object"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex parametric pipeline",
+    "license": "CC0-1.0",
+    "design_notes": "Designed for readable silhouette and low-complexity real-time rendering. All dimensions are in meters."
+  }
+}

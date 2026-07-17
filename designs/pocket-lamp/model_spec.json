@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "pocket-lamp",
+  "name": "Pocket Lamp",
+  "description": "A compact rechargeable table lamp with a weighted base, satin body, warm diffuser, and front dimmer control.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.09,
+    "depth": 0.09,
+    "height": 0.22
+  },
+  "metadata": {
+    "category": "lighting",
+    "tags": ["lamp", "portable", "tabletop", "everyday-object"],
+    "version": "1.0.0",
+    "designer": "Codex parametric pipeline",
+    "license": "CC0-1.0",
+    "design_notes": "Designed for readable silhouette and low-complexity real-time rendering. All dimensions are in meters."
+  },
+  "materials": {
+    "charcoal_metal": {
+      "base_color": [0.035, 0.045, 0.055, 1.0],
+      "metallic": 0.72,
+      "roughness": 0.24
+    },
+    "warm_diffuser": {
+      "base_color": [1.0, 0.64, 0.26, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.38,
+      "emission_color": [1.0, 0.34, 0.08, 1.0],
+      "emission_strength": 2.8
+    },
+    "rubber": {
+      "base_color": [0.012, 0.015, 0.018, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.76
+    },
+    "accent": {
+      "base_color": [0.92, 0.22, 0.055, 1.0],
+      "metallic": 0.18,
+      "roughness": 0.3
+    }
+  },
+  "parts": [
+    {
+      "name": "base_pad",
+      "primitive": "cylinder",
+      "dimensions": { "radius": 0.044, "depth": 0.006 },
+      "location": [0.0, 0.0, 0.003],
+      "material": "rubber",
+      "segments": 64,
+      "bevel": 0.001,
+      "bevel_segments": 2,
+      "smooth": true
+    },
+    {
+      "name": "weighted_base",
+      "primitive": "cylinder",
+      "dimensions": { "radius": 0.045, "depth": 0.016 },
+      "location": [0.0, 0.0, 0.014],
+      "material": "charcoal_metal",
+      "segments": 64,
+      "bevel": 0.002,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "base_detail_ring",
+      "primitive": "torus",
+      "dimensions": { "major_radius": 0.039, "minor_radius": 0.0025 },
+      "location": [0.0, 0.0, 0.021],
+      "material": "accent",
+      "segments": 64,
+      "minor_segments": 12,
+      "smooth": true
+    },
+    {
+      "name": "battery_body",
+      "primitive": "cylinder",
+      "dimensions": { "radius": 0.032, "depth": 0.118 },
+      "location": [0.0, 0.0, 0.079],
+      "material": "charcoal_metal",
+      "segments": 64,
+      "bevel": 0.002,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "dimmer_switch",
+      "primitive": "box",
+      "dimensions": { "size": [0.014, 0.006, 0.024] },
+      "location": [0.0, -0.033, 0.082],
+      "material": "rubber",
+      "bevel": 0.002,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "status_light",
+      "primitive": "sphere",
+      "dimensions": { "radius": 0.0035 },
+      "location": [0.0, -0.036, 0.097],
+      "material": "accent",
+      "segments": 32,
+      "ring_count": 16,
+      "smooth": true
+    },
+    {
+      "name": "shoulder",
+      "primitive": "cone",
+      "dimensions": { "radius1": 0.034, "radius2": 0.026, "depth": 0.026 },
+      "location": [0.0, 0.0, 0.151],
+      "material": "charcoal_metal",
+      "segments": 64,
+      "bevel": 0.0015,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "diffuser_lower_ring",
+      "primitive": "torus",
+      "dimensions": { "major_radius": 0.027, "minor_radius": 0.002 },
+      "location": [0.0, 0.0, 0.165],
+      "material": "accent",
+      "segments": 64,
+      "minor_segments": 12,
+      "smooth": true
+    },
+    {
+      "name": "warm_diffuser",
+      "primitive": "cylinder",
+      "dimensions": { "radius": 0.028, "depth": 0.044 },
+      "location": [0.0, 0.0, 0.186],
+      "material": "warm_diffuser",
+      "segments": 64,
+      "bevel": 0.0015,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "top_cap",
+      "primitive": "cylinder",
+      "dimensions": { "radius": 0.031, "depth": 0.008 },
+      "location": [0.0, 0.0, 0.212],
+      "material": "charcoal_metal",
+      "segments": 64,
+      "bevel": 0.0015,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "power_button",
+      "primitive": "sphere",
+      "dimensions": { "radius": 0.004 },
+      "location": [0.0, 0.0, 0.216],
+      "material": "accent",
+      "segments": 32,
+      "ring_count": 16,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.003,
+    "bounds_relative_tolerance": 0.025
+  }
+}

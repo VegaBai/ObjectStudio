@@ -1,0 +1,35 @@
+{
+    "schemaVersion":  1,
+    "generatedAt":  "2026-07-17T04:53:23.2586262Z",
+    "models":  [
+                   {
+                       "id":  "pocket-lamp",
+                       "name":  "Pocket Lamp",
+                       "description":  "A compact rechargeable table lamp with a weighted base, satin body, warm diffuser, and front dimmer control.",
+                       "version":  "1.0.0",
+                       "revision":  "1.0.0",
+                       "url":  "/models/pocket-lamp.glb",
+                       "manifestUrl":  "/models/pocket-lamp.manifest.json",
+                       "validationUrl":  "/models/pocket-lamp.validation.json",
+                       "blueprintUrl":  "/models/pocket-lamp-blueprint.svg",
+                       "dimensions":  {
+                                          "width":  0.09,
+                                          "depth":  0.09,
+                                          "height":  0.22
+                                      },
+                       "metadata":  {
+                                        "category":  "lighting",
+                                        "tags":  [
+                                                     "lamp",
+                                                     "portable",
+                                                     "tabletop",
+                                                     "everyday-object"
+                                                 ],
+                                        "version":  "1.0.0",
+                                        "designer":  "Codex parametric pipeline",
+                                        "license":  "CC0-1.0",
+                                        "design_notes":  "Designed for readable silhouette and low-complexity real-time rendering. All dimensions are in meters."
+                                    }
+                   }
+               ]
+}

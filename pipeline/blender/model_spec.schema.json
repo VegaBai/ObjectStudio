@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.example/model_spec.schema.json",
+  "title": "Parametric Blender Model Specification",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "description",
+    "units",
+    "origin",
+    "dimensions",
+    "metadata",
+    "materials",
+    "parts"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "description": { "type": "string", "minLength": 1 },
+    "units": { "const": "meters" },
+    "origin": { "enum": ["ground_center", "center"] },
+    "dimensions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["width", "depth", "height"],
+      "properties": {
+        "width": { "type": "number", "exclusiveMinimum": 0 },
+        "depth": { "type": "number", "exclusiveMinimum": 0 },
+        "height": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["category", "tags", "version"],
+      "properties": {
+        "category": { "type": "string", "minLength": 1 },
+        "tags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "version": { "type": "string", "minLength": 1 },
+        "designer": { "type": "string" },
+        "license": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "materials": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "$ref": "#/$defs/material" }
+    },
+    "parts": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/part" }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bounds_tolerance_m": { "type": "number", "minimum": 0 },
+        "bounds_relative_tolerance": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    }
+  },
+  "$defs": {
+    "color": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 4,
+      "items": { "type": "number", "minimum": 0, "maximum": 1 }
+    },
+    "vector3": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": { "type": "number" }
+    },
+    "material": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["base_color", "metallic", "roughness"],
+      "properties": {
+        "base_color": { "$ref": "#/$defs/color" },
+        "metallic": { "type": "number", "minimum": 0, "maximum": 1 },
+        "roughness": { "type": "number", "minimum": 0, "maximum": 1 },
+        "emission_color": { "$ref": "#/$defs/color" },
+        "emission_strength": { "type": "number", "minimum": 0 }
+      }
+    },
+    "part": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "primitive", "location", "material"],
+      "properties": {
+        "name": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+        "primitive": { "enum": ["box", "cylinder", "cone", "sphere", "torus"] },
+        "location": { "$ref": "#/$defs/vector3" },
+        "rotation_deg": { "$ref": "#/$defs/vector3" },
+        "material": { "type": "string", "minLength": 1 },
+        "dimensions": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "size": { "$ref": "#/$defs/vector3" },
+            "radius": { "type": "number", "exclusiveMinimum": 0 },
+            "radius1": { "type": "number", "minimum": 0 },
+            "radius2": { "type": "number", "minimum": 0 },
+            "depth": { "type": "number", "exclusiveMinimum": 0 },
+            "major_radius": { "type": "number", "exclusiveMinimum": 0 },
+            "minor_radius": { "type": "number", "exclusiveMinimum": 0 }
+          }
+        },
+        "segments": { "type": "integer", "minimum": 8, "maximum": 256 },
+        "ring_count": { "type": "integer", "minimum": 4, "maximum": 128 },
+        "minor_segments": { "type": "integer", "minimum": 4, "maximum": 128 },
+        "bevel": { "type": "number", "minimum": 0 },
+        "bevel_segments": { "type": "integer", "minimum": 1, "maximum": 16 },
+        "smooth": { "type": "boolean" }
+      }
+    }
+  }
+}

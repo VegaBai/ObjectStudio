@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T04:53:23.104548+00:00",
+  "input": "web/public/models/pocket-lamp.glb",
+  "sourceSpec": "designs/pocket-lamp/model_spec.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 289880,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 12,
+    "meshCount": 11,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 11,
+    "vertexCount": 7696,
+    "polygonCount": 11044,
+    "materialCount": 4,
+    "materials": [
+      "accent",
+      "charcoal_metal",
+      "rubber",
+      "warm_diffuser"
+    ],
+    "bounds": {
+      "min": [
+        -0.04500000178813934,
+        -0.04500000178813934,
+        0.0
+      ],
+      "max": [
+        0.04500000178813934,
+        0.04500000178813934,
+        0.2199999988079071
+      ],
+      "size": [
+        0.09000000357627869,
+        0.09000000357627869,
+        0.2199999988079071
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.09,
+      "actual": 0.09000000357627869,
+      "tolerance": 0.003
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.09,
+      "actual": 0.09000000357627869,
+      "tolerance": 0.003
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.22,
+      "actual": 0.2199999988079071,
+      "tolerance": 0.0055000000000000005
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.003
+    }
+  ],
+  "errors": []
+}
