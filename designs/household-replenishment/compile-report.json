@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "household-replenishment",
+  "requestFile": "asset-shortage.private.json",
+  "count": 7,
+  "rooms": {
+    "bathroom": 4,
+    "bedroom": 1,
+    "decor-storage": 1,
+    "dining": 1
+  },
+  "compiledArchetypes": {
+    "cabinet": 2,
+    "chair": 1,
+    "sanitary": 3,
+    "shelf": 1
+  },
+  "outputs": [
+    "designs/household-replenishment/specs/replenished-bathroom-bathtub-01.json",
+    "designs/household-replenishment/specs/replenished-bathroom-toilet-01.json",
+    "designs/household-replenishment/specs/replenished-dining-dining-chair-01.json",
+    "designs/household-replenishment/specs/replenished-decor-storage-floating-shelf-01.json",
+    "designs/household-replenishment/specs/replenished-bathroom-vanity-cabinet-01.json",
+    "designs/household-replenishment/specs/replenished-bathroom-sink-basin-01.json",
+    "designs/household-replenishment/specs/replenished-bedroom-wardrobe-01.json"
+  ]
+}

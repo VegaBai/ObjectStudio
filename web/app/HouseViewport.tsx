@@ -14,7 +14,7 @@ import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { clone as cloneSkinned } from "three/examples/jsm/utils/SkeletonUtils.js";
 import { AutoCutawayController } from "./cameraOcclusion";
 import type { AssetRecord } from "./modelCatalog";
-import { inferRoomType } from "./floorPlan";
+import { inferRoomType, isPhysicalWall } from "./floorPlan";
 import type {
   DoorOpening,
   FloorLevel,
@@ -26,6 +26,7 @@ import type {
 } from "./floorPlan";
 
 export type ViewTransformMode = "translate" | "rotate" | "scale";
+export type HouseViewScope = "level" | "stacked";
 
 export type ViewFurnitureEntity = {
   id: string;
@@ -61,12 +62,13 @@ type HouseViewportProps = {
   assets: readonly AssetRecord[];
   selectedId: string | null;
   activeRoomId: string | null;
+  viewScope: HouseViewScope;
   transformMode: ViewTransformMode;
   presentationMode: boolean;
   autoCutaway: boolean;
   onSelect: (entityId: string | null) => void;
   onTransformEnd: (entityId: string, patch: FurnitureTransformPatch) => void;
-  onDoorVisit: (roomId: string) => void;
+  onDoorVisit: (roomId: string, levelId?: string) => void;
   onStatus: (message: string) => void;
 };
 
@@ -319,6 +321,7 @@ function createDoor(
   group.traverse((object) => Object.assign(object.userData, {
     interactionKind: "door",
     doorId: door.id,
+    levelId: level.id,
     targetRoomId,
     connects: door.connects,
     opensIntoRoomId: door.opensIntoRoomId,
@@ -493,7 +496,9 @@ function createLevelStructure(
     occluders.push(roof);
   }
 
-  for (const wall of level.walls) addWallWithOpenings(root, level, wall);
+  for (const wall of level.walls) {
+    if (isPhysicalWall(wall)) addWallWithOpenings(root, level, wall);
+  }
   root.traverse((object) => {
     if (object instanceof THREE.Mesh && object.userData.structureKind === "wall") {
       occluders.push(object);
@@ -562,6 +567,7 @@ export const HouseViewport = forwardRef<HouseViewportHandle, HouseViewportProps>
       assets,
       selectedId,
       activeRoomId,
+      viewScope,
       transformMode,
       presentationMode,
       autoCutaway,
@@ -620,14 +626,15 @@ export const HouseViewport = forwardRef<HouseViewportHandle, HouseViewportProps>
       },
       frameRoom: (roomId: string) => {
         const runtime = runtimeRef.current;
-        const room = runtime?.activeLevel?.rooms.find((candidate) => candidate.id === roomId);
-        if (!runtime || !room) return;
+        const roomLevel = plan.levels.find((level) => level.rooms.some((room) => room.id === roomId));
+        const room = roomLevel?.rooms.find((candidate) => candidate.id === roomId);
+        if (!runtime || !roomLevel || !room) return;
         const bounds = new THREE.Box3();
         for (const point of room.polygon) {
-          bounds.expandByPoint(new THREE.Vector3(point.x, runtime.activeLevel?.elevationMeters ?? 0, point.z));
+          bounds.expandByPoint(new THREE.Vector3(point.x, roomLevel.elevationMeters, point.z));
           bounds.expandByPoint(new THREE.Vector3(
             point.x,
-            (runtime.activeLevel?.elevationMeters ?? 0) + (runtime.activeLevel?.heightMeters ?? 2.7),
+            roomLevel.elevationMeters + roomLevel.heightMeters,
             point.z,
           ));
         }
@@ -797,7 +804,10 @@ export const HouseViewport = forwardRef<HouseViewportHandle, HouseViewportProps>
               const targetRoomId = connects.find((roomId) => roomId !== currentRoomId)
                 ?? (typeof object.userData.opensIntoRoomId === "string" ? object.userData.opensIntoRoomId : null)
                 ?? (typeof object.userData.targetRoomId === "string" ? object.userData.targetRoomId : null);
-              if (targetRoomId) return { kind: "door" as const, id: targetRoomId };
+              const doorLevelId = typeof object.userData.levelId === "string"
+                ? object.userData.levelId
+                : undefined;
+              if (targetRoomId) return { kind: "door" as const, id: targetRoomId, levelId: doorLevelId };
             }
             object = object.parent;
           }
@@ -819,7 +829,7 @@ export const HouseViewport = forwardRef<HouseViewportHandle, HouseViewportProps>
         if (distance > 5) return;
         const hit = resolveHit(event);
         if (hit?.kind === "door" && presentationRef.current) {
-          onDoorVisitRef.current(hit.id);
+          onDoorVisitRef.current(hit.id, hit.levelId);
           return;
         }
         if (hit?.kind === "entity") {
@@ -954,14 +964,24 @@ export const HouseViewport = forwardRef<HouseViewportHandle, HouseViewportProps>
       runtime.roomFloors.clear();
       runtime.occluders = [];
       runtime.activeLevel = level;
-      const built = createLevelStructure(level, activeRoomRef.current, true);
-      runtime.structureRoot.add(...built.root.children);
-      built.roomFloors.forEach((floor, roomId) => runtime.roomFloors.set(roomId, floor));
-      runtime.occluders = built.occluders;
+      const visibleLevels = viewScope === "stacked" ? plan.levels : [level];
+      for (const visibleLevel of visibleLevels) {
+        const built = createLevelStructure(
+          visibleLevel,
+          visibleLevel.id === level.id ? activeRoomRef.current : null,
+          visibleLevel.id === level.id,
+        );
+        runtime.structureRoot.add(...built.root.children);
+        built.roomFloors.forEach((floor, roomId) => runtime.roomFloors.set(roomId, floor));
+        runtime.occluders.push(...built.occluders);
+      }
       frameBounds(runtime, new THREE.Box3().setFromObject(runtime.structureRoot));
       runtime.cutaway?.update();
-      onStatusRef.current(`${level.name} · ${level.rooms.length} 个空间 · 米制模型已重建`);
-    }, [levelId, plan]);
+      const roomCount = visibleLevels.reduce((total, visibleLevel) => total + visibleLevel.rooms.length, 0);
+      onStatusRef.current(viewScope === "stacked"
+        ? `全屋叠层 · ${visibleLevels.length} 层 · ${roomCount} 个空间`
+        : `${level.name} · ${level.rooms.length} 个空间 · 米制模型已重建`);
+    }, [levelId, plan, viewScope]);
 
     useEffect(() => {
       const runtime = runtimeRef.current;
@@ -978,7 +998,9 @@ export const HouseViewport = forwardRef<HouseViewportHandle, HouseViewportProps>
       const runtime = runtimeRef.current;
       if (!runtime) return;
       let cancelled = false;
-      const visibleEntities = entities.filter((entity) => entity.levelId === levelId);
+      const visibleEntities = viewScope === "stacked"
+        ? entities
+        : entities.filter((entity) => entity.levelId === levelId);
       const liveIds = new Set(visibleEntities.map((entity) => entity.id));
       runtime.objects.forEach((object, id) => {
         if (liveIds.has(id)) return;
@@ -1032,7 +1054,7 @@ export const HouseViewport = forwardRef<HouseViewportHandle, HouseViewportProps>
       return () => {
         cancelled = true;
       };
-    }, [assets, entities, levelId]);
+    }, [assets, entities, levelId, viewScope]);
 
     useEffect(() => {
       const runtime = runtimeRef.current;

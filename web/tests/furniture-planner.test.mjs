@@ -66,6 +66,8 @@ function rectangleLevel({
   declaredType = "living-room",
   elevationMeters = 0,
   withOpenings = true,
+  width = 6,
+  depth = 5,
 } = {}) {
   const wallPrefix = `${id}-${roomId}`;
   return {
@@ -82,14 +84,14 @@ function rectangleLevel({
       id: roomId,
       label,
       declaredType,
-      polygon: [{ x: 0, z: 0 }, { x: 6, z: 0 }, { x: 6, z: 5 }, { x: 0, z: 5 }],
+      polygon: [{ x: 0, z: 0 }, { x: width, z: 0 }, { x: width, z: depth }, { x: 0, z: depth }],
       wallIds: [`${wallPrefix}-south`, `${wallPrefix}-east`, `${wallPrefix}-north`, `${wallPrefix}-west`],
     }],
     walls: [
-      { id: `${wallPrefix}-south`, start: { x: 0, z: 0 }, end: { x: 6, z: 0 }, thicknessMeters: 0.12 },
-      { id: `${wallPrefix}-east`, start: { x: 6, z: 0 }, end: { x: 6, z: 5 }, thicknessMeters: 0.12 },
-      { id: `${wallPrefix}-north`, start: { x: 6, z: 5 }, end: { x: 0, z: 5 }, thicknessMeters: 0.12 },
-      { id: `${wallPrefix}-west`, start: { x: 0, z: 5 }, end: { x: 0, z: 0 }, thicknessMeters: 0.12 },
+      { id: `${wallPrefix}-south`, start: { x: 0, z: 0 }, end: { x: width, z: 0 }, thicknessMeters: 0.12 },
+      { id: `${wallPrefix}-east`, start: { x: width, z: 0 }, end: { x: width, z: depth }, thicknessMeters: 0.12 },
+      { id: `${wallPrefix}-north`, start: { x: width, z: depth }, end: { x: 0, z: depth }, thicknessMeters: 0.12 },
+      { id: `${wallPrefix}-west`, start: { x: 0, z: depth }, end: { x: 0, z: 0 }, thicknessMeters: 0.12 },
     ],
     doors: withOpenings ? [{
       id: `${wallPrefix}-door`,
@@ -148,6 +150,20 @@ test("classifies semantic roles and placement from source archetype and tags", (
   assert.equal(inferFurniturePlacement(livingAssets[6]), "floor-overlay");
   assert.equal(inferFurniturePlacement(livingAssets[4]), "support");
   assert.equal(
+    inferFurnitureRole(asset("bathroom-toilet-paper-holder", { width: 0.18, depth: 0.12, height: 0.16 }, {
+      sourceArchetype: "fixture",
+      tags: ["wall", "bathroom"],
+    })),
+    "toilet-paper-holder",
+  );
+  assert.equal(
+    inferFurnitureRole(asset("bathroom-toilet", { width: 0.4, depth: 0.68, height: 0.76 }, {
+      sourceArchetype: "sanitary",
+      tags: ["floor", "bathroom"],
+    })),
+    "toilet",
+  );
+  assert.equal(
     inferFurniturePlacement(asset("bedroom-nightstand", { width: 0.48, depth: 0.42, height: 0.55 }, {
       sourceArchetype: "drawer-unit",
       tags: ["furniture", "bedside", "storage"],
@@ -196,6 +212,39 @@ test("keeps the 5 cm OBB gap and rejects door swing and passage obstructions", (
   const doorResult = validateLayout(plan, livingAssets, [inDoor]);
   assert.ok(doorResult.issues.some((issue) => issue.code === "door_swing_obstruction"));
   assert.ok(doorResult.issues.some((issue) => issue.code === "door_passage_obstruction"));
+});
+
+test("trusts a source-plan fixture anchor while still enforcing the real door swing", () => {
+  const level = rectangleLevel({
+    id: "fixture-door-level",
+    roomId: "fixture-bath",
+    label: "Bath",
+    declaredType: "bathroom",
+    width: 2,
+    depth: 2,
+  });
+  level.rooms[0].fixtures = [{ id: "drawn-toilet", type: "toilet", position: { x: 1.22, z: 0.82 } }];
+  const toilet = asset(
+    "bathroom-toilet",
+    { width: 0.18, depth: 0.18, height: 0.7 },
+    { room: "bathroom", sourceArchetype: "sanitary", tags: ["floor", "bathroom"] },
+  );
+  const fixtureEntity = entity({
+    id: "drawn-toilet-model",
+    levelId: level.id,
+    roomId: level.rooms[0].id,
+    assetId: toilet.id,
+    semanticRole: "toilet",
+    position: [1.22, 0, 0.82],
+  });
+  const anchored = validateLayout(planWithLevels([level]), [toilet], [fixtureEntity]);
+  assert.equal(anchored.issues.some((issue) => issue.code === "door_swing_obstruction"), false);
+  assert.equal(anchored.issues.some((issue) => issue.code === "door_passage_obstruction"), false);
+
+  const unanchoredLevel = structuredClone(level);
+  unanchoredLevel.rooms[0].fixtures = [];
+  const unanchored = validateLayout(planWithLevels([unanchoredLevel]), [toilet], [fixtureEntity]);
+  assert.equal(unanchored.issues.some((issue) => issue.code === "door_passage_obstruction"), true);
 });
 
 test("allows only furniture below the sill inside a window keep-clear zone", () => {
@@ -251,6 +300,174 @@ test("uses the plan's declared bathroom fixture instead of a higher-priority alt
   const layout = generateHouseLayout(planWithLevels([level]), assets, { seed: "fixture-aware", optionalDensity: 0 });
   assert.ok(layout.some((item) => item.semanticRole === "shower-enclosure"));
   assert.equal(layout.some((item) => item.semanticRole === "bathtub"), false);
+});
+
+test("adapts dining chairs to compact nooks while keeping four seats in a full dining room", () => {
+  const assets = [
+    asset("dining-dining-table", { width: 1.6, depth: 0.88, height: 0.76 }, {
+      room: "dining",
+      sourceArchetype: "table",
+      tags: ["furniture", "table"],
+    }),
+    asset("dining-dining-chair", { width: 0.48, depth: 0.52, height: 0.88 }, {
+      room: "dining",
+      sourceArchetype: "chair",
+      tags: ["furniture", "chair"],
+    }),
+  ];
+  const nook = rectangleLevel({
+    id: "nook-level",
+    roomId: "nook",
+    label: "Breakfast Nook",
+    declaredType: "dining",
+    withOpenings: false,
+    width: 2.21,
+    depth: 2.29,
+  });
+  const dining = rectangleLevel({
+    id: "dining-level",
+    roomId: "dining",
+    label: "Dining Room",
+    declaredType: "dining",
+    withOpenings: false,
+    width: 4,
+    depth: 3.2,
+  });
+
+  const nookLayout = generateHouseLayout(planWithLevels([nook]), assets, { seed: "compact-nook", optionalDensity: 0 });
+  const diningLayout = generateHouseLayout(planWithLevels([dining]), assets, { seed: "full-dining", optionalDensity: 0 });
+  assert.equal(nookLayout.filter((item) => item.semanticRole === "dining-chair").length, 2);
+  assert.equal(diningLayout.filter((item) => item.semanticRole === "dining-chair").length, 4);
+  assert.equal(
+    validateLayout(planWithLevels([nook]), assets, nookLayout).issues.some((issue) => issue.code === "missing_core_role"),
+    false,
+  );
+});
+
+test("treats declared half baths as fixture-complete without inventing a bathing unit", () => {
+  const level = rectangleLevel({
+    roomId: "bath-3",
+    label: "Bath 3",
+    declaredType: "bathroom",
+    withOpenings: false,
+    width: 1.4,
+    depth: 2.4,
+  });
+  level.rooms[0].fixtures = [
+    { id: "fixture-sink", type: "sink", position: { x: 0.25, z: 0.6 } },
+    { id: "fixture-toilet", type: "toilet", position: { x: 1, z: 1.8 } },
+  ];
+  const assets = [
+    asset("bathroom-toilet", { width: 0.4, depth: 0.68, height: 0.76 }, { sourceArchetype: "sanitary", tags: ["sanitary"] }),
+    asset("bathroom-vanity-cabinet", { width: 0.9, depth: 0.5, height: 0.82 }, { sourceArchetype: "cabinet", tags: ["furniture"] }),
+    asset("bathroom-sink-basin", { width: 0.58, depth: 0.45, height: 0.16 }, { sourceArchetype: "sanitary", tags: ["fixture"] }),
+    asset("bathroom-bathtub", { width: 1.7, depth: 0.75, height: 0.58 }, { sourceArchetype: "sanitary", tags: ["sanitary"] }),
+  ];
+  const plan = planWithLevels([level]);
+  const layout = generateHouseLayout(plan, assets, { seed: "half-bath", optionalDensity: 0 });
+
+  assert.ok(layout.some((item) => item.semanticRole === "vanity-cabinet"));
+  assert.ok(layout.some((item) => item.semanticRole === "sink-basin"));
+  assert.ok(layout.some((item) => item.semanticRole === "toilet"));
+  assert.equal(layout.some((item) => item.semanticRole === "bathtub"), false);
+  assert.equal(
+    validateLayout(plan, assets, layout).issues.some((issue) => issue.code === "missing_core_role"),
+    false,
+  );
+});
+
+test("places all declared fixtures in a compact full bathroom", () => {
+  const level = rectangleLevel({
+    roomId: "bath-2",
+    label: "Bath 2",
+    declaredType: "bathroom",
+    withOpenings: false,
+    width: 1.8,
+    depth: 2.5,
+  });
+  level.rooms[0].fixtures = [
+    { id: "fixture-tub", type: "bathtub", position: { x: 0.9, z: 0.4 } },
+    { id: "fixture-sink", type: "sink", position: { x: 0.25, z: 1.35 } },
+    { id: "fixture-toilet", type: "toilet", position: { x: 1.25, z: 1.75 } },
+  ];
+  const assets = [
+    asset("bathroom-toilet", { width: 0.4, depth: 0.68, height: 0.76 }, { sourceArchetype: "sanitary", tags: ["sanitary"] }),
+    asset("bathroom-vanity-cabinet", { width: 0.9, depth: 0.5, height: 0.82 }, { sourceArchetype: "cabinet", tags: ["furniture"] }),
+    asset("bathroom-sink-basin", { width: 0.58, depth: 0.45, height: 0.16 }, { sourceArchetype: "sanitary", tags: ["fixture"] }),
+    asset("bathroom-bathtub", { width: 1.7, depth: 0.75, height: 0.58 }, { sourceArchetype: "sanitary", tags: ["sanitary"] }),
+  ];
+  const plan = planWithLevels([level]);
+  const layout = generateHouseLayout(plan, assets, { seed: "compact-full-bath", optionalDensity: 0 });
+  const roles = new Set(layout.map((item) => item.semanticRole));
+
+  assert.deepEqual(roles, new Set(["bathtub", "vanity-cabinet", "sink-basin", "toilet"]));
+  assert.equal(
+    validateLayout(plan, assets, layout).issues.some((issue) => issue.code === "missing_core_role"),
+    false,
+  );
+});
+
+test("uses practical shelving instead of a display cabinet in a narrow pantry", () => {
+  const level = rectangleLevel({
+    roomId: "pantry",
+    label: "Pantry",
+    declaredType: "storage",
+    withOpenings: false,
+    width: 1.25,
+    depth: 2.3,
+  });
+  const assets = [
+    asset("decor-storage-display-cabinet", { width: 0.9, depth: 0.42, height: 1.75 }, { sourceArchetype: "cabinet" }),
+    asset("laundry-storage-shelf", { width: 0.9, depth: 0.38, height: 1.7 }, { sourceArchetype: "shelf" }),
+  ];
+  const plan = planWithLevels([level]);
+  const layout = generateHouseLayout(plan, assets, { seed: "narrow-pantry", optionalDensity: 0 });
+
+  assert.equal(layout.length, 1);
+  assert.equal(layout[0].semanticRole, "laundry-shelf");
+  assert.equal(
+    validateLayout(plan, assets, layout).issues.some((issue) => issue.code === "missing_core_role"),
+    false,
+  );
+});
+
+test("does not add a freestanding wardrobe when the plan declares a built-in closet", () => {
+  const level = rectangleLevel({
+    id: "closet-bedroom-level",
+    roomId: "closet-bedroom",
+    label: "Bedroom",
+    declaredType: "bedroom",
+    width: 3.2,
+    depth: 3.3,
+    withOpenings: false,
+  });
+  level.rooms[0].fixtures = [{ id: "built-in-closet", type: "closet", position: { x: 2.8, z: 2.9 } }];
+  const wardrobe = asset(
+    "bedroom-wardrobe",
+    { width: 1.5, depth: 0.62, height: 2.05 },
+    { room: "bedroom", sourceArchetype: "wardrobe", tags: ["furniture", "storage"] },
+  );
+  const layout = generateHouseLayout(planWithLevels([level]), [wardrobe], {
+    seed: "built-in-storage",
+    optionalDensity: 0,
+  });
+  assert.equal(layout.some((entity) => entity.semanticRole === "wardrobe"), false);
+  assert.equal(
+    validateLayout(planWithLevels([level]), [wardrobe], layout).issues.some(
+      (issue) => issue.code === "missing_core_role" && issue.semanticRole === "wardrobe",
+    ),
+    false,
+  );
+});
+
+test("reports a required semantic role even when the catalog has zero candidates", () => {
+  const result = validateLayout(planWithLevels(), [], []);
+  const missingSofa = result.issues.find(
+    (issue) => issue.code === "missing_core_role" && issue.semanticRole === "sofa",
+  );
+  assert.ok(missingSofa);
+  assert.deepEqual(missingSofa.candidateRoles, ["sofa"]);
+  assert.match(missingSofa.message, /no compatible asset/i);
 });
 
 test("rerolls preserve locks exactly and manual dimensions, model, scale and position", () => {
@@ -328,4 +545,30 @@ test("lays out the real household catalog on the metric two-level demo without g
     0,
     JSON.stringify(validation.issues, null, 2),
   );
+});
+
+test("falls back to a compact same-role model when the preferred catalog asset cannot fit", () => {
+  const level = rectangleLevel({
+    id: "compact-level",
+    roomId: "compact-living",
+    width: 1.45,
+    depth: 1.45,
+    withOpenings: false,
+  });
+  const standard = asset(
+    "living-room-sofa",
+    { width: 2, depth: 1, height: 0.82 },
+    { room: "living-room", sourceArchetype: "sofa", priority: 1 },
+  );
+  const compact = asset(
+    "replenished-living-room-sofa-01",
+    { width: 1, depth: 0.62, height: 0.76 },
+    { room: "living-room", sourceArchetype: "sofa", priority: 2 },
+  );
+  const layout = generateHouseLayout(planWithLevels([level]), [standard, compact], {
+    seed: "compact-fallback",
+    optionalDensity: 0,
+  });
+  const sofa = layout.find((entity) => entity.semanticRole === "sofa");
+  assert.equal(sofa?.assetId, compact.id);
 });

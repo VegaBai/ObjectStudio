@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "example-shortage",
+  "stylePreset": "household-200-cute-cozy",
+  "requests": [
+    {
+      "semanticRole": "vanity-cabinet",
+      "count": 1,
+      "maxDimensions": {
+        "width": 0.58,
+        "depth": 0.42,
+        "height": 0.82
+      }
+    },
+    {
+      "semanticRole": "dining-chair",
+      "count": 2,
+      "maxDimensions": {
+        "width": 0.44,
+        "depth": 0.46,
+        "height": 0.84
+      }
+    }
+  ]
+}

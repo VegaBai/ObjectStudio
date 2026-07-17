@@ -6,6 +6,9 @@ node_modules/
 # Local pipeline workspace (generated drafts, renders, and intermediate files)
 work/
 
+# Owner-only floor-plan bootstrap files. Public code falls back to the demo.
+web/public/private-plans/
+
 # Web build and tool caches
 .next/
 **/.next/

@@ -5,9 +5,11 @@ import {
   getWall,
   getWallOpeningSpan,
   inferRoomType,
+  isPhysicalWall,
   obbInsidePolygon,
   obbIntersects,
   pointInPolygon,
+  polygonArea,
   polygonCentroid,
   windowClearanceViolation,
   type DoorOpening,
@@ -101,6 +103,8 @@ export type LayoutIssue = {
   levelId?: string;
   roomId?: string;
   entityIds?: string[];
+  /** First role is the preferred asset-generation target; remaining roles are compatible fallbacks. */
+  candidateRoles?: string[];
   semanticRole?: string;
 };
 
@@ -138,6 +142,7 @@ type PlacementContext = {
 };
 
 const CARDINAL_ROTATIONS = [0, Math.PI / 2, Math.PI, -Math.PI / 2] as const;
+const COMPACT_DINING_AREA_SQUARE_METERS = 6.5;
 
 /** Core-first templates. Optional slots are deliberately sparse so small real rooms remain usable. */
 export const ROOM_FURNITURE_TEMPLATES: Readonly<Partial<Record<RoomType, readonly TemplateSlot[]>>> = {
@@ -237,7 +242,7 @@ export const ROOM_FURNITURE_TEMPLATES: Readonly<Partial<Record<RoomType, readonl
       key: "dining-chair",
       candidateRoles: ["dining-chair"],
       required: true,
-      count: 2,
+      count: 4,
       parentRoles: ["dining-table"],
     },
     { key: "sideboard", candidateRoles: ["sideboard"], required: false, chance: 0.55 },
@@ -251,7 +256,9 @@ export const ROOM_FURNITURE_TEMPLATES: Readonly<Partial<Record<RoomType, readonl
     },
   ],
   bathroom: [
-    { key: "toilet", candidateRoles: ["toilet"], required: true },
+    // Place the largest fixed fixture first. Tight real bathrooms are much
+    // easier to solve when the tub/shower claims its wall before small items.
+    { key: "bathing", candidateRoles: ["bathtub", "shower-enclosure"], required: true },
     { key: "vanity", candidateRoles: ["vanity-cabinet"], required: true },
     {
       key: "sink-basin",
@@ -268,7 +275,7 @@ export const ROOM_FURNITURE_TEMPLATES: Readonly<Partial<Record<RoomType, readonl
       placementKind: "wall",
       parentRoles: ["vanity-cabinet"],
     },
-    { key: "bathing", candidateRoles: ["bathtub", "shower-enclosure"], required: true },
+    { key: "toilet", candidateRoles: ["toilet"], required: true },
     { key: "bath-mat", candidateRoles: ["bath-mat"], required: false, chance: 0.72, placementKind: "floor-overlay" },
   ],
   laundry: [
@@ -304,6 +311,11 @@ export const ROOM_FURNITURE_TEMPLATES: Readonly<Partial<Record<RoomType, readonl
   ],
   utility: [
     { key: "utility-shelf", candidateRoles: ["laundry-shelf", "storage-shelf"], required: false, chance: 0.72 },
+  ],
+  garage: [
+    { key: "garage-shelf", candidateRoles: ["storage-shelf", "laundry-shelf"], required: true },
+    { key: "garage-trunk", candidateRoles: ["storage-trunk"], required: false, chance: 0.72 },
+    { key: "garage-cabinet", candidateRoles: ["display-cabinet", "filing-cabinet"], required: false, chance: 0.58 },
   ],
   hallway: [],
   balcony: [],
@@ -466,6 +478,8 @@ export function inferFurnitureRole(asset: AssetRecord): string {
     ["dining-dining-chair", "dining-chair"],
     ["dining-sideboard", "sideboard"],
     ["dining-pendant-light", "pendant-light"],
+    ["bathroom-toilet-paper-holder", "toilet-paper-holder"],
+    ["bathroom-toilet-brush", "toilet-brush"],
     ["bathroom-toilet", "toilet"],
     ["bathroom-vanity-cabinet", "vanity-cabinet"],
     ["bathroom-sink-basin", "sink-basin"],
@@ -681,6 +695,13 @@ function obstructsOpenings(entity: FurnitureEntity) {
   return entity.placementKind !== "floor-overlay" && entity.placementKind !== "ceiling" && entity.placementKind !== "support";
 }
 
+function followsDeclaredFixture(entity: FurnitureEntity, room: FloorPlanRoom) {
+  const declared = fixturePosition(room, entity.semanticRole);
+  return Boolean(
+    declared && Math.hypot(entity.position[0] - declared.x, entity.position[2] - declared.z) <= 0.075,
+  );
+}
+
 function placementIssues(entity: FurnitureEntity, context: PlacementContext): LayoutIssue[] {
   const issues: LayoutIssue[] = [];
   const asset = context.assetsById.get(entity.assetId);
@@ -706,6 +727,11 @@ function placementIssues(entity: FurnitureEntity, context: PlacementContext): La
   }
 
   if (obstructsOpenings(entity)) {
+    // A fixture printed on the source plan is part of the measured building,
+    // not loose furniture. Preserve its exact anchor when it clears the real
+    // door leaf; the generic 0.9 m rectangular approach zone is intentionally
+    // not allowed to override compact, architect-drawn bathroom arrangements.
+    const anchoredFixture = followsDeclaredFixture(entity, context.room);
     for (const door of relatedDoors(context.level, context.room.id)) {
       if (doorSwingIntersectsObb(context.level, door.id, obb, context.options.clearanceMeters)) {
         issues.push({
@@ -724,7 +750,7 @@ function placementIssues(entity: FurnitureEntity, context: PlacementContext): La
         context.options.doorPassageDepthMeters,
         context.options.clearanceMeters,
       );
-      if (passage && obbIntersects(passage, obb, context.options.clearanceMeters)) {
+      if (!anchoredFixture && passage && obbIntersects(passage, obb, context.options.clearanceMeters)) {
         issues.push({
           code: "door_passage_obstruction",
           severity: "error",
@@ -806,17 +832,22 @@ function placementCandidates(
 ): PlacementCandidate[] {
   const preferred: PlacementCandidate[] = [];
   if (preferences?.preferredPosition) {
-    preferred.push({
-      point: { x: preferences.preferredPosition[0], z: preferences.preferredPosition[2] },
-      rotation: preferences.preferredRotationY ?? 0,
-      kind: "preferred",
-    });
+    const preferredRotations = preferences.preferredRotationY === undefined
+      ? CARDINAL_ROTATIONS
+      : [preferences.preferredRotationY];
+    for (const rotation of preferredRotations) {
+      preferred.push({
+        point: { x: preferences.preferredPosition[0], z: preferences.preferredPosition[2] },
+        rotation,
+        kind: "preferred",
+      });
+    }
   }
 
   const wallCandidates: PlacementCandidate[] = [];
   for (const wallId of room.wallIds) {
     const wall = getWall(level, wallId);
-    if (!wall) continue;
+    if (!wall || !isPhysicalWall(wall)) continue;
     const dx = wall.end.x - wall.start.x;
     const dz = wall.end.z - wall.start.z;
     const length = Math.hypot(dx, dz);
@@ -886,7 +917,7 @@ function assetMatchesPreferences(asset: AssetRecord, preferences: FurniturePrefe
   return true;
 }
 
-function chooseAsset(
+function candidateAssets(
   assets: readonly AssetRecord[],
   roles: readonly string[],
   preferences: FurniturePreferences | undefined,
@@ -898,14 +929,16 @@ function chooseAsset(
   );
   if (preferences?.preferredAssetId) {
     const preferred = candidates.find((asset) => asset.id === preferences.preferredAssetId);
-    if (preferred) return preferred;
+    if (preferred) return [preferred];
   }
   candidates = random.shuffle(candidates).sort((a, b) => (a.priority ?? 99) - (b.priority ?? 99));
   if (avoidAssetId && candidates.length > 1) {
-    const alternate = candidates.find((candidate) => candidate.id !== avoidAssetId);
-    if (alternate) return alternate;
+    candidates = [
+      ...candidates.filter((candidate) => candidate.id !== avoidAssetId),
+      ...candidates.filter((candidate) => candidate.id === avoidAssetId),
+    ];
   }
-  return candidates[0];
+  return candidates;
 }
 
 function hashId(value: string) {
@@ -1151,7 +1184,49 @@ function placeNewEntity(
 
 function templateFor(level: FloorLevel, room: FloorPlanRoom) {
   const roomType = inferRoomType(level, room.id).type;
-  return { roomType, slots: ROOM_FURNITURE_TEMPLATES[roomType] ?? [] };
+  const baseSlots = ROOM_FURNITURE_TEMPLATES[roomType] ?? [];
+
+  if (roomType === "dining") {
+    const chairCount = polygonArea(room.polygon) <= COMPACT_DINING_AREA_SQUARE_METERS ? 2 : 4;
+    return {
+      roomType,
+      slots: baseSlots.map((slot) => slot.key === "dining-chair" ? { ...slot, count: chairCount } : slot),
+    };
+  }
+
+  if (roomType === "bathroom") {
+    const fixtures = new Set((room.fixtures ?? []).map((fixture) => fixture.type));
+    const hasDeclaredFixtures = fixtures.size > 0;
+    const hasDeclaredBathing = fixtures.has("bathtub") || fixtures.has("shower");
+    const label = normalizeText(room.label);
+    const labelledHalfBath = containsAny(label, ["half bath", "half-bath", "powder", "wc", "盥洗", "半卫"]);
+    return {
+      roomType,
+      slots: baseSlots.filter(
+        (slot) => slot.key !== "bathing" || hasDeclaredBathing || (!hasDeclaredFixtures && !labelledHalfBath),
+      ),
+    };
+  }
+
+  if ((roomType === "bedroom" || roomType === "kids-room") && room.fixtures?.some((fixture) => fixture.type === "closet")) {
+    return {
+      roomType,
+      slots: baseSlots.filter((slot) => slot.key !== "wardrobe" && slot.key !== "kids-wardrobe"),
+    };
+  }
+
+  if (roomType === "storage" && containsAny(normalizeText(room.label), ["pantry", "larder", "食品储藏", "食品儲藏"])) {
+    return {
+      roomType,
+      slots: [{
+        key: "pantry-shelf",
+        candidateRoles: ["storage-shelf", "laundry-shelf"],
+        required: true,
+      }],
+    };
+  }
+
+  return { roomType, slots: baseSlots };
 }
 
 function instantiateTemplateSlot(
@@ -1169,33 +1244,46 @@ function instantiateTemplateSlot(
   const preferredRole = existing?.semanticRole ?? slot.candidateRoles[0];
   const preferences = preferenceFor(options, level.id, room.id, preferredRole, existing?.preferences);
   const roomRoles = candidateRolesForRoom(slot, room);
-  const asset = chooseAsset(
+  const candidates = candidateAssets(
     assets,
     existing ? [existing.semanticRole] : roomRoles,
     preferences,
     random,
     existing?.assetId,
   );
-  if (!asset) return undefined;
-  const semanticRole = inferFurnitureRole(asset);
-  const placementKind = existing?.placementKind ?? slot.placementKind ?? inferFurniturePlacement(asset, semanticRole);
-  const entity = createBaseEntity(
-    existing?.id ?? generatedEntityId(level.id, room.id, slot.key, slotIndex, options.seed),
-    level,
-    room,
-    asset,
-    semanticRole,
-    placementKind,
-    preferences,
-    existing?.parentEntityId,
-  );
-  if (existing) {
-    entity.layoutLocked = false;
-    entity.manualSize = false;
-    entity.scale = [...existing.scale];
-    entity.customDimensions = existing.customDimensions ? { ...existing.customDimensions } : undefined;
+  for (const asset of candidates) {
+    const semanticRole = inferFurnitureRole(asset);
+    const placementKind = existing?.placementKind ?? slot.placementKind ?? inferFurniturePlacement(asset, semanticRole);
+    const entity = createBaseEntity(
+      existing?.id ?? generatedEntityId(level.id, room.id, slot.key, slotIndex, options.seed),
+      level,
+      room,
+      asset,
+      semanticRole,
+      placementKind,
+      preferences,
+      existing?.parentEntityId,
+    );
+    if (existing) {
+      entity.layoutLocked = false;
+      entity.manualSize = false;
+      entity.scale = [...existing.scale];
+      entity.customDimensions = existing.customDimensions ? { ...existing.customDimensions } : undefined;
+    }
+    const result = placeNewEntity(
+      entity,
+      asset,
+      assetsById,
+      level,
+      room,
+      placed,
+      options,
+      random.fork(asset.id),
+      slot.parentRoles,
+    );
+    if (result) return result;
   }
-  return placeNewEntity(entity, asset, assetsById, level, room, placed, options, random, slot.parentRoles);
+  return undefined;
 }
 
 function generateRoomLayout(
@@ -1526,12 +1614,24 @@ export function validateLayout(
       const roomEntities = entities.filter((entity) => entity.levelId === level.id && entity.roomId === room.id);
       const { slots } = templateFor(level, room);
       for (const slot of slots.filter((candidate) => candidate.required)) {
+        const requiredRoles = candidateRolesForRoom(slot, room);
         const available = assets.some(
-          (asset) => asset.dimensions && slot.candidateRoles.includes(inferFurnitureRole(asset)),
+          (asset) => asset.dimensions && requiredRoles.includes(inferFurnitureRole(asset)),
         );
-        if (!available) continue;
-        const actual = roomEntities.filter((entity) => slot.candidateRoles.includes(entity.semanticRole)).length;
+        const actual = roomEntities.filter((entity) => requiredRoles.includes(entity.semanticRole)).length;
         const needed = slot.count ?? 1;
+        if (!available) {
+          issues.push({
+            code: "missing_core_role",
+            severity: "warning",
+            message: `Room ${room.id} has no compatible asset for required ${slot.key}.`,
+            levelId: level.id,
+            roomId: room.id,
+            candidateRoles: [...requiredRoles],
+            semanticRole: requiredRoles[0] ?? slot.key,
+          });
+          continue;
+        }
         if (actual < needed) {
           issues.push({
             code: "missing_core_role",
@@ -1539,7 +1639,8 @@ export function validateLayout(
             message: `Room ${room.id} is missing ${needed - actual} required ${slot.key} item(s).`,
             levelId: level.id,
             roomId: room.id,
-            semanticRole: slot.key,
+            candidateRoles: [...requiredRoles],
+            semanticRole: requiredRoles[0] ?? slot.key,
           });
         }
       }

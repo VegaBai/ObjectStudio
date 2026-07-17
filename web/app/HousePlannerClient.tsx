@@ -39,9 +39,11 @@ import {
 import {
   HouseViewport,
   type FurnitureTransformPatch,
+  type HouseViewScope,
   type HouseViewportHandle,
   type ViewTransformMode,
 } from "./HouseViewport";
+import { createAssetShortageDocument } from "./assetShortage";
 
 const HOUSE_PROJECT_SCHEMA_VERSION = 3 as const;
 const DEFAULT_OPTIONAL_DENSITY = 0.68;
@@ -72,6 +74,7 @@ const ROOM_TYPE_LABELS: Readonly<Record<RoomType, string>> = {
   hallway: "走廊",
   balcony: "阳台 / 露台",
   utility: "设备间",
+  garage: "车库",
   unknown: "待确认",
 };
 
@@ -214,6 +217,7 @@ function catalogRoomForType(type: RoomType): RoomId {
     hallway: "entryway",
     balcony: "decor-storage",
     utility: "laundry",
+    garage: "decor-storage",
     unknown: "decor-storage",
   };
   return direct[type] ?? "decor-storage";
@@ -262,6 +266,7 @@ export function HousePlannerClient() {
   const [panel, setPanel] = useState<PlannerPanel>("plan");
   const [assetQuery, setAssetQuery] = useState("");
   const [transformMode, setTransformMode] = useState<ViewTransformMode>("translate");
+  const [viewScope, setViewScope] = useState<HouseViewScope>("level");
   const [presentationMode, setPresentationMode] = useState(false);
   const [autoCutaway, setAutoCutaway] = useState(true);
   const [status, setStatus] = useState("正在读取 Blender 5.2 家具目录…");
@@ -272,29 +277,63 @@ export function HousePlannerClient() {
 
   useEffect(() => {
     const controller = new AbortController();
-    fetch("/models/catalog.json", { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) throw new Error("catalog unavailable");
-        return response.json() as Promise<unknown>;
-      })
-      .then((value) => {
-        const records = parseModelCatalog(value);
+    void (async () => {
+      try {
+        const [catalogResponse, privateProjectResponse] = await Promise.all([
+          fetch("/models/catalog.json", { signal: controller.signal }),
+          fetch("/private-plans/default.objectstudio-house.json", { signal: controller.signal })
+            .then((response) => response.ok ? response : null)
+            .catch((error: unknown) => {
+              if ((error as { name?: string }).name === "AbortError") throw error;
+              return null;
+            }),
+        ]);
+
+        let startupPlan = planRef.current;
+        let startupFurniture: FurnitureEntity[] | null = null;
+        let startupSeed = initialLayoutSeedRef.current;
+        let loadedPrivateProject = false;
+        if (privateProjectResponse) {
+          const value: unknown = await privateProjectResponse.json();
+          const project = isRecord(value) && value.kind === "object-studio-house" ? value : null;
+          const parsed = parseFloorPlan(project?.plan ?? value);
+          if (parsed.ok && parsed.plan) {
+            startupPlan = parsed.plan;
+            startupFurniture = project ? readProjectFurniture(project.furniture) : null;
+            startupSeed = project && typeof project.layoutSeed === "number"
+              ? project.layoutSeed
+              : initialLayoutSeedRef.current;
+            loadedPrivateProject = true;
+            planRef.current = startupPlan;
+            initialLayoutSeedRef.current = startupSeed;
+            setPlan(startupPlan);
+            setLayoutSeed(startupSeed);
+            setActiveLevelId(startupPlan.levels[0].id);
+            setActiveRoomId(startupPlan.levels[0].rooms[0]?.id ?? null);
+            setSelectedId(null);
+            setViewScope("stacked");
+          }
+        }
+
+        if (!catalogResponse.ok) throw new Error("catalog unavailable");
+        const records = parseModelCatalog(await catalogResponse.json() as unknown);
         if (records.length === 0) throw new Error("catalog contains no valid assets");
         setAssets(records);
-        setEntities((current) => {
-          if (current.length > 0 || initialisedLayoutRef.current) return current;
+        if (!initialisedLayoutRef.current) {
           initialisedLayoutRef.current = true;
-          return generateHouseLayout(planRef.current, records, {
-            seed: initialLayoutSeedRef.current,
+          setEntities(startupFurniture ?? generateHouseLayout(startupPlan, records, {
+            seed: startupSeed,
             optionalDensity: DEFAULT_OPTIONAL_DENSITY,
-          });
-        });
-        setStatus(`${records.length} 个 Blender 5.2 模型已连接，约束布局已生成`);
-      })
-      .catch((error: unknown) => {
+          }));
+        }
+        setStatus(loadedPrivateProject
+          ? `私密默认户型与 ${records.length} 个 Blender 5.2 模型已载入`
+          : `${records.length} 个 Blender 5.2 模型已连接，约束布局已生成`);
+      } catch (error: unknown) {
         if ((error as { name?: string }).name === "AbortError") return;
         setStatus("模型目录读取失败；户型结构仍可预览");
-      });
+      }
+    })();
     return () => controller.abort();
   }, []);
 
@@ -325,6 +364,10 @@ export function HousePlannerClient() {
   const validation = useMemo(
     () => validateLayout(plan, assets, entities, { optionalDensity: DEFAULT_OPTIONAL_DENSITY }),
     [assets, entities, plan],
+  );
+  const shortageDocument = useMemo(
+    () => createAssetShortageDocument(validation.issues),
+    [validation.issues],
   );
   const activeRoomEntities = useMemo(
     () => entities.filter(
@@ -370,10 +413,30 @@ export function HousePlannerClient() {
     [compatibleAssets],
   );
 
-  const selectRoom = useCallback((roomId: string) => {
+  const selectRoom = useCallback((roomId: string, requestedLevelId?: string) => {
+    const roomLevel = planRef.current.levels.find(
+      (level) => level.id === requestedLevelId && level.rooms.some((room) => room.id === roomId),
+    ) ?? planRef.current.levels.find((level) => level.rooms.some((room) => room.id === roomId));
+    if (roomLevel) setActiveLevelId(roomLevel.id);
     setActiveRoomId(roomId);
     setSelectedId(null);
     viewportRef.current?.frameRoom(roomId);
+  }, []);
+
+  const selectViewportEntity = useCallback((entityId: string | null) => {
+    setSelectedId(entityId);
+    if (!entityId) return;
+    const entity = entities.find((candidate) => candidate.id === entityId);
+    if (!entity) return;
+    setActiveLevelId(entity.levelId);
+    setActiveRoomId(entity.roomId);
+  }, [entities]);
+
+  const changeViewScope = useCallback((next: HouseViewScope) => {
+    setViewScope(next);
+    setStatus(next === "stacked"
+      ? "全屋叠层视图：所有楼层按真实 elevation 叠放，并继续自动隐藏挡镜墙与屋顶"
+      : "当前层视图：保留单层家具编辑与米制约束检查");
   }, []);
 
   const chooseLevel = useCallback((levelId: string) => {
@@ -602,6 +665,15 @@ export function HousePlannerClient() {
     setStatus("户型、家具、锁定状态和手动尺寸已保存");
   }, [entities, layoutSeed, plan]);
 
+  const exportAssetShortage = useCallback(() => {
+    if (!shortageDocument) return;
+    downloadBlob(
+      new Blob([JSON.stringify(shortageDocument, null, 2)], { type: "application/json" }),
+      "object-studio.asset-shortage.json",
+    );
+    setStatus("已导出去身份化补货单；可交给 Blender 5.2 补货管线生成同风格 GLB");
+  }, [shortageDocument]);
+
   const importProject = useCallback(async (event: ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
     event.target.value = "";
@@ -682,6 +754,7 @@ export function HousePlannerClient() {
             <input type="file" accept="application/json,.json" onChange={importProject} />
           </label>
           <button className="house-button" onClick={saveProject}>保存项目</button>
+          {shortageDocument && <button className="house-button" onClick={exportAssetShortage}>导出 Blender 补货单</button>}
           <button className="house-button primary" onClick={exportGlb}>导出 GLB</button>
         </div>
       </header>
@@ -801,10 +874,11 @@ export function HousePlannerClient() {
             assets={assets}
             selectedId={selectedId}
             activeRoomId={activeRoomId}
+            viewScope={viewScope}
             transformMode={transformMode}
             presentationMode={presentationMode}
             autoCutaway={autoCutaway}
-            onSelect={setSelectedId}
+            onSelect={selectViewportEntity}
             onTransformEnd={handleTransformEnd}
             onDoorVisit={selectRoom}
             onStatus={setStatus}
@@ -812,6 +886,18 @@ export function HousePlannerClient() {
 
           <div className="house-viewport-toolbar">
             <div className="house-floating-tools">
+              <div className="house-segmented" role="group" aria-label="楼层显示范围">
+                <button
+                  className={`house-button${viewScope === "level" ? " active" : ""}`}
+                  onClick={() => changeViewScope("level")}
+                  aria-pressed={viewScope === "level"}
+                >当前层</button>
+                <button
+                  className={`house-button${viewScope === "stacked" ? " active" : ""}`}
+                  onClick={() => changeViewScope("stacked")}
+                  aria-pressed={viewScope === "stacked"}
+                >全屋叠层</button>
+              </div>
               {!presentationMode && (
                 <>
                   <button className={`house-icon-button${transformMode === "translate" ? " active" : ""}`} onClick={() => setTransformMode("translate")} title="移动">M</button>
@@ -824,7 +910,7 @@ export function HousePlannerClient() {
             </div>
             <div className="house-viewport-title">
               <strong>{activeRoom?.label ?? activeLevel?.name ?? plan.name}</strong>
-              <span>{ROOM_TYPE_LABELS[activeRoomType]} · {presentationMode ? "自动剖切预览" : "米制编辑"}</span>
+              <span>{viewScope === "stacked" ? `${plan.levels.length} 层全屋叠层` : ROOM_TYPE_LABELS[activeRoomType]} · {presentationMode ? "自动剖切预览" : "米制编辑"}</span>
             </div>
           </div>
 

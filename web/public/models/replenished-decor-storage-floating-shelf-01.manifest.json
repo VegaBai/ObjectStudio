@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "replenished-decor-storage-floating-shelf-01",
+  "name": "Floating Shelf Replenishment 01",
+  "description": "Floating Shelf Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T23:50:43.647154+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-decor-storage-floating-shelf-01.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "replenished-decor-storage-floating-shelf-01.glb",
+    "blend": null,
+    "sha256": "4cae033da4cfe9d03c5d89d1022d30971f3760d084f32b79f0033e5d8d3a2bc8",
+    "bytes": 94388
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 672,
+    "polygonCount": 686,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.3499999940395355,
+        -0.07999999821186066,
+        0.0
+      ],
+      "max": [
+        0.3499999940395355,
+        0.07999999821186066,
+        0.08000000566244125
+      ],
+      "size": [
+        0.699999988079071,
+        0.1599999964237213,
+        0.08000000566244125
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.7,
+      "depth": 0.16,
+      "height": 0.08
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "decor-storage",
+    "archetype": "shelf",
+    "sourceArchetype": "shelf",
+    "nameZh": "悬浮搁板 补充款 01",
+    "styleVariant": "warm-natural-wood-variant-01",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "wall",
+      "display",
+      "storage",
+      "storage-shelf",
+      "replenishment",
+      "blender-5.2",
+      "decor-storage",
+      "cute-cozy",
+      "shelf",
+      "household-replenishment"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex Object Studio replenishment pipeline",
+    "design_notes": "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+    "collectionId": "household-replenishment"
+  }
+}

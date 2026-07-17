@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "replenished-bathroom-toilet-01",
+  "name": "Toilet Replenishment 01",
+  "description": "Toilet Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T23:50:43.477198+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-bathroom-toilet-01.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "replenished-bathroom-toilet-01.glb",
+    "blend": null,
+    "sha256": "4b637e4d4a48cdbac854035409bfcf80dd37d30ef0de04033449368e7f355e40",
+    "bytes": 85576
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 1086,
+    "polygonCount": 1158,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.16999997198581696,
+        -0.25999996066093445,
+        0.0
+      ],
+      "max": [
+        0.17000003159046173,
+        0.2600000202655792,
+        0.7000000476837158
+      ],
+      "size": [
+        0.3400000035762787,
+        0.5199999809265137,
+        0.7000000476837158
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.34,
+      "depth": 0.52,
+      "height": 0.7
+    }
+  },
+  "metadata": {
+    "category": "sanitary",
+    "room": "bathroom",
+    "archetype": "sanitary",
+    "sourceArchetype": "sanitary",
+    "nameZh": "坐便器 补充款 01",
+    "styleVariant": "clean-ceramic-variant-01",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "sanitary",
+      "ceramic",
+      "bathroom",
+      "toilet",
+      "replenishment",
+      "blender-5.2",
+      "cute-cozy",
+      "household-replenishment"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex Object Studio replenishment pipeline",
+    "design_notes": "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+    "collectionId": "household-replenishment"
+  }
+}

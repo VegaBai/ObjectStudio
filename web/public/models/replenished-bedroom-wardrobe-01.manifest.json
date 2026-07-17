@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "replenished-bedroom-wardrobe-01",
+  "name": "Bedroom Wardrobe Replenishment 01",
+  "description": "Bedroom Wardrobe Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T23:50:50.709645+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-bedroom-wardrobe-01.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "replenished-bedroom-wardrobe-01.glb",
+    "blend": null,
+    "sha256": "90e639ae7722f4054caabad40e9ad8375087fbd3fcc9138184d353e55d03e727",
+    "bytes": 71200
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.5249999761581421,
+        -0.23999999463558197,
+        0.0
+      ],
+      "max": [
+        0.5249999761581421,
+        0.23999999463558197,
+        1.75
+      ],
+      "size": [
+        1.0499999523162842,
+        0.47999998927116394,
+        1.75
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.05,
+      "depth": 0.48,
+      "height": 1.75
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "bedroom",
+    "archetype": "cabinet",
+    "sourceArchetype": "wardrobe",
+    "nameZh": "衣柜 补充款 01",
+    "styleVariant": "warm-natural-wood-variant-01",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "clothing",
+      "storage",
+      "wardrobe",
+      "replenishment",
+      "blender-5.2",
+      "bedroom",
+      "cute-cozy",
+      "cabinet",
+      "household-replenishment"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex Object Studio replenishment pipeline",
+    "design_notes": "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+    "collectionId": "household-replenishment"
+  }
+}

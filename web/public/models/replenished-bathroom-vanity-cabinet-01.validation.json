@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T23:50:52.652464+00:00",
+  "input": "work/collection-stage/20260717T235039105Z/005-replenished-bathroom-vanity-cabinet-01/models/replenished-bathroom-vanity-cabinet-01.glb",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-bathroom-vanity-cabinet-01.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 71224,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1798,
+    "polygonCount": 1620,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.23000000417232513,
+        -0.1600000113248825,
+        0.0
+      ],
+      "max": [
+        0.23000000417232513,
+        0.1599999964237213,
+        0.75
+      ],
+      "size": [
+        0.46000000834465027,
+        0.3200000077486038,
+        0.75
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.46,
+      "actual": 0.46000000834465027,
+      "tolerance": 0.0138
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.32,
+      "actual": 0.3200000077486038,
+      "tolerance": 0.0096
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.75,
+      "actual": 0.75,
+      "tolerance": 0.0225
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

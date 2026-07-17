@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T23:50:52.896979+00:00",
+  "input": "work/collection-stage/20260717T235039105Z/007-replenished-bedroom-wardrobe-01/models/replenished-bedroom-wardrobe-01.glb",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-bedroom-wardrobe-01.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 71200,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1798,
+    "polygonCount": 1620,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.5249999761581421,
+        -0.23999999463558197,
+        0.0
+      ],
+      "max": [
+        0.5249999761581421,
+        0.23999999463558197,
+        1.75
+      ],
+      "size": [
+        1.0499999523162842,
+        0.47999998927116394,
+        1.75
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.05,
+      "actual": 1.0499999523162842,
+      "tolerance": 0.0315
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.48,
+      "actual": 0.47999998927116394,
+      "tolerance": 0.0144
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.75,
+      "actual": 1.75,
+      "tolerance": 0.0525
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

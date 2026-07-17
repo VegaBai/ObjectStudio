@@ -36,11 +36,12 @@ test("server-renders the Object Studio application shell", async () => {
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape|react-loading-skeleton/i);
 });
 
-test("ships the validated 200-model household catalog and GLB artifacts", async () => {
-  const [catalogSource, inventorySource, validationSource, glb, page, layout, packageJson] =
+test("ships the validated household catalog, replenishment variants, and GLB artifacts", async () => {
+  const [catalogSource, inventorySource, replenishmentSource, validationSource, glb, page, layout, packageJson] =
     await Promise.all([
       readFile(new URL("../public/models/catalog.json", import.meta.url), "utf8"),
       readFile(new URL("../../designs/household-200/inventory.json", import.meta.url), "utf8"),
+      readFile(new URL("../../designs/household-replenishment/inventory.json", import.meta.url), "utf8"),
       readFile(
         new URL("../public/models/pocket-lamp.validation.json", import.meta.url),
         "utf8",
@@ -53,15 +54,24 @@ test("ships the validated 200-model household catalog and GLB artifacts", async 
 
   const catalog = JSON.parse(catalogSource);
   const inventory = JSON.parse(inventorySource);
+  const replenishmentInventory = JSON.parse(replenishmentSource);
   const validation = JSON.parse(validationSource);
 
   assert.equal(catalog.schemaVersion, 1);
-  assert.equal(catalog.models.length, 201);
+  assert.equal(catalog.models.length, 201 + replenishmentInventory.targetCount);
   const pocketLamp = catalog.models.find((model) => model.id === "pocket-lamp");
   assert.ok(pocketLamp);
   assert.equal(pocketLamp.url, "/models/pocket-lamp.glb");
   const household = catalog.models.filter((model) => model.metadata?.tags?.includes("household-200"));
+  const replenishment = catalog.models.filter(
+    (model) => model.metadata?.collectionId === "household-replenishment",
+  );
   assert.equal(household.length, 200);
+  assert.equal(replenishment.length, replenishmentInventory.targetCount);
+  assert.deepEqual(
+    replenishment.map((model) => model.id).sort(),
+    replenishmentInventory.items.map((item) => item.id).sort(),
+  );
   assert.deepEqual(
     household.map((model) => model.id).sort(),
     inventory.items.map((item) => item.id).sort(),
@@ -92,6 +102,12 @@ test("ships the validated 200-model household catalog and GLB artifacts", async 
       access(new URL(`../public${model.validationUrl}`, import.meta.url)),
       access(new URL(`../public${model.blueprintUrl}`, import.meta.url)),
     ]),
+    ...replenishment.flatMap((model) => [
+      access(new URL(`../public${model.url}`, import.meta.url)),
+      access(new URL(`../public${model.manifestUrl}`, import.meta.url)),
+      access(new URL(`../public${model.validationUrl}`, import.meta.url)),
+      access(new URL(`../public${model.blueprintUrl}`, import.meta.url)),
+    ]),
   ]);
 });
 
@@ -107,6 +123,8 @@ test("wires the metric house planner, constrained rerolls, and cutaway preview i
 
   assert.match(planner, /rerollHouse/);
   assert.match(planner, /rerollRoom/);
+  assert.match(planner, /HouseViewScope/);
+  assert.match(planner, /viewScope=\{viewScope\}/);
   assert.match(planner, /layoutLocked/);
   assert.match(planner, /manualSize/);
   assert.match(planner, /导出 GLB/);
@@ -114,6 +132,8 @@ test("wires the metric house planner, constrained rerolls, and cutaway preview i
   assert.match(viewport, /createLevelStructure/);
   assert.match(viewport, /addWallWithOpenings/);
   assert.match(viewport, /AutoCutawayController/);
+  assert.match(viewport, /viewScope === "stacked"/);
+  assert.match(viewport, /visibleLevels/);
   assert.match(floorPlan, /DEMO_FLOOR_PLAN/);
   assert.match(floorPlan, /doorSwingIntersectsObb/);
   assert.match(furniturePlanner, /obbIntersects/);

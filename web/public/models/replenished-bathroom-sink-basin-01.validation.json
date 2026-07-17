@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T23:50:52.760368+00:00",
+  "input": "work/collection-stage/20260717T235039105Z/006-replenished-bathroom-sink-basin-01/models/replenished-bathroom-sink-basin-01.glb",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-bathroom-sink-basin-01.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 97252,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 8,
+    "meshCount": 7,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 2627,
+    "polygonCount": 1656,
+    "materialCount": 4,
+    "materials": [
+      "charcoal",
+      "cream_fabric",
+      "glass",
+      "soft_white"
+    ],
+    "bounds": {
+      "min": [
+        -0.18000000715255737,
+        -0.12999999523162842,
+        0.0
+      ],
+      "max": [
+        0.18000000715255737,
+        0.12999999523162842,
+        0.12000000476837158
+      ],
+      "size": [
+        0.36000001430511475,
+        0.25999999046325684,
+        0.12000000476837158
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.36,
+      "actual": 0.36000001430511475,
+      "tolerance": 0.010799999999999999
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.26,
+      "actual": 0.25999999046325684,
+      "tolerance": 0.0078
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.12,
+      "actual": 0.12000000476837158,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

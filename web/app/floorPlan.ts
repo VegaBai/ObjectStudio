@@ -28,6 +28,7 @@ export type RoomType =
   | "hallway"
   | "balcony"
   | "utility"
+  | "garage"
   | "unknown";
 
 export type FixtureType =
@@ -85,6 +86,12 @@ export type WallSegment = {
   id: string;
   start: MetricPoint;
   end: MetricPoint;
+  /**
+   * Virtual boundaries divide an open floor plate into room-use zones without
+   * creating renderable structure. They may cover room polygon edges, but may
+   * not carry doors or windows and are ignored for wall-adjacent placement.
+   */
+  boundaryKind?: "physical" | "virtual";
   thicknessMeters: number;
   heightMeters?: number;
 };
@@ -224,6 +231,7 @@ const ROOM_TYPES: readonly RoomType[] = [
   "hallway",
   "balcony",
   "utility",
+  "garage",
   "unknown",
 ] as const;
 
@@ -266,7 +274,7 @@ const SCALE_REFERENCE_KEYS = new Set(["sourceLength", "meters"]);
 const ROOM_KEYS = new Set(["id", "label", "polygon", "wallIds", "fixtures", "declaredType"]);
 const FIXTURE_KEYS = new Set(["id", "type", "position"]);
 const POINT_KEYS = new Set(["x", "z"]);
-const WALL_KEYS = new Set(["id", "start", "end", "thicknessMeters", "heightMeters"]);
+const WALL_KEYS = new Set(["id", "start", "end", "boundaryKind", "thicknessMeters", "heightMeters"]);
 const DOOR_KEYS = new Set([
   "id",
   "wallId",
@@ -376,6 +384,10 @@ export function distance(a: MetricPoint, b: MetricPoint) {
 
 export function wallLength(wall: WallSegment) {
   return distance(wall.start, wall.end);
+}
+
+export function isPhysicalWall(wall: WallSegment) {
+  return wall.boundaryKind !== "virtual";
 }
 
 export function sourceLengthToMeters(sourceLength: number, scale: FloorPlanScale) {
@@ -706,6 +718,7 @@ export function getWallOpeningSpan(level: FloorLevel, openingOrId: string | Door
 /** Horizontal solid pieces; a renderer can add lintels above openings separately. */
 export function splitWallAtOpenings(level: FloorLevel, wallId: string): WallSolidSegment[] {
   const wall = requireWall(level, wallId);
+  if (!isPhysicalWall(wall)) return [];
   const length = wallLength(wall);
   const openings = [...level.doors, ...level.windows]
     .filter((opening) => opening.wallId === wallId)
@@ -850,7 +863,7 @@ const LABEL_RULES: readonly { type: RoomType; pattern: RegExp; weight: number; r
   { type: "living-room", pattern: /\b(?:living|lounge|family room|great room)\b|客厅|起居/u, weight: 9, reason: "客厅标签" },
   { type: "bedroom", pattern: /\b(?:bed|bedroom|master|primary bedroom|guest room)\b|卧室|主卧|次卧|客房/u, weight: 9, reason: "卧室标签" },
   { type: "kitchen", pattern: /\b(?:kitchen|cook)\b|厨房|厨/u, weight: 10, reason: "厨房标签" },
-  { type: "dining", pattern: /\b(?:dining|breakfast room)\b|餐厅|饭厅/u, weight: 9, reason: "餐厅标签" },
+  { type: "dining", pattern: /\b(?:dining|breakfast room|breakfast nook|nook)\b|餐厅|饭厅/u, weight: 9, reason: "餐厅标签" },
   { type: "bathroom", pattern: /\b(?:bath|bathroom|toilet|wc|powder)\b|卫生间|浴室|洗手间|厕所/u, weight: 10, reason: "卫浴标签" },
   { type: "laundry", pattern: /\b(?:laundry|washer|utility wash)\b|洗衣/u, weight: 10, reason: "洗衣标签" },
   { type: "study", pattern: /\b(?:study|office|library|den)\b|书房|办公室/u, weight: 9, reason: "书房标签" },
@@ -860,6 +873,7 @@ const LABEL_RULES: readonly { type: RoomType; pattern: RegExp; weight: number; r
   { type: "hallway", pattern: /\b(?:hall|hallway|corridor|passage)\b|走廊|过道/u, weight: 9, reason: "走廊标签" },
   { type: "balcony", pattern: /\b(?:balcony|terrace|deck|patio)\b|阳台|露台/u, weight: 10, reason: "阳台标签" },
   { type: "utility", pattern: /\b(?:utility|mechanical|plant room)\b|设备间|机房/u, weight: 9, reason: "设备间标签" },
+  { type: "garage", pattern: /\b(?:garage|carport)\b|车库/u, weight: 10, reason: "车库标签" },
 ];
 
 function addScore(scores: ScoreTable, reasons: Map<RoomType, string[]>, type: RoomType, amount: number, reason: string) {
@@ -1128,7 +1142,17 @@ function validateWallRecord(value: unknown, path: string, issues: FloorPlanIssue
   validateId(value.id, `${path}.id`, issues);
   const startValid = validatePoint(value.start, `${path}.start`, issues);
   const endValid = validatePoint(value.end, `${path}.end`, issues);
-  validateNumber(value.thicknessMeters, `${path}.thicknessMeters`, issues, { positive: true });
+  const boundaryKind = Object.hasOwn(value, "boundaryKind") ? value.boundaryKind : "physical";
+  if (boundaryKind !== "physical" && boundaryKind !== "virtual") {
+    addIssue(issues, "invalid_topology", `${path}.boundaryKind`, "Wall boundaryKind must be physical or virtual.");
+  }
+  if (boundaryKind === "virtual") {
+    if (value.thicknessMeters !== 0) {
+      addIssue(issues, "invalid_topology", `${path}.thicknessMeters`, "Virtual boundaries must have zero thickness.");
+    }
+  } else {
+    validateNumber(value.thicknessMeters, `${path}.thicknessMeters`, issues, { positive: true });
+  }
   if (Object.hasOwn(value, "heightMeters")) validateNumber(value.heightMeters, `${path}.heightMeters`, issues, { positive: true });
   if (startValid && endValid && distance(value.start as MetricPoint, value.end as MetricPoint) <= GEOMETRY_EPSILON) {
     addIssue(issues, "invalid_topology", path, "Wall start and end must differ.", typeof value.id === "string" ? value.id : undefined);
@@ -1318,6 +1342,10 @@ function validateLevelTopology(level: FloorLevel, levelIndex: number, sourceDocu
     const wall = walls.get(item.opening.wallId);
     if (!wall) {
       addIssue(issues, "invalid_reference", `${openingPath}.wallId`, `Unknown wall ${item.opening.wallId}.`, item.opening.wallId);
+      continue;
+    }
+    if (!isPhysicalWall(wall)) {
+      addIssue(issues, "invalid_opening", `${openingPath}.wallId`, `${item.kind} ${item.opening.id} cannot be attached to virtual boundary ${wall.id}.`, item.opening.id);
       continue;
     }
     const endOffset = item.opening.offsetMeters + item.opening.widthMeters;

@@ -12,6 +12,7 @@ import {
   getRoom,
   getWindow,
   inferRoomType,
+  isPhysicalWall,
   levelWorldY,
   makeAabb,
   obbInsidePolygon,
@@ -149,6 +150,34 @@ test("exposes solid wall pieces around openings", () => {
   );
 });
 
+test("supports zero-thickness virtual boundaries for open-plan room zones", () => {
+  const openPlan = cloneDemo();
+  const level = openPlan.levels[0];
+  const shared = level.walls.find((wall) => wall.id === "demo-wall-shared");
+  shared.boundaryKind = "virtual";
+  shared.thicknessMeters = 0;
+  level.doors = level.doors.filter((door) => door.wallId !== shared.id);
+
+  let result = parseFloorPlan(openPlan);
+  assert.equal(result.ok, true, JSON.stringify(result.issues));
+  assert.equal(isPhysicalWall(shared), false);
+  assert.deepEqual(splitWallAtOpenings(level, shared.id), []);
+
+  level.doors.push({
+    id: "invalid-virtual-door",
+    wallId: shared.id,
+    offsetMeters: 0.4,
+    widthMeters: 0.8,
+    heightMeters: 2.05,
+    hinge: "start",
+    opensIntoRoomId: "demo-living",
+    connects: ["demo-living", "demo-bedroom"],
+  });
+  result = parseFloorPlan(openPlan);
+  assert.equal(result.ok, false);
+  assert.ok(result.issues.some((issue) => issue.code === "invalid_opening" && /virtual boundary/.test(issue.message)));
+});
+
 test("door and window clearance helpers enforce circulation and low-only window placement", () => {
   const level = DEMO_FLOOR_PLAN.levels[0];
   const inSwing = { center: { x: 4.35, z: 1.35 }, halfSize: { x: 0.12, z: 0.12 }, rotation: 0 };
@@ -181,6 +210,12 @@ test("infers room types from labels, fixtures, area, and connectivity", () => {
     { id: "fixture-sink", type: "sink", position: { x: 3, z: 1 } },
   ];
   assert.equal(inferRoomType(fixtureRoom, "demo-study").type, "bathroom");
+
+  fixtureRoom.rooms[0].fixtures = [];
+  fixtureRoom.rooms[0].label = "Breakfast Nook";
+  assert.equal(inferRoomType(fixtureRoom, "demo-study").type, "dining");
+  fixtureRoom.rooms[0].label = "Garage";
+  assert.equal(inferRoomType(fixtureRoom, "demo-study").type, "garage");
 });
 
 test("seeded random sequences, shuffles, and forks are deterministic", () => {

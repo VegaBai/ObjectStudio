@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "replenished-bathroom-bathtub-01",
+  "name": "Bathtub Replenishment 01",
+  "description": "Bathtub Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T23:50:43.421820+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-bathroom-bathtub-01.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "replenished-bathroom-bathtub-01.glb",
+    "blend": null,
+    "sha256": "9d40a5089d7ffdab72780e65d69f2b9a57a9c4fe28d62d35a764047457cf4d7b",
+    "bytes": 110976
+  },
+  "geometry": {
+    "meshCount": 8,
+    "vertexCount": 1034,
+    "polygonCount": 1046,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.5099999904632568,
+        -0.2900000214576721,
+        0.0
+      ],
+      "max": [
+        0.5099999904632568,
+        0.2900000214576721,
+        0.5
+      ],
+      "size": [
+        1.0199999809265137,
+        0.5800000429153442,
+        0.5
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.02,
+      "depth": 0.58,
+      "height": 0.5
+    }
+  },
+  "metadata": {
+    "category": "sanitary",
+    "room": "bathroom",
+    "archetype": "sanitary",
+    "sourceArchetype": "sanitary",
+    "nameZh": "浴缸 补充款 01",
+    "styleVariant": "clean-ceramic-variant-01",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "sanitary",
+      "bathing",
+      "bathroom",
+      "bathtub",
+      "replenishment",
+      "blender-5.2",
+      "cute-cozy",
+      "household-replenishment"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex Object Studio replenishment pipeline",
+    "design_notes": "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+    "collectionId": "household-replenishment"
+  }
+}

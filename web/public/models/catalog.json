@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-07-17T07:17:04.5699477Z",
+    "generatedAt":  "2026-07-17T23:50:53.1124415Z",
     "models":  [
                    {
                        "id":  "bathroom-bath-mat",
@@ -6761,6 +6761,293 @@
                                         "designer":  "Codex parametric pipeline",
                                         "license":  "CC0-1.0",
                                         "design_notes":  "Designed for readable silhouette and low-complexity real-time rendering. All dimensions are in meters."
+                                    }
+                   },
+                   {
+                       "id":  "replenished-bathroom-bathtub-01",
+                       "name":  "Bathtub Replenishment 01",
+                       "description":  "Bathtub Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+                       "version":  "1.0.0",
+                       "revision":  "1.0.0",
+                       "url":  "/models/replenished-bathroom-bathtub-01.glb",
+                       "manifestUrl":  "/models/replenished-bathroom-bathtub-01.manifest.json",
+                       "validationUrl":  "/models/replenished-bathroom-bathtub-01.validation.json",
+                       "blueprintUrl":  "/models/replenished-bathroom-bathtub-01-blueprint.svg",
+                       "dimensions":  {
+                                          "width":  1.02,
+                                          "depth":  0.58,
+                                          "height":  0.5
+                                      },
+                       "metadata":  {
+                                        "category":  "sanitary",
+                                        "room":  "bathroom",
+                                        "archetype":  "sanitary",
+                                        "sourceArchetype":  "sanitary",
+                                        "nameZh":  "浴缸 补充款 01",
+                                        "styleVariant":  "clean-ceramic-variant-01",
+                                        "complexity":  "high",
+                                        "priority":  1,
+                                        "tags":  [
+                                                     "sanitary",
+                                                     "bathing",
+                                                     "bathroom",
+                                                     "bathtub",
+                                                     "replenishment",
+                                                     "blender-5.2",
+                                                     "cute-cozy",
+                                                     "household-replenishment"
+                                                 ],
+                                        "version":  "1.0.0",
+                                        "designer":  "Codex Object Studio replenishment pipeline",
+                                        "design_notes":  "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+                                        "collectionId":  "household-replenishment"
+                                    }
+                   },
+                   {
+                       "id":  "replenished-bathroom-sink-basin-01",
+                       "name":  "Wash Basin Replenishment 01",
+                       "description":  "Wash Basin Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+                       "version":  "1.0.0",
+                       "revision":  "1.0.0",
+                       "url":  "/models/replenished-bathroom-sink-basin-01.glb",
+                       "manifestUrl":  "/models/replenished-bathroom-sink-basin-01.manifest.json",
+                       "validationUrl":  "/models/replenished-bathroom-sink-basin-01.validation.json",
+                       "blueprintUrl":  "/models/replenished-bathroom-sink-basin-01-blueprint.svg",
+                       "dimensions":  {
+                                          "width":  0.36,
+                                          "depth":  0.26,
+                                          "height":  0.12
+                                      },
+                       "metadata":  {
+                                        "category":  "sanitary",
+                                        "room":  "bathroom",
+                                        "archetype":  "sanitary",
+                                        "sourceArchetype":  "sanitary",
+                                        "nameZh":  "洗手盆 补充款 01",
+                                        "styleVariant":  "clean-ceramic-variant-01",
+                                        "complexity":  "high",
+                                        "priority":  1,
+                                        "tags":  [
+                                                     "sanitary",
+                                                     "ceramic",
+                                                     "fixture",
+                                                     "sink-basin",
+                                                     "replenishment",
+                                                     "blender-5.2",
+                                                     "bathroom",
+                                                     "cute-cozy",
+                                                     "household-replenishment"
+                                                 ],
+                                        "version":  "1.0.0",
+                                        "designer":  "Codex Object Studio replenishment pipeline",
+                                        "design_notes":  "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+                                        "collectionId":  "household-replenishment"
+                                    }
+                   },
+                   {
+                       "id":  "replenished-bathroom-toilet-01",
+                       "name":  "Toilet Replenishment 01",
+                       "description":  "Toilet Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+                       "version":  "1.0.0",
+                       "revision":  "1.0.0",
+                       "url":  "/models/replenished-bathroom-toilet-01.glb",
+                       "manifestUrl":  "/models/replenished-bathroom-toilet-01.manifest.json",
+                       "validationUrl":  "/models/replenished-bathroom-toilet-01.validation.json",
+                       "blueprintUrl":  "/models/replenished-bathroom-toilet-01-blueprint.svg",
+                       "dimensions":  {
+                                          "width":  0.34,
+                                          "depth":  0.52,
+                                          "height":  0.7
+                                      },
+                       "metadata":  {
+                                        "category":  "sanitary",
+                                        "room":  "bathroom",
+                                        "archetype":  "sanitary",
+                                        "sourceArchetype":  "sanitary",
+                                        "nameZh":  "坐便器 补充款 01",
+                                        "styleVariant":  "clean-ceramic-variant-01",
+                                        "complexity":  "high",
+                                        "priority":  1,
+                                        "tags":  [
+                                                     "sanitary",
+                                                     "ceramic",
+                                                     "bathroom",
+                                                     "toilet",
+                                                     "replenishment",
+                                                     "blender-5.2",
+                                                     "cute-cozy",
+                                                     "household-replenishment"
+                                                 ],
+                                        "version":  "1.0.0",
+                                        "designer":  "Codex Object Studio replenishment pipeline",
+                                        "design_notes":  "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+                                        "collectionId":  "household-replenishment"
+                                    }
+                   },
+                   {
+                       "id":  "replenished-bathroom-vanity-cabinet-01",
+                       "name":  "Bathroom Vanity Cabinet Replenishment 01",
+                       "description":  "Bathroom Vanity Cabinet Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+                       "version":  "1.0.0",
+                       "revision":  "1.0.0",
+                       "url":  "/models/replenished-bathroom-vanity-cabinet-01.glb",
+                       "manifestUrl":  "/models/replenished-bathroom-vanity-cabinet-01.manifest.json",
+                       "validationUrl":  "/models/replenished-bathroom-vanity-cabinet-01.validation.json",
+                       "blueprintUrl":  "/models/replenished-bathroom-vanity-cabinet-01-blueprint.svg",
+                       "dimensions":  {
+                                          "width":  0.46,
+                                          "depth":  0.32,
+                                          "height":  0.75
+                                      },
+                       "metadata":  {
+                                        "category":  "storage",
+                                        "room":  "bathroom",
+                                        "archetype":  "cabinet",
+                                        "sourceArchetype":  "cabinet",
+                                        "nameZh":  "浴室柜 补充款 01",
+                                        "styleVariant":  "warm-natural-wood-variant-01",
+                                        "complexity":  "high",
+                                        "priority":  1,
+                                        "tags":  [
+                                                     "furniture",
+                                                     "bathroom",
+                                                     "storage",
+                                                     "vanity-cabinet",
+                                                     "replenishment",
+                                                     "blender-5.2",
+                                                     "cute-cozy",
+                                                     "cabinet",
+                                                     "household-replenishment"
+                                                 ],
+                                        "version":  "1.0.0",
+                                        "designer":  "Codex Object Studio replenishment pipeline",
+                                        "design_notes":  "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+                                        "collectionId":  "household-replenishment"
+                                    }
+                   },
+                   {
+                       "id":  "replenished-bedroom-wardrobe-01",
+                       "name":  "Bedroom Wardrobe Replenishment 01",
+                       "description":  "Bedroom Wardrobe Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+                       "version":  "1.0.0",
+                       "revision":  "1.0.0",
+                       "url":  "/models/replenished-bedroom-wardrobe-01.glb",
+                       "manifestUrl":  "/models/replenished-bedroom-wardrobe-01.manifest.json",
+                       "validationUrl":  "/models/replenished-bedroom-wardrobe-01.validation.json",
+                       "blueprintUrl":  "/models/replenished-bedroom-wardrobe-01-blueprint.svg",
+                       "dimensions":  {
+                                          "width":  1.05,
+                                          "depth":  0.48,
+                                          "height":  1.75
+                                      },
+                       "metadata":  {
+                                        "category":  "storage",
+                                        "room":  "bedroom",
+                                        "archetype":  "cabinet",
+                                        "sourceArchetype":  "wardrobe",
+                                        "nameZh":  "衣柜 补充款 01",
+                                        "styleVariant":  "warm-natural-wood-variant-01",
+                                        "complexity":  "high",
+                                        "priority":  1,
+                                        "tags":  [
+                                                     "furniture",
+                                                     "clothing",
+                                                     "storage",
+                                                     "wardrobe",
+                                                     "replenishment",
+                                                     "blender-5.2",
+                                                     "bedroom",
+                                                     "cute-cozy",
+                                                     "cabinet",
+                                                     "household-replenishment"
+                                                 ],
+                                        "version":  "1.0.0",
+                                        "designer":  "Codex Object Studio replenishment pipeline",
+                                        "design_notes":  "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+                                        "collectionId":  "household-replenishment"
+                                    }
+                   },
+                   {
+                       "id":  "replenished-decor-storage-floating-shelf-01",
+                       "name":  "Floating Shelf Replenishment 01",
+                       "description":  "Floating Shelf Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+                       "version":  "1.0.0",
+                       "revision":  "1.0.0",
+                       "url":  "/models/replenished-decor-storage-floating-shelf-01.glb",
+                       "manifestUrl":  "/models/replenished-decor-storage-floating-shelf-01.manifest.json",
+                       "validationUrl":  "/models/replenished-decor-storage-floating-shelf-01.validation.json",
+                       "blueprintUrl":  "/models/replenished-decor-storage-floating-shelf-01-blueprint.svg",
+                       "dimensions":  {
+                                          "width":  0.7,
+                                          "depth":  0.16,
+                                          "height":  0.08
+                                      },
+                       "metadata":  {
+                                        "category":  "storage",
+                                        "room":  "decor-storage",
+                                        "archetype":  "shelf",
+                                        "sourceArchetype":  "shelf",
+                                        "nameZh":  "悬浮搁板 补充款 01",
+                                        "styleVariant":  "warm-natural-wood-variant-01",
+                                        "complexity":  "medium",
+                                        "priority":  2,
+                                        "tags":  [
+                                                     "wall",
+                                                     "display",
+                                                     "storage",
+                                                     "storage-shelf",
+                                                     "replenishment",
+                                                     "blender-5.2",
+                                                     "decor-storage",
+                                                     "cute-cozy",
+                                                     "shelf",
+                                                     "household-replenishment"
+                                                 ],
+                                        "version":  "1.0.0",
+                                        "designer":  "Codex Object Studio replenishment pipeline",
+                                        "design_notes":  "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+                                        "collectionId":  "household-replenishment"
+                                    }
+                   },
+                   {
+                       "id":  "replenished-dining-dining-chair-01",
+                       "name":  "Dining Chair Replenishment 01",
+                       "description":  "Dining Chair Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+                       "version":  "1.0.0",
+                       "revision":  "1.0.0",
+                       "url":  "/models/replenished-dining-dining-chair-01.glb",
+                       "manifestUrl":  "/models/replenished-dining-dining-chair-01.manifest.json",
+                       "validationUrl":  "/models/replenished-dining-dining-chair-01.validation.json",
+                       "blueprintUrl":  "/models/replenished-dining-dining-chair-01-blueprint.svg",
+                       "dimensions":  {
+                                          "width":  0.4,
+                                          "depth":  0.42,
+                                          "height":  0.82
+                                      },
+                       "metadata":  {
+                                        "category":  "seating",
+                                        "room":  "dining",
+                                        "archetype":  "chair",
+                                        "sourceArchetype":  "chair",
+                                        "nameZh":  "餐椅 补充款 01",
+                                        "styleVariant":  "warm-natural-wood-variant-01",
+                                        "complexity":  "high",
+                                        "priority":  1,
+                                        "tags":  [
+                                                     "furniture",
+                                                     "seating",
+                                                     "dining",
+                                                     "dining-chair",
+                                                     "replenishment",
+                                                     "blender-5.2",
+                                                     "cute-cozy",
+                                                     "chair",
+                                                     "household-replenishment"
+                                                 ],
+                                        "version":  "1.0.0",
+                                        "designer":  "Codex Object Studio replenishment pipeline",
+                                        "design_notes":  "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+                                        "collectionId":  "household-replenishment"
                                     }
                    },
                    {
