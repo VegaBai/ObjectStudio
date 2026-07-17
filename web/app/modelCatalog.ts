@@ -36,6 +36,8 @@ export type AssetRecord = {
   dimensions?: AssetDimensions;
   room?: RoomId;
   category?: string;
+  archetype?: string;
+  sourceArchetype?: string;
   tags: string[];
   styleVariant?: string;
   complexity?: AssetComplexity;
@@ -130,6 +132,9 @@ function parseAssetRecord(value: unknown): AssetRecord | undefined {
     dimensions: readDimensions(value.dimensions),
     room: isRoomId(rawRoom) ? rawRoom : undefined,
     category: readString(value.category) ?? readString(metadata.category),
+    archetype: readString(value.archetype) ?? readString(metadata.archetype),
+    sourceArchetype:
+      readString(value.sourceArchetype) ?? readString(metadata.sourceArchetype),
     tags: readTags(value.tags, metadata.tags),
     styleVariant: readString(value.styleVariant) ?? readString(metadata.styleVariant),
     complexity: COMPLEXITIES.has(rawComplexity ?? "")
@@ -188,6 +193,8 @@ export function filterAssets(
         asset.nameZh,
         asset.description,
         asset.category,
+        asset.archetype,
+        asset.sourceArchetype,
         ...asset.tags,
         asset.room,
         roomDefinition?.nameZh,

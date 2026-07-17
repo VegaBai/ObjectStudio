@@ -118,6 +118,7 @@ test("extracts household metadata and revision fallbacks", () => {
       nameZh: assets[0].nameZh,
       room: assets[0].room,
       category: assets[0].category,
+      archetype: assets[0].archetype,
       revision: assets[0].revision,
       complexity: assets[0].complexity,
       priority: assets[0].priority,
@@ -127,6 +128,7 @@ test("extracts household metadata and revision fallbacks", () => {
       nameZh: "双人沙发",
       room: "living-room",
       category: "seating",
+      archetype: "sofa",
       revision: "1.0.0",
       complexity: "high",
       priority: 1,
@@ -148,6 +150,9 @@ test("supports Chinese, English, id, category, tag, and room filtering", () => {
     "kitchen-mug",
   ]);
   assert.deepEqual(filterAssets(assets, "seating cozy").map((asset) => asset.id), [
+    "living-room-sofa",
+  ]);
+  assert.deepEqual(filterAssets(assets, "sofa").map((asset) => asset.id), [
     "living-room-sofa",
   ]);
   assert.deepEqual(filterAssets(assets, "ceramic", "kitchen").map((asset) => asset.id), [
