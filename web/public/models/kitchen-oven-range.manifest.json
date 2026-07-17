@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-oven-range",
+  "name": "Oven Range",
+  "description": "Oven Range (烤箱灶台) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:50.428879+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-oven-range.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-oven-range.glb",
+    "blend": null,
+    "sha256": "f1deaeafaf08d2fe91f2938da15bef96c4565e24fafca1d17e974cf8cb824a9d",
+    "bytes": 104884
+  },
+  "geometry": {
+    "meshCount": 8,
+    "vertexCount": 1280,
+    "polygonCount": 1184,
+    "materialCount": 5,
+    "bounds": {
+      "min": [
+        -0.3799999952316284,
+        -0.33000001311302185,
+        0.0
+      ],
+      "max": [
+        0.3799999952316284,
+        0.33000001311302185,
+        0.9200004935264587
+      ],
+      "size": [
+        0.7599999904632568,
+        0.6600000262260437,
+        0.9200004935264587
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.76,
+      "depth": 0.66,
+      "height": 0.92
+    }
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "kitchen",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "烤箱灶台",
+    "styleVariant": "brushed-metal",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "appliance",
+      "cooking",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

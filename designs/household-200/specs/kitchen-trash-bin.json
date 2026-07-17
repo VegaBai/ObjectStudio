@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-trash-bin",
+  "name": "Kitchen Trash Bin",
+  "description": "Kitchen Trash Bin (厨房垃圾桶) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.36,
+    "depth": 0.3,
+    "height": 0.62
+  },
+  "metadata": {
+    "category": "utility",
+    "room": "kitchen",
+    "archetype": "container",
+    "sourceArchetype": "basket",
+    "nameZh": "厨房垃圾桶",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "waste",
+      "utility",
+      "floor",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.36,
+          0.3,
+          0.62
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.31
+      ],
+      "material": "light_wood",
+      "bevel": 0.036,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.3384,
+          0.282,
+          0.0744
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.5828
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.008928,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "label",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.1656,
+          0.0075,
+          0.1364
+        ]
+      },
+      "location": [
+        0,
+        -0.14625,
+        0.2976
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.0009,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

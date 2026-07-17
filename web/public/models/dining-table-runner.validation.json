@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:13:59.194360+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/098-dining-table-runner/models/dining-table-runner.glb",
+  "sourceSpec": "designs/household-200/specs/dining-table-runner.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 15432,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 2,
+    "meshCount": 1,
+    "materialCount": 1
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 384,
+    "polygonCount": 188,
+    "materialCount": 1,
+    "materials": [
+      "blush_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.699999988079071,
+        -0.1599999964237213,
+        0.0
+      ],
+      "max": [
+        0.699999988079071,
+        0.1599999964237213,
+        0.00800000037997961
+      ],
+      "size": [
+        1.399999976158142,
+        0.3199999928474426,
+        0.00800000037997961
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.4,
+      "actual": 1.399999976158142,
+      "tolerance": 0.041999999999999996
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.32,
+      "actual": 0.3199999928474426,
+      "tolerance": 0.0096
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.008,
+      "actual": 0.00800000037997961,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

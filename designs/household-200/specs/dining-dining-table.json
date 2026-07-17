@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "id": "dining-dining-table",
+  "name": "Dining Table",
+  "description": "Dining Table (餐桌) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 1.6,
+    "depth": 0.88,
+    "height": 0.76
+  },
+  "metadata": {
+    "category": "surface",
+    "room": "dining",
+    "archetype": "table",
+    "sourceArchetype": "table",
+    "nameZh": "餐桌",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "dining",
+      "wood",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "top",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          1.6,
+          0.88,
+          0.076
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.722
+      ],
+      "material": "light_wood",
+      "bevel": 0.00912,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0704,
+          0.0704,
+          0.684
+        ]
+      },
+      "location": [
+        -0.656,
+        -0.3432,
+        0.342
+      ],
+      "material": "warm_wood",
+      "bevel": 0.008448,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0704,
+          0.0704,
+          0.684
+        ]
+      },
+      "location": [
+        -0.656,
+        0.3432,
+        0.342
+      ],
+      "material": "warm_wood",
+      "bevel": 0.008448,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0704,
+          0.0704,
+          0.684
+        ]
+      },
+      "location": [
+        0.656,
+        -0.3432,
+        0.342
+      ],
+      "material": "warm_wood",
+      "bevel": 0.008448,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0704,
+          0.0704,
+          0.684
+        ]
+      },
+      "location": [
+        0.656,
+        0.3432,
+        0.342
+      ],
+      "material": "warm_wood",
+      "bevel": 0.008448,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "apron",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          1.312,
+          0.1056,
+          0.076
+        ]
+      },
+      "location": [
+        0,
+        0.308,
+        0.646
+      ],
+      "material": "butter_yellow",
+      "bevel": 0.00912,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

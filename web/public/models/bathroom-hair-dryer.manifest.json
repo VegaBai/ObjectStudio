@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bathroom-hair-dryer",
+  "name": "Hair Dryer",
+  "description": "Hair Dryer (吹风机) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:34.154627+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bathroom-hair-dryer.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bathroom-hair-dryer.glb",
+    "blend": null,
+    "sha256": "5e8374c759039d46b05871f3c964c8056d567c47e62be3554abb3de3810141d3",
+    "bytes": 58012
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 724,
+    "polygonCount": 772,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.11999998986721039,
+        -0.04999999701976776,
+        0.0
+      ],
+      "max": [
+        0.12000000476837158,
+        0.05000000819563866,
+        0.2199999988079071
+      ],
+      "size": [
+        0.23999999463558197,
+        0.10000000521540642,
+        0.2199999988079071
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.24,
+      "depth": 0.1,
+      "height": 0.22
+    }
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "bathroom",
+    "archetype": "electronics",
+    "sourceArchetype": "electronics",
+    "nameZh": "吹风机",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "appliance",
+      "grooming",
+      "handheld",
+      "bathroom",
+      "household-200",
+      "cute-cozy",
+      "electronics"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

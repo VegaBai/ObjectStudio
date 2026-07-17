@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-bedside-lamp",
+  "name": "Bedside Lamp",
+  "description": "Bedside Lamp (床头灯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:21.323268+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-bedside-lamp.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-bedside-lamp.glb",
+    "blend": null,
+    "sha256": "a50b56513a8d76bafca98a1b14f2a06c9c89a2ab0151d1d4ec966aeee3fde501",
+    "bytes": 55964
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 650,
+    "polygonCount": 654,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.11999999731779099,
+        -0.11999999731779099,
+        0.0
+      ],
+      "max": [
+        0.11999999731779099,
+        0.11999999731779099,
+        0.42000001668930054
+      ],
+      "size": [
+        0.23999999463558197,
+        0.23999999463558197,
+        0.42000001668930054
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.24,
+      "depth": 0.24,
+      "height": 0.42
+    }
+  },
+  "metadata": {
+    "category": "lighting",
+    "room": "bedroom",
+    "archetype": "lamp",
+    "sourceArchetype": "lamp",
+    "nameZh": "床头灯",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "lighting",
+      "bedside",
+      "ambient",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "lamp"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

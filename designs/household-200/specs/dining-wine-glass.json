@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "id": "dining-wine-glass",
+  "name": "Wine Glass",
+  "description": "Wine Glass (高脚杯) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.09,
+    "depth": 0.09,
+    "height": 0.22
+  },
+  "metadata": {
+    "category": "drinkware",
+    "room": "dining",
+    "archetype": "cup",
+    "sourceArchetype": "cup",
+    "nameZh": "高脚杯",
+    "styleVariant": "clear-glass",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "drinkware",
+      "glass",
+      "stemmed",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "cup"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "foot",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.045,
+        "depth": 0.0132
+      },
+      "location": [
+        0,
+        0,
+        0.0066
+      ],
+      "material": "glass",
+      "segments": 40,
+      "bevel": 0.001056,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "stem",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.00405,
+        "depth": 0.1012
+      },
+      "location": [
+        0,
+        0,
+        0.0638
+      ],
+      "material": "glass",
+      "segments": 24,
+      "bevel": 0.000324,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "bowl",
+      "primitive": "cone",
+      "dimensions": {
+        "radius1": 0.0099,
+        "radius2": 0.0396,
+        "depth": 0.088
+      },
+      "location": [
+        0,
+        0,
+        0.1584
+      ],
+      "material": "glass",
+      "segments": 40,
+      "bevel": 0.002376,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "rim",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.0414,
+        "minor_radius": 0.0036
+      },
+      "location": [
+        0,
+        0,
+        0.2164
+      ],
+      "material": "soft_white",
+      "segments": 40,
+      "minor_segments": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

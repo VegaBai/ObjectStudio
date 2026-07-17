@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:34.700099+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/150-entryway-keyring/models/entryway-keyring.glb",
+  "sourceSpec": "designs/household-200/specs/entryway-keyring.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 44684,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 4,
+    "meshCount": 3,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1030,
+    "polygonCount": 1244,
+    "materialCount": 3,
+    "materials": [
+      "butter_yellow",
+      "charcoal",
+      "cream_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.0299999937415123,
+        -0.01499999687075615,
+        0.0
+      ],
+      "max": [
+        0.030000004917383194,
+        0.015000001527369022,
+        0.012000000104308128
+      ],
+      "size": [
+        0.05999999865889549,
+        0.02999999839812517,
+        0.012000000104308128
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.06,
+      "actual": 0.05999999865889549,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.03,
+      "actual": 0.02999999839812517,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.012,
+      "actual": 0.012000000104308128,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

@@ -2,7 +2,7 @@
 
 这个仓库把“描述一个生活小物”串成一条可重复执行、可版本管理的生产链：Codex 编写参数化设计规格，Blender 在无界面模式下生成真正的网格与材质，管线导出并校验 GLB，Three.js 工作室再把交付模型加入可交互的三维场景。
 
-当前示例物件是 `pocket-lamp`（便携氛围灯）。设计规格、图纸、构建记录和网站使用的 GLB 都作为可追溯资产保留在仓库中；`work/` 只存放可重新生成的中间文件。
+仓库目前包含一套完整的温馨风格家庭资产库：10 个房间分类、每类 20 件，共 200 件常见生活小物；另保留 `pocket-lamp`（便携氛围灯）作为最小单模型示例。每件资产的设计规格、图纸、构建记录、验证报告和网站使用的 GLB 都可追溯；`work/` 只存放可重新生成的中间文件。
 
 私有在线工作室：[Object Studio](https://object-studio-3d.vegabeyond.chatgpt.site)（使用当前 ChatGPT 工作区身份登录）。
 
@@ -33,6 +33,8 @@ scripts/generate-model.ps1                 统一编排入口
 ```text
 .
 ├─ designs/
+│  ├─ household-200/          # 200 件资产库存、规格、风格指南与全量审计
+│  │  └─ specs/<slug>/        # 每件物品的 model_spec.json 与 blueprint.svg
 │  └─ pocket-lamp/
 │     ├─ model_spec.json       # Codex 生成/维护的设计规格
 │     ├─ codex-design-prompt.md # 让 Codex 产出合规规格的提示模板
@@ -43,8 +45,12 @@ scripts/generate-model.ps1                 统一编排入口
 │  ├─ blueprint.py             # 从同一规格绘制 SVG 技术图纸
 │  ├─ build_model.py           # 在 Blender 中构造模型并导出 GLB
 │  └─ validate_glb.py          # 校验 GLB 交付文件
+├─ pipeline/collection/
+│  ├─ compile_specs.py         # 将库存编译成 200 份参数化规格
+│  └─ validate_collection.py   # 全量库存、规格、目录与交付资产审计
 ├─ scripts/
-│  └─ generate-model.ps1       # 从规格到交付资产的一键入口
+│  ├─ generate-model.ps1       # 从单份规格到交付资产的一键入口
+│  └─ generate-collection.ps1  # Blender 5.2 批量生成入口
 ├─ web/
 │  ├─ app/                     # React/Three.js 工作室界面
 │  └─ public/models/           # GLB、清单、验证报告、图纸和 catalog.json
@@ -107,7 +113,27 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass `
 .\scripts\generate-model.ps1 -Spec designs\pocket-lamp\model_spec.json
 ```
 
-### 3. 启动 Three.js 工作室
+### 3. 生成并审计 200 件家庭资产
+
+规格已经提交到仓库。需要从规格重新生成全部 GLB、manifest、验证报告和图纸时运行：
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass `
+  -File .\scripts\generate-collection.ps1 `
+  -BlenderExecutable "C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" `
+  -Parallelism 4 `
+  -Resume
+```
+
+`-Resume` 会跳过已经完整交付的资产；也可用 `-Room kitchen` 或 `-Id mug` 只生成指定范围。全量一致性检查：
+
+```powershell
+python .\pipeline\collection\validate_collection.py --phase all
+```
+
+成功结果应为 200 份规格、200 个家庭 GLB、每个房间恰好 20 件，并在 `designs/household-200/audit-report.json` 中记录零错误、零警告。
+
+### 4. 启动 Three.js 工作室
 
 ```powershell
 cd web
@@ -141,7 +167,7 @@ web/public/models/pocket-lamp.glb
 - `units` 固定为 `meters`；规格坐标采用右手系、Z 轴向上；`origin` 为 `ground_center` 或 `center`；`dimensions` 用正数声明整体 `width`、`depth`、`height`。
 - `metadata` 至少包含 `category`、唯一的 `tags` 和 `version`，还可记录 `designer`、`license`、`design_notes`。
 - `materials` 至少有一个材质。每个材质包含线性空间的 `base_color`、`metallic`、`roughness`；发光材质可增加 `emission_color` 与 `emission_strength`。
-- `parts` 至少有一个部件，名称限 ASCII 字母、数字、下划线或连字符，并引用一个已声明材质。支持 `box`、`cylinder`、`cone`、`sphere`、`torus`；每种 primitive 只填写其需要的尺寸字段。
+- `parts` 至少有一个部件，名称限 ASCII 字母、数字、下划线或连字符，并引用一个已声明材质。支持 `box`、`cylinder`、`cone`、`sphere`、`ellipsoid`、`torus`；每种 primitive 只填写其需要的尺寸字段。
 - 部件位置使用 `location: [x, y, z]`，可选 `rotation_deg`、细分数量、倒角和光滑着色。`validation` 可调整绝对包围盒容差 `bounds_tolerance_m` 与相对容差 `bounds_relative_tolerance`。
 
 交付到网站的文件必须满足以下约束：
@@ -174,19 +200,19 @@ web/public/models/pocket-lamp.glb
 
 ## 网站操作
 
-工作室启动时读取 `/models/catalog.json`，左侧“模型库”会自动出现管线交付资产。单击“＋ 加入”即可添加实例；同一 GLB 可多次添加，每个实例都有独立位置、旋转、缩放、可见性和锁定状态。目录卡片的“查看图纸”会在新标签页打开对应 SVG。“导入 GLB”支持点击选择或把 `.glb` 拖入页面，并会立即把本地模型加入当前场景。
+工作室启动时读取 `/models/catalog.json`，左侧“模型库”会自动出现 201 个管线交付资产，其中 200 件属于家庭资产库。可以按中英文名称、ID、分类或标签搜索，并在 10 个房间分类间筛选。单击“＋ 加入”会把实例放入当前目标房间；同一 GLB 可多次添加，每个实例都有独立房间、位置、旋转、缩放、可见性和锁定状态。目录卡片的“查看图纸”会在新标签页打开对应 SVG。“导入 GLB”支持点击选择或把 `.glb` 拖入页面，并会立即把本地模型加入当前场景。
 
 视口与编辑操作：
 
 - 左键轻点模型或在右侧“场景层级”中单击条目进行选择；左键拖动环绕相机、右键拖动平移、滚轮缩放。“重置相机”按钮会恢复默认视角。
 - 工具栏的 `W` / `E` / `R` 分别切换移动、旋转、缩放。可以拖动三维操纵器，也可以在“属性”面板精确填写位置（米）、旋转（度）和缩放；“可见”控制导出与预览，“锁定”可避免误拖操纵器。
 - `Ctrl/⌘ + Z` 撤销，`Ctrl/⌘ + Shift + Z` 重做，`Ctrl/⌘ + S` 保存场景 JSON，`Delete`/`Backspace` 删除选中实例。工具栏还提供撤销、重做、复制和删除按钮。
-- 视口顶部可切换“摄影棚”“暖光”“夜景”，只改变预览环境，不修改源模型材质。
+- 视口顶部可切换当前房间或整屋视图，并可在“摄影棚”“暖光”“夜景”间切换；这些操作只改变视图或预览环境，不修改源模型材质。
 
 场景保存与交付：
 
-- “保存场景”下载 `object-studio.scene.json`，记录灯光环境、资产引用和所有实例变换；“载入场景”恢复这种 JSON。正式 catalog 资产可在刷新后继续解析，本地 GLB 二进制不会嵌入 JSON，因此仍需单独保留原文件。
-- “导出场景 GLB”把当前所有可见实例及其变换打包为 `object-studio-scene.glb`。请等视口状态显示模型已载入后再导出。
+- “保存场景”下载 schema v2 的 `object-studio.scene.json`，记录 10 个房间、稳定资产引用、灯光环境、相机和所有实例变换；“载入场景”支持严格校验 v2，并可迁移旧版 v1。缺失资产会明确报告，不会静默丢失。本地 GLB 二进制不会嵌入 JSON，因此仍需单独保留原文件。
+- “导出场景 GLB”会等待全部模型模板载入，再按房间层级把所有可见实例及其变换打包为 `object-studio-scene.glb`。
 - 本地导入只使用浏览器临时 URL，不会上传文件、写入服务器或自动更新 `catalog.json`；若它需要成为正式模型，应为其补齐设计规格并运行 Blender 管线。
 
 浏览器不会反向覆写 `model_spec.json` 或单体 GLB。模型形体和材质的源头仍是设计规格与 Blender 生成器；若模型加载失败，先核对 catalog URL 与文件名大小写，再重新执行生成脚本并查看验证报告。

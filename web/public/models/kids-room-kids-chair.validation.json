@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:03.632033+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/165-kids-room-kids-chair/models/kids-room-kids-chair.glb",
+  "sourceSpec": "designs/household-200/specs/kids-room-kids-chair.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 80972,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 7,
+    "meshCount": 6,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 2304,
+    "polygonCount": 1128,
+    "materialCount": 2,
+    "materials": [
+      "blush_fabric",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.1899999976158142,
+        -0.20000000298023224,
+        0.0
+      ],
+      "max": [
+        0.1899999976158142,
+        0.20000000298023224,
+        0.6200000047683716
+      ],
+      "size": [
+        0.3799999952316284,
+        0.4000000059604645,
+        0.6200000047683716
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.38,
+      "actual": 0.3799999952316284,
+      "tolerance": 0.0114
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.4,
+      "actual": 0.4000000059604645,
+      "tolerance": 0.012
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.62,
+      "actual": 0.6200000047683716,
+      "tolerance": 0.0186
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

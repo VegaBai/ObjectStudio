@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-coat-rack",
+  "name": "Bedroom Coat Rack",
+  "description": "Bedroom Coat Rack (卧室衣帽架) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:44.036007+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-coat-rack.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-coat-rack.glb",
+    "blend": null,
+    "sha256": "c009bd321fac90af85c24a5d26190fe68d0e52873f76d248b47f6b83ed9d1496",
+    "bytes": 70752
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.23999999463558197,
+        -0.23999999463558197,
+        0.0
+      ],
+      "max": [
+        0.23999999463558197,
+        0.23999999463558197,
+        1.7200000286102295
+      ],
+      "size": [
+        0.47999998927116394,
+        0.47999998927116394,
+        1.7200000286102295
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.48,
+      "depth": 0.48,
+      "height": 1.72
+    }
+  },
+  "metadata": {
+    "category": "clothing-storage",
+    "room": "bedroom",
+    "archetype": "hanger",
+    "sourceArchetype": "hanger",
+    "nameZh": "卧室衣帽架",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 3,
+    "tags": [
+      "furniture",
+      "clothing",
+      "vertical",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "hanger"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

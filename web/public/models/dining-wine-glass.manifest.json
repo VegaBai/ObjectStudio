@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "dining-wine-glass",
+  "name": "Wine Glass",
+  "description": "Wine Glass (高脚杯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:36.336213+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/dining-wine-glass.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "dining-wine-glass.glb",
+    "blend": null,
+    "sha256": "b119e791d97f7ae2716b1ca8f4ec87b0f01fce822c33dfbd998deaf94c809527",
+    "bytes": 73956
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1312,
+    "polygonCount": 1214,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.04500000178813934,
+        -0.04500000178813934,
+        0.0
+      ],
+      "max": [
+        0.04500000178813934,
+        0.04500000178813934,
+        0.2199999988079071
+      ],
+      "size": [
+        0.09000000357627869,
+        0.09000000357627869,
+        0.2199999988079071
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.09,
+      "depth": 0.09,
+      "height": 0.22
+    }
+  },
+  "metadata": {
+    "category": "drinkware",
+    "room": "dining",
+    "archetype": "cup",
+    "sourceArchetype": "cup",
+    "nameZh": "高脚杯",
+    "styleVariant": "clear-glass",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "drinkware",
+      "glass",
+      "stemmed",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "cup"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

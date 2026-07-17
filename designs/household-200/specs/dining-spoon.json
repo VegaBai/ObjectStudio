@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "id": "dining-spoon",
+  "name": "Dining Spoon",
+  "description": "Dining Spoon (餐勺) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.04,
+    "depth": 0.2,
+    "height": 0.018
+  },
+  "metadata": {
+    "category": "cutlery",
+    "room": "dining",
+    "archetype": "tool",
+    "sourceArchetype": "tool",
+    "nameZh": "餐勺",
+    "styleVariant": "brushed-metal",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "cutlery",
+      "metal",
+      "table-setting",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    }
+  },
+  "parts": [
+    {
+      "name": "bowl",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.04,
+          0.064,
+          0.018
+        ]
+      },
+      "location": [
+        0,
+        -0.068,
+        0.009
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "handle",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0096,
+          0.136,
+          0.01044
+        ]
+      },
+      "location": [
+        0,
+        0.032,
+        0.00522
+      ],
+      "material": "charcoal",
+      "bevel": 0.001152,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle_tip",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.012,
+          0.024,
+          0.01224
+        ]
+      },
+      "location": [
+        0,
+        0.088,
+        0.00612
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

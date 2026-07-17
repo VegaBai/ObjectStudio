@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "id": "dining-table-knife",
+  "name": "Table Knife",
+  "description": "Table Knife (餐刀) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.022,
+    "depth": 0.22,
+    "height": 0.012
+  },
+  "metadata": {
+    "category": "cutlery",
+    "room": "dining",
+    "archetype": "tool",
+    "sourceArchetype": "tool",
+    "nameZh": "餐刀",
+    "styleVariant": "brushed-metal",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "cutlery",
+      "metal",
+      "table-setting",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "blade",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.022,
+          0.1364,
+          0.012
+        ]
+      },
+      "location": [
+        0,
+        -0.0418,
+        0.006
+      ],
+      "material": "glass",
+      "bevel": 0.00144,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.01584,
+          0.0924,
+          0.01032
+        ]
+      },
+      "location": [
+        0,
+        0.0638,
+        0.00516
+      ],
+      "material": "warm_wood",
+      "bevel": 0.001238,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rivet",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.00156
+      },
+      "location": [
+        0,
+        0.0638,
+        0.00864
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

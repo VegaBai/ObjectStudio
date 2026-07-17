@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:55.399974+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/193-decor-storage-decorative-bowl/models/decor-storage-decorative-bowl.glb",
+  "sourceSpec": "designs/household-200/specs/decor-storage-decorative-bowl.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 73128,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 4,
+    "meshCount": 3,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1797,
+    "polygonCount": 2680,
+    "materialCount": 3,
+    "materials": [
+      "cream_fabric",
+      "sage_paint",
+      "soft_white"
+    ],
+    "bounds": {
+      "min": [
+        -0.12999999523162842,
+        -0.12999999523162842,
+        0.0
+      ],
+      "max": [
+        0.12999999523162842,
+        0.12999999523162842,
+        0.10999999940395355
+      ],
+      "size": [
+        0.25999999046325684,
+        0.25999999046325684,
+        0.10999999940395355
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.26,
+      "actual": 0.25999999046325684,
+      "tolerance": 0.0078
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.26,
+      "actual": 0.25999999046325684,
+      "tolerance": 0.0078
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.11,
+      "actual": 0.10999999940395355,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

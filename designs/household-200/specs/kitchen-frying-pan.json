@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-frying-pan",
+  "name": "Frying Pan",
+  "description": "Frying Pan (平底煎锅) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.48,
+    "depth": 0.28,
+    "height": 0.08
+  },
+  "metadata": {
+    "category": "cookware",
+    "room": "kitchen",
+    "archetype": "cookware",
+    "sourceArchetype": "cookware",
+    "nameZh": "平底煎锅",
+    "styleVariant": "brushed-metal",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "cookware",
+      "metal",
+      "stovetop",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "pan_body",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.14,
+        "depth": 0.0512
+      },
+      "location": [
+        -0.1,
+        0,
+        0.0256
+      ],
+      "material": "charcoal",
+      "segments": 44,
+      "bevel": 0.004096,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "pan_rim",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.1336,
+        "minor_radius": 0.0064
+      },
+      "location": [
+        -0.1,
+        0,
+        0.0736
+      ],
+      "material": "cream_fabric",
+      "segments": 44,
+      "minor_segments": 12,
+      "smooth": true
+    },
+    {
+      "name": "cooking_surface",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.1036,
+        "depth": 0.004
+      },
+      "location": [
+        -0.1,
+        0,
+        0.0576
+      ],
+      "material": "butter_yellow",
+      "segments": 44,
+      "bevel": 0.00032,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "handle",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2,
+          0.0672,
+          0.0224
+        ]
+      },
+      "location": [
+        0.14,
+        0,
+        0.044
+      ],
+      "material": "warm_wood",
+      "bevel": 0.002688,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

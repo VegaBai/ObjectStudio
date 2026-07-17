@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-sleeping-pillow",
+  "name": "Sleeping Pillow",
+  "description": "Sleeping Pillow (睡眠枕) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:21.517641+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-sleeping-pillow.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-sleeping-pillow.glb",
+    "blend": null,
+    "sha256": "bb07f14ec8249045627756f04ee2f774f7bf73d6a8c75870ac2e44b26e2563f9",
+    "bytes": 15564
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 266,
+    "polygonCount": 288,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.3399999439716339,
+        -0.2099999636411667,
+        0.0
+      ],
+      "max": [
+        0.34000006318092346,
+        0.21000002324581146,
+        0.18000000715255737
+      ],
+      "size": [
+        0.6800000071525574,
+        0.41999998688697815,
+        0.18000000715255737
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.68,
+      "depth": 0.42,
+      "height": 0.18
+    }
+  },
+  "metadata": {
+    "category": "bedding",
+    "room": "bedroom",
+    "archetype": "cushion",
+    "sourceArchetype": "cushion",
+    "nameZh": "睡眠枕",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "bedding",
+      "soft",
+      "sleep",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "cushion"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

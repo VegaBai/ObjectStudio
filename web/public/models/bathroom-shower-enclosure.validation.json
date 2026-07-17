@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:14.138599+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/105-bathroom-shower-enclosure/models/bathroom-shower-enclosure.glb",
+  "sourceSpec": "designs/household-200/specs/bathroom-shower-enclosure.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 124488,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 10,
+    "meshCount": 9,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 9,
+    "vertexCount": 3395,
+    "polygonCount": 2032,
+    "materialCount": 4,
+    "materials": [
+      "butter_yellow",
+      "charcoal",
+      "glass",
+      "soft_white"
+    ],
+    "bounds": {
+      "min": [
+        -0.46000000834465027,
+        -0.46000000834465027,
+        0.0
+      ],
+      "max": [
+        0.46000000834465027,
+        0.46000000834465027,
+        2.049999952316284
+      ],
+      "size": [
+        0.9200000166893005,
+        0.9200000166893005,
+        2.049999952316284
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.92,
+      "actual": 0.9200000166893005,
+      "tolerance": 0.0276
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.92,
+      "actual": 0.9200000166893005,
+      "tolerance": 0.0276
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 2.05,
+      "actual": 2.049999952316284,
+      "tolerance": 0.06149999999999999
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-ironing-board",
+  "name": "Ironing Board",
+  "description": "Ironing Board (熨衣板) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:48.829186+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-ironing-board.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-ironing-board.glb",
+    "blend": null,
+    "sha256": "16477809d12b4b4b5f51ff94801ff37d4a8dc63a49a0884e8926fdca2993096f",
+    "bytes": 82396
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.625,
+        -0.1899999976158142,
+        0.0
+      ],
+      "max": [
+        0.625,
+        0.1899999976158142,
+        0.9000000357627869
+      ],
+      "size": [
+        1.25,
+        0.3799999952316284,
+        0.9000000357627869
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.25,
+      "depth": 0.38,
+      "height": 0.9
+    }
+  },
+  "metadata": {
+    "category": "clothing-care",
+    "room": "laundry",
+    "archetype": "table",
+    "sourceArchetype": "table",
+    "nameZh": "熨衣板",
+    "styleVariant": "compact-modern",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "laundry",
+      "ironing",
+      "folding",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

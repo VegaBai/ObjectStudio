@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "study-wastebasket",
+  "name": "Study Wastebasket",
+  "description": "Study Wastebasket (书房废纸篓) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.28,
+    "depth": 0.28,
+    "height": 0.34
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "study",
+    "archetype": "container",
+    "sourceArchetype": "basket",
+    "nameZh": "书房废纸篓",
+    "styleVariant": "woven-cozy",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "basket",
+      "paper",
+      "floor",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.28,
+          0.28,
+          0.34
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.17
+      ],
+      "material": "light_wood",
+      "bevel": 0.0336,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2632,
+          0.2632,
+          0.0408
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.3196
+      ],
+      "material": "butter_yellow",
+      "bevel": 0.004896,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "label",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.1288,
+          0.007,
+          0.0748
+        ]
+      },
+      "location": [
+        0,
+        -0.1365,
+        0.1632
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

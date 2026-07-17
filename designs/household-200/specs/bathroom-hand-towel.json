@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "bathroom-hand-towel",
+  "name": "Hand Towel",
+  "description": "Hand Towel (擦手巾) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.35,
+    "depth": 0.06,
+    "height": 0.55
+  },
+  "metadata": {
+    "category": "textile",
+    "room": "bathroom",
+    "archetype": "textile",
+    "sourceArchetype": "textile",
+    "nameZh": "擦手巾",
+    "styleVariant": "woven-cozy",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "textile",
+      "hanging",
+      "bathroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "textile",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.35,
+          0.06,
+          0.55
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.275
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.0072,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

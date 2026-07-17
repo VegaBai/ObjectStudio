@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "id": "entryway-tote-bag",
+  "name": "Canvas Tote Bag",
+  "description": "Canvas Tote Bag (手提袋) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.4,
+    "depth": 0.08,
+    "height": 0.42
+  },
+  "metadata": {
+    "category": "personal",
+    "room": "entryway",
+    "archetype": "bag",
+    "sourceArchetype": "bag",
+    "nameZh": "手提袋",
+    "styleVariant": "woven-cozy",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "bag",
+      "canvas",
+      "personal",
+      "entryway",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.4,
+          0.08,
+          0.3108
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1554
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.0096,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "strap_left",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0064,
+          0.0144,
+          0.1092
+        ]
+      },
+      "location": [
+        -0.112,
+        0,
+        0.3654
+      ],
+      "material": "warm_wood",
+      "bevel": 0.000768,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "strap_right",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0064,
+          0.0144,
+          0.1092
+        ]
+      },
+      "location": [
+        0.112,
+        0,
+        0.3654
+      ],
+      "material": "warm_wood",
+      "bevel": 0.000768,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "strap_top",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.248,
+          0.0144,
+          0.0336
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.4032
+      ],
+      "material": "warm_wood",
+      "bevel": 0.001728,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "pocket",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.224,
+          0.0032,
+          0.118104
+        ]
+      },
+      "location": [
+        0,
+        -0.0384,
+        0.130536
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.0004,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

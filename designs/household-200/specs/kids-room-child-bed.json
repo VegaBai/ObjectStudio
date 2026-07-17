@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "kids-room-child-bed",
+  "name": "Child Single Bed",
+  "description": "Child Single Bed (儿童单人床) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.92,
+    "depth": 1.9,
+    "height": 0.76
+  },
+  "metadata": {
+    "category": "sleeping",
+    "room": "kids-room",
+    "archetype": "bed",
+    "sourceArchetype": "bed",
+    "nameZh": "儿童单人床",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "sleep",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "bed"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.92,
+          1.9,
+          0.1672
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0836
+      ],
+      "material": "warm_wood",
+      "bevel": 0.020064,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "mattress",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.8832,
+          1.672,
+          0.1748
+        ]
+      },
+      "location": [
+        0,
+        -0.076,
+        0.2546
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.020976,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "headboard",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.92,
+          0.19,
+          0.76
+        ]
+      },
+      "location": [
+        0,
+        0.855,
+        0.38
+      ],
+      "material": "sage_paint",
+      "bevel": 0.0228,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "blanket",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.7912,
+          0.855,
+          0.0608
+        ]
+      },
+      "location": [
+        0,
+        -0.342,
+        0.3724
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.007296,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "pillow",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.4416,
+          0.38,
+          0.0836
+        ]
+      },
+      "location": [
+        0,
+        0.475,
+        0.3838
+      ],
+      "material": "soft_white",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

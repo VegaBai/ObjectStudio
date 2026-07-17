@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "decor-storage-table-vase",
+  "name": "Table Vase",
+  "description": "Table Vase (桌面花瓶) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.18,
+    "depth": 0.18,
+    "height": 0.3
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "bottle",
+    "sourceArchetype": "vase",
+    "nameZh": "桌面花瓶",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "decor",
+      "ceramic",
+      "tabletop",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "bottle"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.09,
+        "depth": 0.024
+      },
+      "location": [
+        0,
+        0,
+        0.012
+      ],
+      "material": "terracotta",
+      "segments": 40,
+      "bevel": 0.00192,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "body",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1656,
+          0.1656,
+          0.204
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.12
+      ],
+      "material": "terracotta",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "neck",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0306,
+        "depth": 0.078
+      },
+      "location": [
+        0,
+        0,
+        0.237
+      ],
+      "material": "soft_white",
+      "segments": 36,
+      "bevel": 0.002448,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "lip",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.0261,
+        "minor_radius": 0.0081
+      },
+      "location": [
+        0,
+        0,
+        0.2919
+      ],
+      "material": "sage_paint",
+      "segments": 36,
+      "minor_segments": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

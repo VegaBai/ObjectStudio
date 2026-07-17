@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "id": "entryway-key-tray",
+  "name": "Key Tray",
+  "description": "Key Tray (钥匙托盘) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.24,
+    "depth": 0.16,
+    "height": 0.035
+  },
+  "metadata": {
+    "category": "organizer",
+    "room": "entryway",
+    "archetype": "plate",
+    "sourceArchetype": "plate",
+    "nameZh": "钥匙托盘",
+    "styleVariant": "clean-ceramic",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "organizer",
+      "keys",
+      "tabletop",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "plate"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "tray_base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.24,
+          0.16,
+          0.01575
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.007875
+      ],
+      "material": "soft_white",
+      "bevel": 0.00189,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim_left",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0112,
+          0.16,
+          0.0119
+        ]
+      },
+      "location": [
+        -0.1144,
+        0,
+        0.02905
+      ],
+      "material": "sage_paint",
+      "bevel": 0.001344,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim_right",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0112,
+          0.16,
+          0.0119
+        ]
+      },
+      "location": [
+        0.1144,
+        0,
+        0.02905
+      ],
+      "material": "sage_paint",
+      "bevel": 0.001344,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim_front",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2064,
+          0.0112,
+          0.0119
+        ]
+      },
+      "location": [
+        0,
+        -0.0744,
+        0.02905
+      ],
+      "material": "sage_paint",
+      "bevel": 0.001344,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim_back",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2064,
+          0.0112,
+          0.0119
+        ]
+      },
+      "location": [
+        0,
+        0.0744,
+        0.02905
+      ],
+      "material": "sage_paint",
+      "bevel": 0.001344,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

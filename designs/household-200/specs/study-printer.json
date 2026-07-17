@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "id": "study-printer",
+  "name": "Desktop Printer",
+  "description": "Desktop Printer (打印机) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.45,
+    "depth": 0.38,
+    "height": 0.22
+  },
+  "metadata": {
+    "category": "electronics",
+    "room": "study",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "打印机",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "electronics",
+      "office",
+      "appliance",
+      "study",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.45,
+          0.38,
+          0.22
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.11
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.0264,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "top_lid",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.369,
+          0.266,
+          0.011
+        ]
+      },
+      "location": [
+        0,
+        0.0152,
+        0.2145
+      ],
+      "material": "sage_paint",
+      "bevel": 0.00132,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "output_slot",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.279,
+          0.0133,
+          0.0374
+        ]
+      },
+      "location": [
+        0,
+        -0.18335,
+        0.0792
+      ],
+      "material": "charcoal",
+      "bevel": 0.001596,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "paper",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.234,
+          0.1064,
+          0.011
+        ]
+      },
+      "location": [
+        0,
+        -0.1216,
+        0.055
+      ],
+      "material": "soft_white",
+      "bevel": 0.00132,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

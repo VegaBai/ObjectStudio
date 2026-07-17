@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:25.984292+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/016-living-room-indoor-plant/models/living-room-indoor-plant.glb",
+  "sourceSpec": "designs/household-200/specs/living-room-indoor-plant.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 98300,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 8,
+    "meshCount": 7,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 2243,
+    "polygonCount": 3144,
+    "materialCount": 2,
+    "materials": [
+      "butter_yellow",
+      "sage_paint"
+    ],
+    "bounds": {
+      "min": [
+        -0.28999996185302734,
+        -0.28999996185302734,
+        0.0
+      ],
+      "max": [
+        0.2900000214576721,
+        0.2900000214576721,
+        1.149999976158142
+      ],
+      "size": [
+        0.5799999833106995,
+        0.5799999833106995,
+        1.149999976158142
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.58,
+      "actual": 0.5799999833106995,
+      "tolerance": 0.0174
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.58,
+      "actual": 0.5799999833106995,
+      "tolerance": 0.0174
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.15,
+      "actual": 1.149999976158142,
+      "tolerance": 0.034499999999999996
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

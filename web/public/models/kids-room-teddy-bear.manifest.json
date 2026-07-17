@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-teddy-bear",
+  "name": "Teddy Bear",
+  "description": "Teddy Bear (泰迪熊) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:02.180726+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-teddy-bear.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-teddy-bear.glb",
+    "blend": null,
+    "sha256": "bb5e3be0843b1a72ebee00e2fef8dd441c26eee12f47c5fead482298f6a5ba3d",
+    "bytes": 174644
+  },
+  "geometry": {
+    "meshCount": 12,
+    "vertexCount": 3192,
+    "polygonCount": 3456,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.1599999964237213,
+        -0.11999999731779099,
+        0.0
+      ],
+      "max": [
+        0.1600000113248825,
+        0.12000001221895218,
+        0.4599999785423279
+      ],
+      "size": [
+        0.3200000077486038,
+        0.24000000953674316,
+        0.4599999785423279
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.32,
+      "depth": 0.24,
+      "height": 0.46
+    }
+  },
+  "metadata": {
+    "category": "toy",
+    "room": "kids-room",
+    "archetype": "toy",
+    "sourceArchetype": "toy",
+    "nameZh": "泰迪熊",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "toy",
+      "plush",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

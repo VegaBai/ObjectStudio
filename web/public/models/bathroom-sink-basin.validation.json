@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:07.003585+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/102-bathroom-sink-basin/models/bathroom-sink-basin.glb",
+  "sourceSpec": "designs/household-200/specs/bathroom-sink-basin.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 98288,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 8,
+    "meshCount": 7,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 2627,
+    "polygonCount": 1656,
+    "materialCount": 4,
+    "materials": [
+      "charcoal",
+      "cream_fabric",
+      "glass",
+      "soft_white"
+    ],
+    "bounds": {
+      "min": [
+        -0.28999999165534973,
+        -0.22499999403953552,
+        0.0
+      ],
+      "max": [
+        0.28999999165534973,
+        0.22499999403953552,
+        0.1599999964237213
+      ],
+      "size": [
+        0.5799999833106995,
+        0.44999998807907104,
+        0.1599999964237213
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.58,
+      "actual": 0.5799999833106995,
+      "tolerance": 0.0174
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.45,
+      "actual": 0.44999998807907104,
+      "tolerance": 0.0135
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.16,
+      "actual": 0.1599999964237213,
+      "tolerance": 0.0048
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

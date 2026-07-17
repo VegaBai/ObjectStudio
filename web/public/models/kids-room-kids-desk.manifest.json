@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-kids-desk",
+  "name": "Kids Study Desk",
+  "description": "Kids Study Desk (儿童书桌) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:56.225649+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-kids-desk.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-kids-desk.glb",
+    "blend": null,
+    "sha256": "bdfad768afec807b2c470612353669cbb7dd5a0647cc7dcc2bb31ed2e1608663",
+    "bytes": 82472
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.4749999940395355,
+        -0.25999999046325684,
+        0.0
+      ],
+      "max": [
+        0.4749999940395355,
+        0.25999999046325684,
+        0.6499999761581421
+      ],
+      "size": [
+        0.949999988079071,
+        0.5199999809265137,
+        0.6499999761581421
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.95,
+      "depth": 0.52,
+      "height": 0.65
+    }
+  },
+  "metadata": {
+    "category": "work-surface",
+    "room": "kids-room",
+    "archetype": "table",
+    "sourceArchetype": "desk",
+    "nameZh": "儿童书桌",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "study",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

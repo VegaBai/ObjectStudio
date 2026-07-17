@@ -36,10 +36,11 @@ test("server-renders the Object Studio application shell", async () => {
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape|react-loading-skeleton/i);
 });
 
-test("ships a validated model catalog and GLB artifact", async () => {
-  const [catalogSource, validationSource, glb, page, layout, packageJson] =
+test("ships the validated 200-model household catalog and GLB artifacts", async () => {
+  const [catalogSource, inventorySource, validationSource, glb, page, layout, packageJson] =
     await Promise.all([
       readFile(new URL("../public/models/catalog.json", import.meta.url), "utf8"),
+      readFile(new URL("../../designs/household-200/inventory.json", import.meta.url), "utf8"),
       readFile(
         new URL("../public/models/pocket-lamp.validation.json", import.meta.url),
         "utf8",
@@ -51,19 +52,29 @@ test("ships a validated model catalog and GLB artifact", async () => {
     ]);
 
   const catalog = JSON.parse(catalogSource);
+  const inventory = JSON.parse(inventorySource);
   const validation = JSON.parse(validationSource);
 
   assert.equal(catalog.schemaVersion, 1);
-  assert.equal(catalog.models.length, 1);
-  assert.equal(catalog.models[0].id, "pocket-lamp");
-  assert.equal(catalog.models[0].url, "/models/pocket-lamp.glb");
+  assert.equal(catalog.models.length, 201);
+  const pocketLamp = catalog.models.find((model) => model.id === "pocket-lamp");
+  assert.ok(pocketLamp);
+  assert.equal(pocketLamp.url, "/models/pocket-lamp.glb");
+  const household = catalog.models.filter((model) => model.metadata?.tags?.includes("household-200"));
+  assert.equal(household.length, 200);
+  assert.deepEqual(
+    household.map((model) => model.id).sort(),
+    inventory.items.map((item) => item.id).sort(),
+  );
+  const roomCounts = Object.groupBy(household, (model) => model.metadata.room);
+  for (const room of inventory.rooms) assert.equal(roomCounts[room.id]?.length, 20);
   assert.equal(validation.passed, true);
   assert.equal(glb.subarray(0, 4).toString("ascii"), "glTF");
   assert.ok(glb.byteLength > 100_000);
 
   assert.match(page, /StudioClient/);
   assert.match(layout, /Object Studio/);
-  assert.match(layout, /\/og\.png/);
+  assert.match(layout, /\/objectstudio-social-card\.png/);
   assert.match(packageJson, /"three": "0\.180\.0"/);
   assert.doesNotMatch(packageJson, /react-loading-skeleton/);
 
@@ -71,6 +82,12 @@ test("ships a validated model catalog and GLB artifact", async () => {
     access(new URL("../public/models/pocket-lamp-blueprint.svg", import.meta.url)),
     access(new URL("../public/models/pocket-lamp.manifest.json", import.meta.url)),
     access(new URL("../public/favicon.svg", import.meta.url)),
-    access(new URL("../public/og.png", import.meta.url)),
+    access(new URL("../public/objectstudio-social-card.png", import.meta.url)),
+    ...household.flatMap((model) => [
+      access(new URL(`../public${model.url}`, import.meta.url)),
+      access(new URL(`../public${model.manifestUrl}`, import.meta.url)),
+      access(new URL(`../public${model.validationUrl}`, import.meta.url)),
+      access(new URL(`../public${model.blueprintUrl}`, import.meta.url)),
+    ]),
   ]);
 });

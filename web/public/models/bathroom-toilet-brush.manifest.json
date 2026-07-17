@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "bathroom-toilet-brush",
+  "name": "Toilet Brush",
+  "description": "Toilet Brush (马桶刷) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:26.906429+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bathroom-toilet-brush.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bathroom-toilet-brush.glb",
+    "blend": null,
+    "sha256": "73b8f483a81e79ab160c300ba356302aff97b6735f145e9e2c25bbf9d4a807dc",
+    "bytes": 85424
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 1086,
+    "polygonCount": 1158,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.06499998271465302,
+        -0.06499999016523361,
+        0.0
+      ],
+      "max": [
+        0.0650000050663948,
+        0.06499999761581421,
+        0.42000001668930054
+      ],
+      "size": [
+        0.12999998778104782,
+        0.12999998778104782,
+        0.42000001668930054
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.13,
+      "depth": 0.13,
+      "height": 0.42
+    }
+  },
+  "metadata": {
+    "category": "cleaning",
+    "room": "bathroom",
+    "archetype": "sanitary",
+    "sourceArchetype": "cleaning-tool",
+    "nameZh": "马桶刷",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "cleaning",
+      "bathroom",
+      "tool",
+      "household-200",
+      "cute-cozy",
+      "sanitary"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "id": "bathroom-shower-enclosure",
+  "name": "Shower Enclosure",
+  "description": "Shower Enclosure (淋浴间) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.92,
+    "depth": 0.92,
+    "height": 2.05
+  },
+  "metadata": {
+    "category": "sanitary",
+    "room": "bathroom",
+    "archetype": "fixture",
+    "sourceArchetype": "fixture",
+    "nameZh": "淋浴间",
+    "styleVariant": "clear-glass",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "shower",
+      "glass",
+      "fixture",
+      "bathroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.92,
+          0.92,
+          0.07175
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.035875
+      ],
+      "material": "soft_white",
+      "bevel": 0.00861,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "post_0_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0414,
+          0.0414,
+          2.05
+        ]
+      },
+      "location": [
+        -0.4393,
+        -0.4393,
+        1.025
+      ],
+      "material": "charcoal",
+      "bevel": 0.004968,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "post_0_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0414,
+          0.0414,
+          2.05
+        ]
+      },
+      "location": [
+        -0.4393,
+        0.4393,
+        1.025
+      ],
+      "material": "charcoal",
+      "bevel": 0.004968,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "post_1_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0414,
+          0.0414,
+          2.05
+        ]
+      },
+      "location": [
+        0.4393,
+        -0.4393,
+        1.025
+      ],
+      "material": "charcoal",
+      "bevel": 0.004968,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "post_1_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0414,
+          0.0414,
+          2.05
+        ]
+      },
+      "location": [
+        0.4393,
+        0.4393,
+        1.025
+      ],
+      "material": "charcoal",
+      "bevel": 0.004968,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "back_glass",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.8372,
+          0.01863,
+          1.763
+        ]
+      },
+      "location": [
+        0,
+        0.4393,
+        1.025
+      ],
+      "material": "glass",
+      "bevel": 0.002236,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "side_glass",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.01863,
+          0.8372,
+          1.763
+        ]
+      },
+      "location": [
+        0.4393,
+        0,
+        1.025
+      ],
+      "material": "glass",
+      "bevel": 0.002236,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "door_glass",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.5152,
+          0.01863,
+          1.681
+        ]
+      },
+      "location": [
+        -0.1564,
+        -0.4393,
+        0.984
+      ],
+      "material": "glass",
+      "bevel": 0.002236,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "door_knob",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.03726
+      },
+      "location": [
+        0.1104,
+        -0.42274,
+        1.066
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

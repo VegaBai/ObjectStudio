@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-refrigerator",
+  "name": "Refrigerator",
+  "description": "Refrigerator (冰箱) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:50.297715+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-refrigerator.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-refrigerator.glb",
+    "blend": null,
+    "sha256": "505eb01c8841b9d335b66a58aa6249b454fae27b7b07b688579ffa0060b898fb",
+    "bytes": 69572
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 480,
+    "polygonCount": 490,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.38999998569488525,
+        -0.36000001430511475,
+        0.0
+      ],
+      "max": [
+        0.38999998569488525,
+        0.36000001430511475,
+        1.8200000524520874
+      ],
+      "size": [
+        0.7799999713897705,
+        0.7200000286102295,
+        1.8200000524520874
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.78,
+      "depth": 0.72,
+      "height": 1.82
+    }
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "kitchen",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "冰箱",
+    "styleVariant": "compact-modern",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "appliance",
+      "cold-storage",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

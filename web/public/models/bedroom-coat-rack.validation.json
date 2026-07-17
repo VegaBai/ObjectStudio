@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:46.018149+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/060-bedroom-coat-rack/models/bedroom-coat-rack.glb",
+  "sourceSpec": "designs/household-200/specs/bedroom-coat-rack.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 70752,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1798,
+    "polygonCount": 1620,
+    "materialCount": 3,
+    "materials": [
+      "butter_yellow",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.23999999463558197,
+        -0.23999999463558197,
+        0.0
+      ],
+      "max": [
+        0.23999999463558197,
+        0.23999999463558197,
+        1.7200000286102295
+      ],
+      "size": [
+        0.47999998927116394,
+        0.47999998927116394,
+        1.7200000286102295
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.48,
+      "actual": 0.47999998927116394,
+      "tolerance": 0.0144
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.48,
+      "actual": 0.47999998927116394,
+      "tolerance": 0.0144
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.72,
+      "actual": 1.7200000286102295,
+      "tolerance": 0.0516
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

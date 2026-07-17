@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-broom",
+  "name": "Broom",
+  "description": "Broom (扫帚) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:56.450317+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-broom.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-broom.glb",
+    "blend": null,
+    "sha256": "5c16b41ce748f9b30727f27bc8922036dc44c0cf9f6b24e1665936655212db99",
+    "bytes": 39436
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 352,
+    "polygonCount": 338,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.14000000059604645,
+        -0.03999999910593033,
+        0.0
+      ],
+      "max": [
+        0.14000000059604645,
+        0.03999999910593033,
+        1.350000023841858
+      ],
+      "size": [
+        0.2800000011920929,
+        0.07999999821186066,
+        1.350000023841858
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.28,
+      "depth": 0.08,
+      "height": 1.35
+    }
+  },
+  "metadata": {
+    "category": "cleaning",
+    "room": "laundry",
+    "archetype": "cleaning-tool",
+    "sourceArchetype": "cleaning-tool",
+    "nameZh": "扫帚",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "cleaning",
+      "floor",
+      "tool",
+      "laundry",
+      "household-200",
+      "cute-cozy",
+      "cleaning-tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

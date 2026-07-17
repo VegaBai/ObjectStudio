@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "kids-room-drawing-easel",
+  "name": "Drawing Easel",
+  "description": "Drawing Easel (画板架) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.58,
+    "depth": 0.54,
+    "height": 1.05
+  },
+  "metadata": {
+    "category": "creative",
+    "room": "kids-room",
+    "archetype": "frame",
+    "sourceArchetype": "frame",
+    "nameZh": "画板架",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "art",
+      "children",
+      "standing",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "frame"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "frame",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.58,
+          0.54,
+          1.05
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.525
+      ],
+      "material": "warm_wood",
+      "bevel": 0.04,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "inset",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.4524,
+          0.0648,
+          0.819
+        ]
+      },
+      "location": [
+        0,
+        -0.2376,
+        0.525
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.007776,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

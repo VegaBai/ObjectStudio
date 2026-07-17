@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-toy-chest",
+  "name": "Toy Chest",
+  "description": "Toy Chest (玩具箱) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:54.794979+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-toy-chest.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-toy-chest.glb",
+    "blend": null,
+    "sha256": "3dbdb120ec0131dcc36f7a65a49caefc8b78177fec5f4f3135701440b9343b8f",
+    "bytes": 41924
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.38999998569488525,
+        -0.2199999988079071,
+        0.0
+      ],
+      "max": [
+        0.38999998569488525,
+        0.2199999988079071,
+        0.45000001788139343
+      ],
+      "size": [
+        0.7799999713897705,
+        0.4399999976158142,
+        0.45000001788139343
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.78,
+      "depth": 0.44,
+      "height": 0.45
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "kids-room",
+    "archetype": "container",
+    "sourceArchetype": "box",
+    "nameZh": "玩具箱",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "storage",
+      "toys",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "dining-salt-pepper-set",
+  "name": "Salt and Pepper Set",
+  "description": "Salt and Pepper Set (盐胡椒瓶组) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:49.638609+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/dining-salt-pepper-set.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "dining-salt-pepper-set.glb",
+    "blend": null,
+    "sha256": "ded0b2b6a76eab4b9c33c3bd606590e42f249e30273c1c04bf74a18589a28ab8",
+    "bytes": 57564
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1024,
+    "polygonCount": 904,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.05999999865889549,
+        -0.029999999329447746,
+        0.0
+      ],
+      "max": [
+        0.05999999865889549,
+        0.029999999329447746,
+        0.12000000476837158
+      ],
+      "size": [
+        0.11999999731779099,
+        0.05999999865889549,
+        0.12000000476837158
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.12,
+      "depth": 0.06,
+      "height": 0.12
+    }
+  },
+  "metadata": {
+    "category": "tableware",
+    "room": "dining",
+    "archetype": "bottle",
+    "sourceArchetype": "bottle",
+    "nameZh": "盐胡椒瓶组",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "seasoning",
+      "pair",
+      "tabletop",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "bottle"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

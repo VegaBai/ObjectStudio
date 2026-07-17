@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-duvet",
+  "name": "Folded Duvet",
+  "description": "Folded Duvet (羽绒被) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:22.125657+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-duvet.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-duvet.glb",
+    "blend": null,
+    "sha256": "c0727a53cf5ceb23ac87be147e80f1dcc6a7c063c66ca3d817a390961bd1e11d",
+    "bytes": 15424
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.7250000238418579,
+        -0.3499999940395355,
+        0.0
+      ],
+      "max": [
+        0.7250000238418579,
+        0.3499999940395355,
+        0.18000000715255737
+      ],
+      "size": [
+        1.4500000476837158,
+        0.699999988079071,
+        0.18000000715255737
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.45,
+      "depth": 0.7,
+      "height": 0.18
+    }
+  },
+  "metadata": {
+    "category": "bedding",
+    "room": "bedroom",
+    "archetype": "textile",
+    "sourceArchetype": "textile",
+    "nameZh": "羽绒被",
+    "styleVariant": "woven-cozy",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "bedding",
+      "folded",
+      "soft",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "textile"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

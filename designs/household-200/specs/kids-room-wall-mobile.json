@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "id": "kids-room-wall-mobile",
+  "name": "Kids Wall Mobile",
+  "description": "Kids Wall Mobile (墙面挂饰) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.5,
+    "depth": 0.08,
+    "height": 0.62
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "kids-room",
+    "archetype": "toy",
+    "sourceArchetype": "toy",
+    "nameZh": "墙面挂饰",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 4,
+    "tags": [
+      "decor",
+      "hanging",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "toy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "top_bar",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.5,
+          0.0272,
+          0.062
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.589
+      ],
+      "material": "warm_wood",
+      "bevel": 0.003264,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "string_left",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.006,
+          0.008,
+          0.3224
+        ]
+      },
+      "location": [
+        -0.14,
+        0,
+        0.3968
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00072,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "string_center",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.006,
+          0.008,
+          0.434
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.341
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00072,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "string_right",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.006,
+          0.008,
+          0.2604
+        ]
+      },
+      "location": [
+        0.14,
+        0,
+        0.4278
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00072,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "moon",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1,
+          0.08,
+          0.124
+        ]
+      },
+      "location": [
+        -0.14,
+        0,
+        0.1984
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "cloud",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.14,
+          0.08,
+          0.124
+        ]
+      },
+      "location": [
+        0.14,
+        0,
+        0.2604
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "star",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.09,
+          0.08,
+          0.124
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.062
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

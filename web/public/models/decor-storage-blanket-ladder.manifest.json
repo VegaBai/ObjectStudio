@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-blanket-ladder",
+  "name": "Blanket Ladder",
+  "description": "Blanket Ladder (毯子梯架) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:17:00.922824+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-blanket-ladder.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-blanket-ladder.glb",
+    "blend": null,
+    "sha256": "23ee1c68d0308122d2b1e6432520e81c9aae1ca733e58f9bf8cc7e99cc89844b",
+    "bytes": 15484
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.2750000059604645,
+        -0.05999999865889549,
+        0.0
+      ],
+      "max": [
+        0.2750000059604645,
+        0.05999999865889549,
+        1.649999976158142
+      ],
+      "size": [
+        0.550000011920929,
+        0.11999999731779099,
+        1.649999976158142
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.55,
+      "depth": 0.12,
+      "height": 1.65
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "decor-storage",
+    "archetype": "textile",
+    "sourceArchetype": "hanger",
+    "nameZh": "毯子梯架",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 3,
+    "tags": [
+      "storage",
+      "textile",
+      "vertical",
+      "decor-storage",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

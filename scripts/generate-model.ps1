@@ -170,12 +170,15 @@ if (-not $modelId -or $modelId -notmatch '^[a-z0-9]+(?:-[a-z0-9]+)*$') {
 $BlueprintScript = Join-Path $RepositoryRoot "pipeline\blender\blueprint.py"
 $BuildScript = Join-Path $RepositoryRoot "pipeline\blender\build_model.py"
 $ValidateScript = Join-Path $RepositoryRoot "pipeline\blender\validate_glb.py"
-$BlueprintPath = Join-Path (Split-Path $ResolvedSpec -Parent) "blueprint.svg"
+$specDirectory = Split-Path $ResolvedSpec -Parent
+$specFileName = [System.IO.Path]::GetFileName($ResolvedSpec)
+$blueprintFileName = if ($specFileName -ieq "model_spec.json") { "blueprint.svg" } else { "$modelId-blueprint.svg" }
+$BlueprintPath = Join-Path $specDirectory $blueprintFileName
 $PublicBlueprintPath = Join-Path $ResolvedOutputDirectory "$modelId-blueprint.svg"
 $GlbPath = Join-Path $ResolvedOutputDirectory "$modelId.glb"
 $ManifestPath = Join-Path $ResolvedOutputDirectory "$modelId.manifest.json"
 $ValidationPath = Join-Path $ResolvedOutputDirectory "$modelId.validation.json"
-$BlendPath = Join-Path (Split-Path $ResolvedSpec -Parent) "$modelId.blend"
+$BlendPath = Join-Path $specDirectory "$modelId.blend"
 $CatalogPath = Join-Path $ResolvedOutputDirectory "catalog.json"
 
 Write-Host "Blender: $ResolvedBlender"

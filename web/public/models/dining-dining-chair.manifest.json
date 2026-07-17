@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "dining-dining-chair",
+  "name": "Dining Chair",
+  "description": "Dining Chair (餐椅) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:27.389142+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/dining-dining-chair.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "dining-dining-chair.glb",
+    "blend": null,
+    "sha256": "0394ebc04daf724578149da1624355bae105e8596da1fe4a27621892266ce2a9",
+    "bytes": 80956
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.23999999463558197,
+        -0.25999999046325684,
+        0.0
+      ],
+      "max": [
+        0.23999999463558197,
+        0.25999999046325684,
+        0.8799999952316284
+      ],
+      "size": [
+        0.47999998927116394,
+        0.5199999809265137,
+        0.8799999952316284
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.48,
+      "depth": 0.52,
+      "height": 0.88
+    }
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "dining",
+    "archetype": "chair",
+    "sourceArchetype": "chair",
+    "nameZh": "餐椅",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "seating",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "chair"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

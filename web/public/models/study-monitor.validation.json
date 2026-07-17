@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:47.464307+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/026-study-monitor/models/study-monitor.glb",
+  "sourceSpec": "designs/household-200/specs/study-monitor.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 57488,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1536,
+    "polygonCount": 752,
+    "materialCount": 3,
+    "materials": [
+      "charcoal",
+      "glass",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.3100000023841858,
+        -0.10000000149011612,
+        0.0
+      ],
+      "max": [
+        0.3100000023841858,
+        0.10000000149011612,
+        0.48000001907348633
+      ],
+      "size": [
+        0.6200000047683716,
+        0.20000000298023224,
+        0.48000001907348633
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.62,
+      "actual": 0.6200000047683716,
+      "tolerance": 0.0186
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.2,
+      "actual": 0.20000000298023224,
+      "tolerance": 0.006
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.48,
+      "actual": 0.48000001907348633,
+      "tolerance": 0.0144
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

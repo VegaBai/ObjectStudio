@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "living-room-side-table",
+  "name": "Side Table",
+  "description": "Side Table (边几) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.44,
+    "depth": 0.44,
+    "height": 0.52
+  },
+  "metadata": {
+    "category": "surface",
+    "room": "living-room",
+    "archetype": "table",
+    "sourceArchetype": "table",
+    "nameZh": "边几",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "furniture",
+      "wood",
+      "compact",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "top",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.44,
+          0.44,
+          0.052
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.494
+      ],
+      "material": "light_wood",
+      "bevel": 0.00624,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0352,
+          0.0352,
+          0.468
+        ]
+      },
+      "location": [
+        -0.1804,
+        -0.1716,
+        0.234
+      ],
+      "material": "warm_wood",
+      "bevel": 0.004224,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0352,
+          0.0352,
+          0.468
+        ]
+      },
+      "location": [
+        -0.1804,
+        0.1716,
+        0.234
+      ],
+      "material": "warm_wood",
+      "bevel": 0.004224,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0352,
+          0.0352,
+          0.468
+        ]
+      },
+      "location": [
+        0.1804,
+        -0.1716,
+        0.234
+      ],
+      "material": "warm_wood",
+      "bevel": 0.004224,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0352,
+          0.0352,
+          0.468
+        ]
+      },
+      "location": [
+        0.1804,
+        0.1716,
+        0.234
+      ],
+      "material": "warm_wood",
+      "bevel": 0.004224,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "apron",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.3608,
+          0.0528,
+          0.052
+        ]
+      },
+      "location": [
+        0,
+        0.154,
+        0.442
+      ],
+      "material": "terracotta",
+      "bevel": 0.00624,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

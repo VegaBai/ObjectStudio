@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:12.933203+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/172-kids-room-rocking-horse/models/kids-room-rocking-horse.glb",
+  "sourceSpec": "designs/household-200/specs/kids-room-rocking-horse.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 125980,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 10,
+    "meshCount": 9,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 9,
+    "vertexCount": 3212,
+    "polygonCount": 3052,
+    "materialCount": 4,
+    "materials": [
+      "butter_yellow",
+      "charcoal",
+      "cream_fabric",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.38999998569488525,
+        -0.15000000596046448,
+        0.0
+      ],
+      "max": [
+        0.38999998569488525,
+        0.15000002086162567,
+        0.6199999451637268
+      ],
+      "size": [
+        0.7799999713897705,
+        0.30000002682209015,
+        0.6199999451637268
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.78,
+      "actual": 0.7799999713897705,
+      "tolerance": 0.0234
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.3,
+      "actual": 0.30000002682209015,
+      "tolerance": 0.009
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.62,
+      "actual": 0.6199999451637268,
+      "tolerance": 0.0186
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

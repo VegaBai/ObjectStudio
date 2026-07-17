@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-crayon-cup",
+  "name": "Crayon Cup",
+  "description": "Crayon Cup (蜡笔杯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:16.574537+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-crayon-cup.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-crayon-cup.glb",
+    "blend": null,
+    "sha256": "96800031456edc0d0b06d1792fff07c78bee580bfa7c31667e7dbcc38a5839de",
+    "bytes": 61704
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1120,
+    "polygonCount": 1044,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.04999999701976776,
+        -0.04999999701976776,
+        0.0
+      ],
+      "max": [
+        0.04999999701976776,
+        0.04999999701976776,
+        0.12999999523162842
+      ],
+      "size": [
+        0.09999999403953552,
+        0.09999999403953552,
+        0.12999999523162842
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.1,
+      "depth": 0.1,
+      "height": 0.13
+    }
+  },
+  "metadata": {
+    "category": "creative",
+    "room": "kids-room",
+    "archetype": "cup",
+    "sourceArchetype": "cup",
+    "nameZh": "蜡笔杯",
+    "styleVariant": "playful-color-block",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "art",
+      "stationery",
+      "organizer",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "cup"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

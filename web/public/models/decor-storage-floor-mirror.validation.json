@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:17:04.404869+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/200-decor-storage-floor-mirror/models/decor-storage-floor-mirror.glb",
+  "sourceSpec": "designs/household-200/specs/decor-storage-floor-mirror.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 29952,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 3,
+    "meshCount": 2,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 768,
+    "polygonCount": 376,
+    "materialCount": 2,
+    "materials": [
+      "glass",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.3400000035762787,
+        -0.03999999910593033,
+        0.0
+      ],
+      "max": [
+        0.3400000035762787,
+        0.03999999910593033,
+        1.7200000286102295
+      ],
+      "size": [
+        0.6800000071525574,
+        0.07999999821186066,
+        1.7200000286102295
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.68,
+      "actual": 0.6800000071525574,
+      "tolerance": 0.0204
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.08,
+      "actual": 0.07999999821186066,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.72,
+      "actual": 1.7200000286102295,
+      "tolerance": 0.0516
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

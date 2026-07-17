@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "study-monitor",
+  "name": "Desktop Monitor",
+  "description": "Desktop Monitor (显示器) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.62,
+    "depth": 0.2,
+    "height": 0.48
+  },
+  "metadata": {
+    "category": "electronics",
+    "room": "study",
+    "archetype": "screen",
+    "sourceArchetype": "screen",
+    "nameZh": "显示器",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "electronics",
+      "computer",
+      "display",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "screen"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.3348,
+          0.2,
+          0.0384
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0192
+      ],
+      "material": "warm_wood",
+      "bevel": 0.004608,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "stand",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.062,
+          0.036,
+          0.1056
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0528
+      ],
+      "material": "charcoal",
+      "bevel": 0.00432,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "screen",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.62,
+          0.068,
+          0.3744
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.2928
+      ],
+      "material": "charcoal",
+      "bevel": 0.00816,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "display",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.558,
+          0.00544,
+          0.307008
+        ]
+      },
+      "location": [
+        0,
+        -0.03128,
+        0.2928
+      ],
+      "material": "glass",
+      "bevel": 0.000653,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

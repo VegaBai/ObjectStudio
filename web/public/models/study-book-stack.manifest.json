@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-book-stack",
+  "name": "Book Stack",
+  "description": "Book Stack (书籍叠) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:07.602311+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-book-stack.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-book-stack.glb",
+    "blend": null,
+    "sha256": "f1e4c864ca70a348765c829f2525f68831baf2c54a502a5e99b5ff61cd02fa6d",
+    "bytes": 15432
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.11999999731779099,
+        -0.09000000357627869,
+        0.0
+      ],
+      "max": [
+        0.11999999731779099,
+        0.09000000357627869,
+        0.20000000298023224
+      ],
+      "size": [
+        0.23999999463558197,
+        0.18000000715255737,
+        0.20000000298023224
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.24,
+      "depth": 0.18,
+      "height": 0.2
+    }
+  },
+  "metadata": {
+    "category": "reading",
+    "room": "study",
+    "archetype": "book",
+    "sourceArchetype": "book",
+    "nameZh": "书籍叠",
+    "styleVariant": "playful-color-block",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "books",
+      "reading",
+      "stacked",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "book"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

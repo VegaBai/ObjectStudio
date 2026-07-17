@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "dining-flower-vase",
+  "name": "Flower Vase",
+  "description": "Flower Vase (鲜花瓶) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.18,
+    "depth": 0.18,
+    "height": 0.32
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "dining",
+    "archetype": "bottle",
+    "sourceArchetype": "vase",
+    "nameZh": "鲜花瓶",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "decor",
+      "flowers",
+      "tabletop",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "bottle"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.09,
+        "depth": 0.0256
+      },
+      "location": [
+        0,
+        0,
+        0.0128
+      ],
+      "material": "butter_yellow",
+      "segments": 40,
+      "bevel": 0.002048,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "body",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1656,
+          0.1656,
+          0.2176
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.128
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "neck",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0306,
+        "depth": 0.0832
+      },
+      "location": [
+        0,
+        0,
+        0.2528
+      ],
+      "material": "soft_white",
+      "segments": 36,
+      "bevel": 0.002448,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "lip",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.0261,
+        "minor_radius": 0.0081
+      },
+      "location": [
+        0,
+        0,
+        0.3119
+      ],
+      "material": "sage_paint",
+      "segments": 36,
+      "minor_segments": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:11.174092+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/169-kids-room-toy-car/models/kids-room-toy-car.glb",
+  "sourceSpec": "designs/household-200/specs/kids-room-toy-car.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 101268,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 8,
+    "meshCount": 7,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 2444,
+    "polygonCount": 2676,
+    "materialCount": 4,
+    "materials": [
+      "charcoal",
+      "cream_fabric",
+      "glass",
+      "terracotta"
+    ],
+    "bounds": {
+      "min": [
+        -0.10999999940395355,
+        -0.06000000238418579,
+        0.0
+      ],
+      "max": [
+        0.10999999940395355,
+        0.06000000238418579,
+        0.10000000149011612
+      ],
+      "size": [
+        0.2199999988079071,
+        0.12000000476837158,
+        0.10000000149011612
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.22,
+      "actual": 0.2199999988079071,
+      "tolerance": 0.0066
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.12,
+      "actual": 0.12000000476837158,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.1,
+      "actual": 0.10000000149011612,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

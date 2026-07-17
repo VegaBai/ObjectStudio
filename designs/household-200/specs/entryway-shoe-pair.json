@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "entryway-shoe-pair",
+  "name": "Casual Shoe Pair",
+  "description": "Casual Shoe Pair (休闲鞋一双) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.3,
+    "depth": 0.42,
+    "height": 0.12
+  },
+  "metadata": {
+    "category": "clothing",
+    "room": "entryway",
+    "archetype": "footwear",
+    "sourceArchetype": "footwear",
+    "nameZh": "休闲鞋一双",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "footwear",
+      "pair",
+      "entryway",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "left_shoe",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.138,
+          0.42,
+          0.12
+        ]
+      },
+      "location": [
+        -0.081,
+        0,
+        0.06
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "right_shoe",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.138,
+          0.42,
+          0.12
+        ]
+      },
+      "location": [
+        0.081,
+        0,
+        0.06
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

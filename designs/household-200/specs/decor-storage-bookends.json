@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "decor-storage-bookends",
+  "name": "Bookend Pair",
+  "description": "Bookend Pair (书挡一对) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.28,
+    "depth": 0.12,
+    "height": 0.2
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "decor-object",
+    "sourceArchetype": "decor-object",
+    "nameZh": "书挡一对",
+    "styleVariant": "brushed-metal",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "books",
+      "pair",
+      "shelf",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "decor-object"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "sculpted_body",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.28,
+          0.12,
+          0.2
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1
+      ],
+      "material": "terracotta",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2016,
+          0.0864,
+          0.024
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.012
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00288,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

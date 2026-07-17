@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "id": "bathroom-shampoo-bottle",
+  "name": "Shampoo Bottle",
+  "description": "Shampoo Bottle (洗发水瓶) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.08,
+    "depth": 0.06,
+    "height": 0.23
+  },
+  "metadata": {
+    "category": "toiletry",
+    "room": "bathroom",
+    "archetype": "bottle",
+    "sourceArchetype": "bottle",
+    "nameZh": "洗发水瓶",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "toiletry",
+      "bottle",
+      "shower",
+      "bathroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.08,
+          0.06,
+          0.0184
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0092
+      ],
+      "material": "soft_white",
+      "bevel": 0.002208,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "body",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.08,
+          0.06,
+          0.1564
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0966
+      ],
+      "material": "terracotta",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "neck",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0114,
+        "depth": 0.0506
+      },
+      "location": [
+        0,
+        0,
+        0.1817
+      ],
+      "material": "soft_white",
+      "segments": 30,
+      "bevel": 0.000912,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "cap",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.015,
+        "depth": 0.0276
+      },
+      "location": [
+        0,
+        0,
+        0.2162
+      ],
+      "material": "sage_paint",
+      "segments": 30,
+      "bevel": 0.0012,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

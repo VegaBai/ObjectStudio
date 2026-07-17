@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-key-tray",
+  "name": "Key Tray",
+  "description": "Key Tray (钥匙托盘) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:32.652776+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-key-tray.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-key-tray.glb",
+    "blend": null,
+    "sha256": "617275262193e9c2829d30c47129972caa3df5d4592222c015c060f73e92333b",
+    "bytes": 67888
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 480,
+    "polygonCount": 490,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.11999999731779099,
+        -0.07999999821186066,
+        0.0
+      ],
+      "max": [
+        0.11999999731779099,
+        0.07999999821186066,
+        0.03500000014901161
+      ],
+      "size": [
+        0.23999999463558197,
+        0.1599999964237213,
+        0.03500000014901161
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.24,
+      "depth": 0.16,
+      "height": 0.035
+    }
+  },
+  "metadata": {
+    "category": "organizer",
+    "room": "entryway",
+    "archetype": "plate",
+    "sourceArchetype": "plate",
+    "nameZh": "钥匙托盘",
+    "styleVariant": "clean-ceramic",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "organizer",
+      "keys",
+      "tabletop",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "plate"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

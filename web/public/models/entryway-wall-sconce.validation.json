@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:49.438681+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/159-entryway-wall-sconce/models/entryway-wall-sconce.glb",
+  "sourceSpec": "designs/household-200/specs/entryway-wall-sconce.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 56180,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1383,
+    "polygonCount": 1284,
+    "materialCount": 4,
+    "materials": [
+      "blush_fabric",
+      "sage_paint",
+      "warm_light",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.10000000149011612,
+        -0.07999999821186066,
+        0.0
+      ],
+      "max": [
+        0.10000000149011612,
+        0.07999999821186066,
+        0.30000001192092896
+      ],
+      "size": [
+        0.20000000298023224,
+        0.1599999964237213,
+        0.30000001192092896
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.2,
+      "actual": 0.20000000298023224,
+      "tolerance": 0.006
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.16,
+      "actual": 0.1599999964237213,
+      "tolerance": 0.0048
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.3,
+      "actual": 0.30000001192092896,
+      "tolerance": 0.009
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

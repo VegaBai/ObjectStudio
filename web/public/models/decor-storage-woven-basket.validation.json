@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:34.849558+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/184-decor-storage-woven-basket/models/decor-storage-woven-basket.glb",
+  "sourceSpec": "designs/household-200/specs/decor-storage-woven-basket.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 41976,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 4,
+    "meshCount": 3,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1152,
+    "polygonCount": 564,
+    "materialCount": 3,
+    "materials": [
+      "blush_fabric",
+      "cream_fabric",
+      "light_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.2199999988079071,
+        -0.18000000715255737,
+        0.0
+      ],
+      "max": [
+        0.2199999988079071,
+        0.18000000715255737,
+        0.3199999928474426
+      ],
+      "size": [
+        0.4399999976158142,
+        0.36000001430511475,
+        0.3199999928474426
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.44,
+      "actual": 0.4399999976158142,
+      "tolerance": 0.0132
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.36,
+      "actual": 0.36000001430511475,
+      "tolerance": 0.010799999999999999
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.32,
+      "actual": 0.3199999928474426,
+      "tolerance": 0.0096
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

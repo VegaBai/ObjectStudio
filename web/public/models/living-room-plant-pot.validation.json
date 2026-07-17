@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:33.256168+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/017-living-room-plant-pot/models/living-room-plant-pot.glb",
+  "sourceSpec": "designs/household-200/specs/living-room-plant-pot.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 75876,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1724,
+    "polygonCount": 2600,
+    "materialCount": 3,
+    "materials": [
+      "sage_paint",
+      "soft_white",
+      "terracotta"
+    ],
+    "bounds": {
+      "min": [
+        -0.15000000596046448,
+        -0.15000000596046448,
+        0.0
+      ],
+      "max": [
+        0.15000000596046448,
+        0.15000000596046448,
+        0.26999998092651367
+      ],
+      "size": [
+        0.30000001192092896,
+        0.30000001192092896,
+        0.26999998092651367
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.3,
+      "actual": 0.30000001192092896,
+      "tolerance": 0.009
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.3,
+      "actual": 0.30000001192092896,
+      "tolerance": 0.009
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.27,
+      "actual": 0.26999998092651367,
+      "tolerance": 0.0081
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-reading-book",
+  "name": "Bedside Reading Book",
+  "description": "Bedside Reading Book (床头读物) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:36.576196+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-reading-book.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-reading-book.glb",
+    "blend": null,
+    "sha256": "9af81c71177853efcb563d950415b0f809f4ca17790a3e0cab59cdbf6c6484fc",
+    "bytes": 15452
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.07999999821186066,
+        -0.11500000208616257,
+        0.0
+      ],
+      "max": [
+        0.07999999821186066,
+        0.11500000208616257,
+        0.02500000037252903
+      ],
+      "size": [
+        0.1599999964237213,
+        0.23000000417232513,
+        0.02500000037252903
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.16,
+      "depth": 0.23,
+      "height": 0.025
+    }
+  },
+  "metadata": {
+    "category": "reading",
+    "room": "bedroom",
+    "archetype": "book",
+    "sourceArchetype": "book",
+    "nameZh": "床头读物",
+    "styleVariant": "playful-color-block",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "book",
+      "reading",
+      "bedside",
+      "bedroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

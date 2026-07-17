@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "living-room-area-rug",
+  "name": "Area Rug",
+  "description": "Area Rug (客厅地毯) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 2.2,
+    "depth": 1.6,
+    "height": 0.02
+  },
+  "metadata": {
+    "category": "textile",
+    "room": "living-room",
+    "archetype": "textile",
+    "sourceArchetype": "rug",
+    "nameZh": "客厅地毯",
+    "styleVariant": "woven-cozy",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "textile",
+      "floor",
+      "cozy",
+      "living-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "textile",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          2.2,
+          1.6,
+          0.02
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.01
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.0024,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

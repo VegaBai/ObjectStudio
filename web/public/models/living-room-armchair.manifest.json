@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-armchair",
+  "name": "Lounge Armchair",
+  "description": "Lounge Armchair (休闲扶手椅) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:01.964938+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-armchair.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-armchair.glb",
+    "blend": null,
+    "sha256": "e6a650003cf732812c367b6918b7d3e87bfa4c85245653ff64813fc6beb6cd92",
+    "bytes": 81016
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.38999998569488525,
+        -0.38999998569488525,
+        0.0
+      ],
+      "max": [
+        0.38999998569488525,
+        0.38999998569488525,
+        0.8399999737739563
+      ],
+      "size": [
+        0.7799999713897705,
+        0.7799999713897705,
+        0.8399999737739563
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.78,
+      "depth": 0.78,
+      "height": 0.84
+    }
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "living-room",
+    "archetype": "chair",
+    "sourceArchetype": "chair",
+    "nameZh": "休闲扶手椅",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "upholstered",
+      "reading",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "chair"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

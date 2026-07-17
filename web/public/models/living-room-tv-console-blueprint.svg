@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" role="img">
+<title>TV Console technical blueprint</title>
+<defs>
+<pattern id="minorGrid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M 12 0 L 0 0 0 12" fill="none" stroke="#153852" stroke-width="0.65"/></pattern>
+<pattern id="majorGrid" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="url(#minorGrid)"/><path d="M 60 0 L 0 0 0 60" fill="none" stroke="#22516d" stroke-width="1"/></pattern>
+<marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#ffb25b"/></marker>
+<style>
+.panel{fill:#0b2135;stroke:#27516a;stroke-width:1.4}
+.part{fill:#6bdcff;fill-opacity:.075;stroke:#6bdcff;stroke-width:1.8}
+.inner{fill:none;stroke:#6bdcff;stroke-width:1.3}
+.centerline{stroke:#87a9bd;stroke-width:1;stroke-dasharray:7 5}
+.ground{stroke:#55778b;stroke-width:1.4;stroke-dasharray:10 5}
+.dimension line{stroke:#ffb25b;stroke-width:1.2}
+.dimension text{fill:#ffb25b;font:600 13px ui-monospace,monospace;text-anchor:middle}
+.eyebrow{fill:#81a9bf;font:600 13px ui-monospace,monospace;letter-spacing:2.4px}
+.title{fill:#f2f8fb;font:700 34px system-ui,sans-serif}
+.subtitle{fill:#9bb8c8;font:400 14px system-ui,sans-serif}
+.view-title{fill:#b7d6e5;font:700 13px ui-monospace,monospace;letter-spacing:1.3px}
+.section-title{fill:#f2f8fb;font:700 15px system-ui,sans-serif}
+.body{fill:#a7c3d1;font:400 13px system-ui,sans-serif}
+.mono{fill:#87a9bd;font:400 12px ui-monospace,monospace}
+</style></defs>
+<rect width="1440" height="980" fill="#071726"/>
+<rect width="1440" height="980" fill="url(#majorGrid)" opacity=".72"/>
+<text class="eyebrow" x="54" y="52">CODEX / PARAMETRIC OBJECT STUDY</text>
+<text class="title" x="54" y="94">TV Console</text>
+<text class="subtitle" x="54" y="122">TV Console (电视柜) in the ObjectStudio cute and cozy dollhouse style.</text>
+<text class="mono" x="1386" y="52" text-anchor="end">SPEC 1.0.0</text>
+<text class="mono" x="1386" y="76" text-anchor="end">UNITS / METERS · DISPLAY / MILLIMETERS</text>
+<g id="view-front">
+<rect class="panel" x="46" y="154" width="416" height="550" rx="10"/>
+<text class="view-title" x="68" y="188">FRONT ELEVATION · X / Z</text>
+<g data-part="body">
+<rect class="part" x="101.00" y="523.48" width="306.00" height="118.52" rx="2"/>
+</g>
+<g data-part="door_0">
+<rect class="part" x="119.36" y="531.78" width="128.52" height="97.19" rx="2"/>
+</g>
+<g data-part="knob_0">
+<ellipse class="part" cx="229.37" cy="580.37" rx="2.96" ry="2.96"/>
+</g>
+<g data-part="door_1">
+<rect class="part" x="260.12" y="531.78" width="128.52" height="97.19" rx="2"/>
+</g>
+<g data-part="knob_1">
+<ellipse class="part" cx="278.63" cy="580.37" rx="2.96" ry="2.96"/>
+</g>
+<line class="ground" x1="77.00" y1="642.00" x2="431.00" y2="642.00"/>
+<g class="dimension"><line x1="101.00" y1="668.00" x2="407.00" y2="668.00" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="254.00" y="661.00">1420 mm</text></g>
+<g class="dimension"><line x1="437.00" y1="523.48" x2="437.00" y2="642.00" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="473.00" y="586.74">550 mm</text></g>
+</g>
+<g id="view-side">
+<rect class="panel" x="482" y="154" width="416" height="550" rx="10"/>
+<text class="view-title" x="504" y="188">SIDE ELEVATION · Y / Z</text>
+<g data-part="body">
+<rect class="part" x="537.00" y="241.29" width="306.00" height="400.71" rx="2"/>
+</g>
+<g data-part="door_0">
+<rect class="part" x="537.00" y="269.34" width="10.71" height="328.59" rx="2"/>
+</g>
+<g data-part="knob_0">
+<ellipse class="part" cx="547.02" cy="433.63" rx="10.02" ry="10.02"/>
+</g>
+<g data-part="door_1">
+<rect class="part" x="537.00" y="269.34" width="10.71" height="328.59" rx="2"/>
+</g>
+<g data-part="knob_1">
+<ellipse class="part" cx="547.02" cy="433.63" rx="10.02" ry="10.02"/>
+</g>
+<line class="ground" x1="513.00" y1="642.00" x2="867.00" y2="642.00"/>
+<g class="dimension"><line x1="537.00" y1="668.00" x2="843.00" y2="668.00" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="690.00" y="661.00">420 mm</text></g>
+<g class="dimension"><line x1="873.00" y1="241.29" x2="873.00" y2="642.00" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="909.00" y="445.64">550 mm</text></g>
+</g>
+<g id="view-top">
+<rect class="panel" x="918" y="154" width="476" height="550" rx="10"/>
+<text class="view-title" x="940" y="188">PLAN · X / Y</text>
+<g data-part="body">
+<rect class="part" x="973.00" y="386.87" width="366.00" height="108.25" rx="2"/>
+</g>
+<g data-part="door_0">
+<rect class="part" x="994.96" y="386.87" width="153.72" height="3.79" rx="2"/>
+</g>
+<g data-part="knob_0">
+<ellipse class="part" cx="1126.54" cy="390.42" rx="3.54" ry="3.54"/>
+</g>
+<g data-part="door_1">
+<rect class="part" x="1163.32" y="386.87" width="153.72" height="3.79" rx="2"/>
+</g>
+<g data-part="knob_1">
+<ellipse class="part" cx="1185.46" cy="390.42" rx="3.54" ry="3.54"/>
+</g>
+<g class="dimension"><line x1="973.00" y1="522.13" x2="1339.00" y2="522.13" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="1156.00" y="515.13">1420 mm</text></g>
+<g class="dimension"><line x1="1369.00" y1="386.87" x2="1369.00" y2="495.13" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="1403.00" y="445.00">420 mm</text></g>
+</g>
+<rect class="panel" x="46" y="724" width="852" height="208" rx="10"/>
+<text class="section-title" x="70" y="756">ASSEMBLY / PRIMITIVE PARTS</text>
+<text class="mono" x="70" y="785">01  body  /  box</text>
+<text class="mono" x="70" y="809">02  door_0  /  box</text>
+<text class="mono" x="342" y="785">03  knob_0  /  sphere</text>
+<text class="mono" x="342" y="809">04  door_1  /  box</text>
+<text class="mono" x="614" y="785">05  knob_1  /  sphere</text>
+<rect class="panel" x="918" y="724" width="476" height="208" rx="10"/>
+<text class="section-title" x="942" y="756">MATERIAL PALETTE</text>
+<rect x="942" y="772" width="18" height="18" rx="4" fill="#e5c68e" stroke="#d2ecf7" stroke-opacity=".45"/>
+<text class="mono" x="972" y="786">cream_fabric · M 0.00 / R 0.84</text>
+<rect x="942" y="800" width="18" height="18" rx="4" fill="#c46b39" stroke="#d2ecf7" stroke-opacity=".45"/>
+<text class="mono" x="972" y="814">light_wood · M 0.00 / R 0.48</text>
+<rect x="942" y="828" width="18" height="18" rx="4" fill="#304d25" stroke="#d2ecf7" stroke-opacity=".45"/>
+<text class="mono" x="972" y="842">sage_paint · M 0.00 / R 0.66</text>
+<rect x="942" y="856" width="18" height="18" rx="4" fill="#a85225" stroke="#d2ecf7" stroke-opacity=".45"/>
+<text class="mono" x="972" y="870">warm_wood · M 0.00 / R 0.50</text>
+<text class="mono" x="1386" y="958" text-anchor="end">ENVELOPE 1420 mm × 420 mm × 550 mm · living-room-tv-console</text>
+</svg>

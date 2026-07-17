@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:59.796121+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/065-kitchen-wall-cabinet/models/kitchen-wall-cabinet.glb",
+  "sourceSpec": "designs/household-200/specs/kitchen-wall-cabinet.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 71032,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1798,
+    "polygonCount": 1620,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.44999998807907104,
+        -0.17000000178813934,
+        0.0
+      ],
+      "max": [
+        0.44999998807907104,
+        0.17000000178813934,
+        0.7200000286102295
+      ],
+      "size": [
+        0.8999999761581421,
+        0.3400000035762787,
+        0.7200000286102295
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.9,
+      "actual": 0.8999999761581421,
+      "tolerance": 0.027
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.34,
+      "actual": 0.3400000035762787,
+      "tolerance": 0.0102
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.72,
+      "actual": 0.7200000286102295,
+      "tolerance": 0.021599999999999998
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

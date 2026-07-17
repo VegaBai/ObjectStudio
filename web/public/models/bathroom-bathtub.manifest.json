@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "bathroom-bathtub",
+  "name": "Bathtub",
+  "description": "Bathtub (浴缸) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:06.350480+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bathroom-bathtub.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bathroom-bathtub.glb",
+    "blend": null,
+    "sha256": "9e9de89759df85ab80f143a264df203ed90db0cbf306625ef8146ee2f4c23ef8",
+    "bytes": 109464
+  },
+  "geometry": {
+    "meshCount": 8,
+    "vertexCount": 1034,
+    "polygonCount": 1046,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.8500000238418579,
+        -0.375,
+        0.0
+      ],
+      "max": [
+        0.8500000238418579,
+        0.375,
+        0.5800000429153442
+      ],
+      "size": [
+        1.7000000476837158,
+        0.75,
+        0.5800000429153442
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.7,
+      "depth": 0.75,
+      "height": 0.58
+    }
+  },
+  "metadata": {
+    "category": "sanitary",
+    "room": "bathroom",
+    "archetype": "sanitary",
+    "sourceArchetype": "sanitary",
+    "nameZh": "浴缸",
+    "styleVariant": "clean-ceramic",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "sanitary",
+      "bathing",
+      "bathroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

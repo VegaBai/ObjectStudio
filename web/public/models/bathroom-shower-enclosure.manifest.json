@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "bathroom-shower-enclosure",
+  "name": "Shower Enclosure",
+  "description": "Shower Enclosure (淋浴间) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:12.111238+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bathroom-shower-enclosure.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bathroom-shower-enclosure.glb",
+    "blend": null,
+    "sha256": "d006590bfc071c1f908e79e0966513504bedcdc19f863ea949de06d0916b8340",
+    "bytes": 124488
+  },
+  "geometry": {
+    "meshCount": 9,
+    "vertexCount": 1034,
+    "polygonCount": 1072,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.46000000834465027,
+        -0.46000000834465027,
+        0.0
+      ],
+      "max": [
+        0.46000000834465027,
+        0.46000000834465027,
+        2.049999952316284
+      ],
+      "size": [
+        0.9200000166893005,
+        0.9200000166893005,
+        2.049999952316284
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.92,
+      "depth": 0.92,
+      "height": 2.05
+    }
+  },
+  "metadata": {
+    "category": "sanitary",
+    "room": "bathroom",
+    "archetype": "fixture",
+    "sourceArchetype": "fixture",
+    "nameZh": "淋浴间",
+    "styleVariant": "clear-glass",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "shower",
+      "glass",
+      "fixture",
+      "bathroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

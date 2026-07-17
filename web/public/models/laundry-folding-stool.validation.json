@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:14.729554+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/140-laundry-folding-stool/models/laundry-folding-stool.glb",
+  "sourceSpec": "designs/household-200/specs/laundry-folding-stool.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 69180,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1920,
+    "polygonCount": 940,
+    "materialCount": 2,
+    "materials": [
+      "blush_fabric",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.20999999344348907,
+        -0.18000000715255737,
+        0.0
+      ],
+      "max": [
+        0.20999999344348907,
+        0.18000000715255737,
+        0.4599999785423279
+      ],
+      "size": [
+        0.41999998688697815,
+        0.36000001430511475,
+        0.4599999785423279
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.41999998688697815,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.36,
+      "actual": 0.36000001430511475,
+      "tolerance": 0.010799999999999999
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.46,
+      "actual": 0.4599999785423279,
+      "tolerance": 0.0138
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

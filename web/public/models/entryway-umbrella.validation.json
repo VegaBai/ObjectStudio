@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:34.862217+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/151-entryway-umbrella/models/entryway-umbrella.glb",
+  "sourceSpec": "designs/household-200/specs/entryway-umbrella.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 55428,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1274,
+    "polygonCount": 1560,
+    "materialCount": 4,
+    "materials": [
+      "blush_fabric",
+      "butter_yellow",
+      "charcoal",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.044999994337558746,
+        -0.04499999061226845,
+        0.0
+      ],
+      "max": [
+        0.04500000923871994,
+        0.04500000551342964,
+        0.8799999952316284
+      ],
+      "size": [
+        0.09000000357627869,
+        0.08999999612569809,
+        0.8799999952316284
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.09,
+      "actual": 0.09000000357627869,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.09,
+      "actual": 0.08999999612569809,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.88,
+      "actual": 0.8799999952316284,
+      "tolerance": 0.0264
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

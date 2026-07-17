@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:13:38.322918+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/088-dining-wine-glass/models/dining-wine-glass.glb",
+  "sourceSpec": "designs/household-200/specs/dining-wine-glass.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 73956,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1793,
+    "polygonCount": 2612,
+    "materialCount": 2,
+    "materials": [
+      "glass",
+      "soft_white"
+    ],
+    "bounds": {
+      "min": [
+        -0.04500000178813934,
+        -0.04500000178813934,
+        0.0
+      ],
+      "max": [
+        0.04500000178813934,
+        0.04500000178813934,
+        0.2199999988079071
+      ],
+      "size": [
+        0.09000000357627869,
+        0.09000000357627869,
+        0.2199999988079071
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.09,
+      "actual": 0.09000000357627869,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.09,
+      "actual": 0.09000000357627869,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.22,
+      "actual": 0.2199999988079071,
+      "tolerance": 0.0066
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

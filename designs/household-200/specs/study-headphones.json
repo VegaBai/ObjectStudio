@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "id": "study-headphones",
+  "name": "Over-ear Headphones",
+  "description": "Over-ear Headphones (头戴耳机) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.19,
+    "depth": 0.08,
+    "height": 0.21
+  },
+  "metadata": {
+    "category": "electronics",
+    "room": "study",
+    "archetype": "electronics",
+    "sourceArchetype": "electronics",
+    "nameZh": "头戴耳机",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "electronics",
+      "audio",
+      "wearable",
+      "study",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "headband_top",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.19,
+          0.0336,
+          0.0209
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.19955
+      ],
+      "material": "terracotta",
+      "bevel": 0.002508,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "headband_left",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0209,
+          0.0336,
+          0.1428
+        ]
+      },
+      "location": [
+        -0.08455,
+        0,
+        0.1281
+      ],
+      "material": "terracotta",
+      "bevel": 0.002508,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "headband_right",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0209,
+          0.0336,
+          0.1428
+        ]
+      },
+      "location": [
+        0.08455,
+        0,
+        0.1281
+      ],
+      "material": "terracotta",
+      "bevel": 0.002508,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "earcup_left",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0456,
+          0.08,
+          0.0798
+        ]
+      },
+      "location": [
+        -0.0722,
+        0,
+        0.0399
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "earcup_right",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0456,
+          0.08,
+          0.0798
+        ]
+      },
+      "location": [
+        0.0722,
+        0,
+        0.0399
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

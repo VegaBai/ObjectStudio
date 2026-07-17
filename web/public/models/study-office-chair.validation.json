@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:40.355815+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/022-study-office-chair/models/study-office-chair.glb",
+  "sourceSpec": "designs/household-200/specs/study-office-chair.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 80956,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 7,
+    "meshCount": 6,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 2304,
+    "polygonCount": 1128,
+    "materialCount": 2,
+    "materials": [
+      "blush_fabric",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.3199999928474426,
+        -0.3199999928474426,
+        0.0
+      ],
+      "max": [
+        0.3199999928474426,
+        0.3199999928474426,
+        1.0499999523162842
+      ],
+      "size": [
+        0.6399999856948853,
+        0.6399999856948853,
+        1.0499999523162842
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.64,
+      "actual": 0.6399999856948853,
+      "tolerance": 0.0192
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.64,
+      "actual": 0.6399999856948853,
+      "tolerance": 0.0192
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.05,
+      "actual": 1.0499999523162842,
+      "tolerance": 0.0315
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

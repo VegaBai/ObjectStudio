@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-building-blocks",
+  "name": "Building Block Set",
+  "description": "Building Block Set (积木组合) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:09.239345+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-building-blocks.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-building-blocks.glb",
+    "blend": null,
+    "sha256": "ba8b0558cf4b62eba0df1a99b530a5988cb6d0dbd3098355706b18927a5b4c3e",
+    "bytes": 68580
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 480,
+    "polygonCount": 490,
+    "materialCount": 5,
+    "bounds": {
+      "min": [
+        -0.20999999344348907,
+        -0.1599999964237213,
+        0.0
+      ],
+      "max": [
+        0.20999999344348907,
+        0.1599999964237213,
+        0.18000000715255737
+      ],
+      "size": [
+        0.41999998688697815,
+        0.3199999928474426,
+        0.18000000715255737
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.42,
+      "depth": 0.32,
+      "height": 0.18
+    }
+  },
+  "metadata": {
+    "category": "toy",
+    "room": "kids-room",
+    "archetype": "toy",
+    "sourceArchetype": "toy",
+    "nameZh": "积木组合",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "toy",
+      "blocks",
+      "construction",
+      "kids-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

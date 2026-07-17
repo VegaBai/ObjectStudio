@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "id": "kids-room-teddy-bear",
+  "name": "Teddy Bear",
+  "description": "Teddy Bear (泰迪熊) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.32,
+    "depth": 0.24,
+    "height": 0.46
+  },
+  "metadata": {
+    "category": "toy",
+    "room": "kids-room",
+    "archetype": "toy",
+    "sourceArchetype": "toy",
+    "nameZh": "泰迪熊",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "toy",
+      "plush",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "torso",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.224,
+          0.1872,
+          0.23
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1794
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "head",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.2496,
+          0.24,
+          0.1978
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.3611
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "ear_left",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0768,
+          0.1152,
+          0.092
+        ]
+      },
+      "location": [
+        -0.1216,
+        0.0192,
+        0.3956
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "ear_right",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0768,
+          0.1152,
+          0.092
+        ]
+      },
+      "location": [
+        0.1216,
+        0.0192,
+        0.3956
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "leg_left",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1088,
+          0.1632,
+          0.1104
+        ]
+      },
+      "location": [
+        -0.0704,
+        -0.012,
+        0.0552
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "leg_right",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1088,
+          0.1632,
+          0.1104
+        ]
+      },
+      "location": [
+        0.0704,
+        -0.012,
+        0.0552
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "arm_left",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0704,
+          0.1152,
+          0.1564
+        ]
+      },
+      "location": [
+        -0.1152,
+        -0.0072,
+        0.1794
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "arm_right",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0704,
+          0.1152,
+          0.1564
+        ]
+      },
+      "location": [
+        0.1152,
+        -0.0072,
+        0.1794
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "muzzle",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1088,
+          0.0168,
+          0.0782
+        ]
+      },
+      "location": [
+        0,
+        -0.1116,
+        0.3128
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "eye_left",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.00912
+      },
+      "location": [
+        -0.0448,
+        -0.11088,
+        0.3634
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "eye_right",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.00912
+      },
+      "location": [
+        0.0448,
+        -0.11088,
+        0.3634
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "nose",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.010214
+      },
+      "location": [
+        0,
+        -0.109786,
+        0.322
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

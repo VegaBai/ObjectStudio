@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:18.640198+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/010-living-room-throw-pillow/models/living-room-throw-pillow.glb",
+  "sourceSpec": "designs/household-200/specs/living-room-throw-pillow.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 15568,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 2,
+    "meshCount": 1,
+    "materialCount": 1
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 323,
+    "polygonCount": 528,
+    "materialCount": 1,
+    "materials": [
+      "blush_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.22499994933605194,
+        -0.07999998331069946,
+        0.0
+      ],
+      "max": [
+        0.2250000238418579,
+        0.08000000566244125,
+        0.44999998807907104
+      ],
+      "size": [
+        0.44999997317790985,
+        0.15999998897314072,
+        0.44999998807907104
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.45,
+      "actual": 0.44999997317790985,
+      "tolerance": 0.0135
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.16,
+      "actual": 0.15999998897314072,
+      "tolerance": 0.0048
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.45,
+      "actual": 0.44999998807907104,
+      "tolerance": 0.0135
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:14.231065+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/106-bathroom-wall-mirror/models/bathroom-wall-mirror.glb",
+  "sourceSpec": "designs/household-200/specs/bathroom-wall-mirror.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 28652,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 3,
+    "meshCount": 2,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 768,
+    "polygonCount": 376,
+    "materialCount": 2,
+    "materials": [
+      "glass",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.36000001430511475,
+        -0.019999999552965164,
+        0.0
+      ],
+      "max": [
+        0.36000001430511475,
+        0.019999999552965164,
+        0.8199999928474426
+      ],
+      "size": [
+        0.7200000286102295,
+        0.03999999910593033,
+        0.8199999928474426
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.72,
+      "actual": 0.7200000286102295,
+      "tolerance": 0.021599999999999998
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.04,
+      "actual": 0.03999999910593033,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.82,
+      "actual": 0.8199999928474426,
+      "tolerance": 0.024599999999999997
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

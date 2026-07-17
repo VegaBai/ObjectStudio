@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "id": "entryway-coat-hooks",
+  "name": "Wall Coat Hooks",
+  "description": "Wall Coat Hooks (墙面衣钩) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.72,
+    "depth": 0.09,
+    "height": 0.18
+  },
+  "metadata": {
+    "category": "clothing-storage",
+    "room": "entryway",
+    "archetype": "hanger",
+    "sourceArchetype": "hanger",
+    "nameZh": "墙面衣钩",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "wall",
+      "clothing",
+      "hanger",
+      "entryway",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.4032,
+          0.09,
+          0.0216
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0108
+      ],
+      "material": "warm_wood",
+      "bevel": 0.002592,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "stem",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0576,
+          0.0108,
+          0.18
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.09
+      ],
+      "material": "warm_wood",
+      "bevel": 0.001296,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "crossbar",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.72,
+          0.018,
+          0.0162
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1224
+      ],
+      "material": "sage_paint",
+      "bevel": 0.001944,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "hook_left",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.0054
+      },
+      "location": [
+        -0.2736,
+        0,
+        0.1296
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "hook_right",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.0054
+      },
+      "location": [
+        0.2736,
+        0,
+        0.1296
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "decor-storage-decorative-bowl",
+  "name": "Decorative Bowl",
+  "description": "Decorative Bowl (装饰碗) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.26,
+    "depth": 0.26,
+    "height": 0.11
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "bowl",
+    "sourceArchetype": "bowl",
+    "nameZh": "装饰碗",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "decor",
+      "ceramic",
+      "tabletop",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "bowl"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "bowl_body",
+      "primitive": "cone",
+      "dimensions": {
+        "radius1": 0.0468,
+        "radius2": 0.1144,
+        "depth": 0.0836
+      },
+      "location": [
+        0,
+        0,
+        0.0418
+      ],
+      "material": "soft_white",
+      "segments": 48,
+      "bevel": 0.005016,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "bowl_rim",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.117,
+        "minor_radius": 0.013
+      },
+      "location": [
+        0,
+        0,
+        0.097
+      ],
+      "material": "sage_paint",
+      "segments": 48,
+      "minor_segments": 12,
+      "smooth": true
+    },
+    {
+      "name": "bowl_inside",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0936,
+        "depth": 0.0055
+      },
+      "location": [
+        0,
+        0,
+        0.0913
+      ],
+      "material": "cream_fabric",
+      "segments": 48,
+      "bevel": 0.00044,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

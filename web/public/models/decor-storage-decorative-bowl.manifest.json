@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-decorative-bowl",
+  "name": "Decorative Bowl",
+  "description": "Decorative Bowl (装饰碗) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:53.242082+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-decorative-bowl.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-decorative-bowl.glb",
+    "blend": null,
+    "sha256": "5ede2664024ccf358e93ac348ba46c61e6d8a938ad0b019a1303d4b598ece7ed",
+    "bytes": 73128
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1344,
+    "polygonCount": 1252,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.12999999523162842,
+        -0.12999999523162842,
+        0.0
+      ],
+      "max": [
+        0.12999999523162842,
+        0.12999999523162842,
+        0.10999999940395355
+      ],
+      "size": [
+        0.25999999046325684,
+        0.25999999046325684,
+        0.10999999940395355
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.26,
+      "depth": 0.26,
+      "height": 0.11
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "bowl",
+    "sourceArchetype": "bowl",
+    "nameZh": "装饰碗",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "decor",
+      "ceramic",
+      "tabletop",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "bowl"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

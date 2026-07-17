@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:56.755222+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/163-kids-room-toy-chest/models/kids-room-toy-chest.glb",
+  "sourceSpec": "designs/household-200/specs/kids-room-toy-chest.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 41924,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 4,
+    "meshCount": 3,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1152,
+    "polygonCount": 564,
+    "materialCount": 3,
+    "materials": [
+      "cream_fabric",
+      "light_wood",
+      "terracotta"
+    ],
+    "bounds": {
+      "min": [
+        -0.38999998569488525,
+        -0.2199999988079071,
+        0.0
+      ],
+      "max": [
+        0.38999998569488525,
+        0.2199999988079071,
+        0.45000001788139343
+      ],
+      "size": [
+        0.7799999713897705,
+        0.4399999976158142,
+        0.45000001788139343
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.78,
+      "actual": 0.7799999713897705,
+      "tolerance": 0.0234
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.44,
+      "actual": 0.4399999976158142,
+      "tolerance": 0.0132
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.45,
+      "actual": 0.45000001788139343,
+      "tolerance": 0.0135
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

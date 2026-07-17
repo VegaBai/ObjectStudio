@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-cleaning-cloth",
+  "name": "Folded Cleaning Cloth",
+  "description": "Folded Cleaning Cloth (清洁布) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:10.809113+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-cleaning-cloth.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-cleaning-cloth.glb",
+    "blend": null,
+    "sha256": "3335f59629f85c30e3a3335e9db718abbf14e0e186fb4345d9ef211e1574c4ec",
+    "bytes": 15468
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.14000000059604645,
+        -0.10000000149011612,
+        0.0
+      ],
+      "max": [
+        0.14000000059604645,
+        0.10000000149011612,
+        0.03999999910593033
+      ],
+      "size": [
+        0.2800000011920929,
+        0.20000000298023224,
+        0.03999999910593033
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.28,
+      "depth": 0.2,
+      "height": 0.04
+    }
+  },
+  "metadata": {
+    "category": "cleaning",
+    "room": "laundry",
+    "archetype": "textile",
+    "sourceArchetype": "textile",
+    "nameZh": "清洁布",
+    "styleVariant": "playful-color-block",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "cleaning",
+      "textile",
+      "folded",
+      "laundry",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

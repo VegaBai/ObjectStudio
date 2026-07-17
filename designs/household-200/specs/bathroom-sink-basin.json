@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "id": "bathroom-sink-basin",
+  "name": "Wash Basin",
+  "description": "Wash Basin (洗手盆) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.58,
+    "depth": 0.45,
+    "height": 0.16
+  },
+  "metadata": {
+    "category": "sanitary",
+    "room": "bathroom",
+    "archetype": "sanitary",
+    "sourceArchetype": "sanitary",
+    "nameZh": "洗手盆",
+    "styleVariant": "clean-ceramic",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "sanitary",
+      "ceramic",
+      "fixture",
+      "bathroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.58,
+          0.45,
+          0.0256
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0128
+      ],
+      "material": "soft_white",
+      "bevel": 0.003072,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "left_rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0405,
+          0.45,
+          0.1344
+        ]
+      },
+      "location": [
+        -0.26975,
+        0,
+        0.0928
+      ],
+      "material": "soft_white",
+      "bevel": 0.00486,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "right_rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0405,
+          0.45,
+          0.1344
+        ]
+      },
+      "location": [
+        0.26975,
+        0,
+        0.0928
+      ],
+      "material": "soft_white",
+      "bevel": 0.00486,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "front_rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.4756,
+          0.0405,
+          0.083328
+        ]
+      },
+      "location": [
+        0,
+        -0.20475,
+        0.067264
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00486,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "back_rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.4756,
+          0.0405,
+          0.1344
+        ]
+      },
+      "location": [
+        0,
+        0.20475,
+        0.0928
+      ],
+      "material": "soft_white",
+      "bevel": 0.00486,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "basin_floor",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.3944,
+          0.261,
+          0.0128
+        ]
+      },
+      "location": [
+        0,
+        -0.0135,
+        0.0368
+      ],
+      "material": "glass",
+      "bevel": 0.001536,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "drain",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.01575
+      },
+      "location": [
+        0,
+        -0.018,
+        0.0432
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-pen-cup",
+  "name": "Pen Cup",
+  "description": "Pen Cup (笔筒) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:52.774095+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-pen-cup.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-pen-cup.glb",
+    "blend": null,
+    "sha256": "ab8a0dd4d6b8bbc9bbfd8baab7b4fc6b4cd3ac95a6440d751aaccd4c510f140d",
+    "bytes": 61672
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1120,
+    "polygonCount": 1044,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.04500000178813934,
+        -0.04500000178813934,
+        0.0
+      ],
+      "max": [
+        0.04500000178813934,
+        0.04500000178813934,
+        0.12000000476837158
+      ],
+      "size": [
+        0.09000000357627869,
+        0.09000000357627869,
+        0.12000000476837158
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.09,
+      "depth": 0.09,
+      "height": 0.12
+    }
+  },
+  "metadata": {
+    "category": "stationery",
+    "room": "study",
+    "archetype": "cup",
+    "sourceArchetype": "cup",
+    "nameZh": "笔筒",
+    "styleVariant": "clean-ceramic",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "stationery",
+      "organizer",
+      "small-prop",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "cup"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

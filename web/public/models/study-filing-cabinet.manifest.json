@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-filing-cabinet",
+  "name": "Filing Cabinet",
+  "description": "Filing Cabinet (文件柜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:59.923298+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-filing-cabinet.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-filing-cabinet.glb",
+    "blend": null,
+    "sha256": "e2ec981eb12be86cafd069274ca5cff066e3a8c4e035af07729e174b0e6e81a4",
+    "bytes": 98456
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 1182,
+    "polygonCount": 1256,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.23000000417232513,
+        -0.2800000011920929,
+        0.0
+      ],
+      "max": [
+        0.23000000417232513,
+        0.2800000011920929,
+        0.699999988079071
+      ],
+      "size": [
+        0.46000000834465027,
+        0.5600000023841858,
+        0.699999988079071
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.46,
+      "depth": 0.56,
+      "height": 0.7
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "study",
+    "archetype": "drawer-unit",
+    "sourceArchetype": "drawer-unit",
+    "nameZh": "文件柜",
+    "styleVariant": "compact-modern",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "furniture",
+      "files",
+      "storage",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "drawer-unit"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

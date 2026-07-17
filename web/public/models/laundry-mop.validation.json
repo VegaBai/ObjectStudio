@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:05.540060+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/133-laundry-mop/models/laundry-mop.glb",
+  "sourceSpec": "designs/household-200/specs/laundry-mop.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 39436,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 4,
+    "meshCount": 3,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1012,
+    "polygonCount": 692,
+    "materialCount": 3,
+    "materials": [
+      "blush_fabric",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.17000000178813934,
+        -0.05999999865889549,
+        0.0
+      ],
+      "max": [
+        0.17000000178813934,
+        0.05999999865889549,
+        1.399999976158142
+      ],
+      "size": [
+        0.3400000035762787,
+        0.11999999731779099,
+        1.399999976158142
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.34,
+      "actual": 0.3400000035762787,
+      "tolerance": 0.0102
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.12,
+      "actual": 0.11999999731779099,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.4,
+      "actual": 1.399999976158142,
+      "tolerance": 0.041999999999999996
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

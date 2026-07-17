@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-doll",
+  "name": "Cloth Doll",
+  "description": "Cloth Doll (布娃娃) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:03.428282+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-doll.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-doll.glb",
+    "blend": null,
+    "sha256": "a20a01c9608279f05b2aff1bd40084c5984d8df8975c922ead61e6050ace82d2",
+    "bytes": 125360
+  },
+  "geometry": {
+    "meshCount": 9,
+    "vertexCount": 1884,
+    "polygonCount": 2022,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.09999999403953552,
+        -0.05999999865889549,
+        0.0
+      ],
+      "max": [
+        0.10000000149011612,
+        0.06000000610947609,
+        0.41999998688697815
+      ],
+      "size": [
+        0.19999999552965164,
+        0.12000000476837158,
+        0.41999998688697815
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.2,
+      "depth": 0.12,
+      "height": 0.42
+    }
+  },
+  "metadata": {
+    "category": "toy",
+    "room": "kids-room",
+    "archetype": "toy",
+    "sourceArchetype": "toy",
+    "nameZh": "布娃娃",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 3,
+    "tags": [
+      "toy",
+      "doll",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

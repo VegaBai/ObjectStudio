@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "decor-storage-mantel-clock",
+  "name": "Mantel Clock",
+  "description": "Mantel Clock (座钟) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.28,
+    "depth": 0.1,
+    "height": 0.22
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "clock",
+    "sourceArchetype": "clock",
+    "nameZh": "座钟",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 3,
+    "tags": [
+      "decor",
+      "timepiece",
+      "tabletop",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "clock"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "case",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.28,
+          0.1,
+          0.22
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.11
+      ],
+      "material": "warm_wood",
+      "bevel": 0.012,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "face",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2296,
+          0.006,
+          0.1584
+        ]
+      },
+      "location": [
+        0,
+        -0.047,
+        0.121
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00072,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "hour_hand",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0168,
+          0.0042,
+          0.0484
+        ]
+      },
+      "location": [
+        0,
+        -0.0479,
+        0.1276
+      ],
+      "material": "charcoal",
+      "bevel": 0.000504,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "minute_hand",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0784,
+          0.0042,
+          0.0099
+        ]
+      },
+      "location": [
+        0.028,
+        -0.0479,
+        0.1276
+      ],
+      "material": "charcoal",
+      "bevel": 0.000504,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

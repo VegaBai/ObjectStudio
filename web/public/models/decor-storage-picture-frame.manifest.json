@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-picture-frame",
+  "name": "Tabletop Picture Frame",
+  "description": "Tabletop Picture Frame (相框) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:38.600279+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-picture-frame.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-picture-frame.glb",
+    "blend": null,
+    "sha256": "e85d1c8bb8f19ecfe3bbf5b566d19d6db2c9742dfafc8dceca094d6a5287ede8",
+    "bytes": 28724
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 192,
+    "polygonCount": 196,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.10999999940395355,
+        -0.029999999329447746,
+        0.0
+      ],
+      "max": [
+        0.10999999940395355,
+        0.029999999329447746,
+        0.2800000011920929
+      ],
+      "size": [
+        0.2199999988079071,
+        0.05999999865889549,
+        0.2800000011920929
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.22,
+      "depth": 0.06,
+      "height": 0.28
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "frame",
+    "sourceArchetype": "frame",
+    "nameZh": "相框",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "decor",
+      "photo",
+      "tabletop",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "frame"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

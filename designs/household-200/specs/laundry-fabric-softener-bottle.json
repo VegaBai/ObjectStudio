@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "id": "laundry-fabric-softener-bottle",
+  "name": "Fabric Softener Bottle",
+  "description": "Fabric Softener Bottle (柔顺剂瓶) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.14,
+    "depth": 0.1,
+    "height": 0.29
+  },
+  "metadata": {
+    "category": "cleaning",
+    "room": "laundry",
+    "archetype": "bottle",
+    "sourceArchetype": "bottle",
+    "nameZh": "柔顺剂瓶",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "cleaning",
+      "laundry",
+      "bottle",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.14,
+          0.1,
+          0.0232
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0116
+      ],
+      "material": "soft_white",
+      "bevel": 0.002784,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "body",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.14,
+          0.1,
+          0.1972
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1218
+      ],
+      "material": "terracotta",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "neck",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.019,
+        "depth": 0.0638
+      },
+      "location": [
+        0,
+        0,
+        0.2291
+      ],
+      "material": "soft_white",
+      "segments": 30,
+      "bevel": 0.00152,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "cap",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.025,
+        "depth": 0.0348
+      },
+      "location": [
+        0,
+        0,
+        0.2726
+      ],
+      "material": "sage_paint",
+      "segments": 30,
+      "bevel": 0.002,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

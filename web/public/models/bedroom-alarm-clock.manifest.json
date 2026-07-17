@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-alarm-clock",
+  "name": "Alarm Clock",
+  "description": "Alarm Clock (闹钟) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:28.462186+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-alarm-clock.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-alarm-clock.glb",
+    "blend": null,
+    "sha256": "e77afc786ec2d0697c105e0a5435989c6363250102f606bb574e4d7e5aa1aae7",
+    "bytes": 57572
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 384,
+    "polygonCount": 392,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.07000000029802322,
+        -0.03500000014901161,
+        0.0
+      ],
+      "max": [
+        0.07000000029802322,
+        0.03500000014901161,
+        0.11999999731779099
+      ],
+      "size": [
+        0.14000000059604645,
+        0.07000000029802322,
+        0.11999999731779099
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.14,
+      "depth": 0.07,
+      "height": 0.12
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "bedroom",
+    "archetype": "clock",
+    "sourceArchetype": "clock",
+    "nameZh": "闹钟",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "timepiece",
+      "bedside",
+      "small-prop",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "clock"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

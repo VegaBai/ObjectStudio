@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-nightstand",
+  "name": "Nightstand",
+  "description": "Nightstand (床头柜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:14.422769+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-nightstand.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-nightstand.glb",
+    "blend": null,
+    "sha256": "5a18168d169acac5605d7bd75d36700da7f9a8eddaf818b0690b19fd7b33f79a",
+    "bytes": 98456
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 1182,
+    "polygonCount": 1256,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.23999999463558197,
+        -0.20999999344348907,
+        0.0
+      ],
+      "max": [
+        0.23999999463558197,
+        0.20999999344348907,
+        0.550000011920929
+      ],
+      "size": [
+        0.47999998927116394,
+        0.41999998688697815,
+        0.550000011920929
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.48,
+      "depth": 0.42,
+      "height": 0.55
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "bedroom",
+    "archetype": "drawer-unit",
+    "sourceArchetype": "drawer-unit",
+    "nameZh": "床头柜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "bedside",
+      "storage",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "drawer-unit"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

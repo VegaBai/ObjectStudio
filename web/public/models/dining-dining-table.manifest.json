@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "dining-dining-table",
+  "name": "Dining Table",
+  "description": "Dining Table (餐桌) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:27.330649+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/dining-dining-table.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "dining-dining-table.glb",
+    "blend": null,
+    "sha256": "322c6a47dbc284826ea5f800f87488306e098b276ae5fa0dcff422e7054806b0",
+    "bytes": 81136
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.800000011920929,
+        -0.4399999976158142,
+        0.0
+      ],
+      "max": [
+        0.800000011920929,
+        0.4399999976158142,
+        0.7599999904632568
+      ],
+      "size": [
+        1.600000023841858,
+        0.8799999952316284,
+        0.7599999904632568
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.6,
+      "depth": 0.88,
+      "height": 0.76
+    }
+  },
+  "metadata": {
+    "category": "surface",
+    "room": "dining",
+    "archetype": "table",
+    "sourceArchetype": "table",
+    "nameZh": "餐桌",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "dining",
+      "wood",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

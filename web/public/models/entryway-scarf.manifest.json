@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-scarf",
+  "name": "Folded Scarf",
+  "description": "Folded Scarf (围巾) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:47.268590+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-scarf.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-scarf.glb",
+    "blend": null,
+    "sha256": "94af6e73a087f8f77d71cc173d2ce2dc3a79c75cb397def3a64ee82c8da5c76c",
+    "bytes": 15432
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.20999999344348907,
+        -0.10000000149011612,
+        0.0
+      ],
+      "max": [
+        0.20999999344348907,
+        0.10000000149011612,
+        0.07999999821186066
+      ],
+      "size": [
+        0.41999998688697815,
+        0.20000000298023224,
+        0.07999999821186066
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.42,
+      "depth": 0.2,
+      "height": 0.08
+    }
+  },
+  "metadata": {
+    "category": "clothing",
+    "room": "entryway",
+    "archetype": "textile",
+    "sourceArchetype": "textile",
+    "nameZh": "围巾",
+    "styleVariant": "woven-cozy",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "clothing",
+      "folded",
+      "soft",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "textile"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

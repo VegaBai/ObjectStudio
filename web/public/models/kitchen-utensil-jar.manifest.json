@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-utensil-jar",
+  "name": "Utensil Jar",
+  "description": "Utensil Jar (厨具筒) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:20.014268+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-utensil-jar.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-utensil-jar.glb",
+    "blend": null,
+    "sha256": "accf0730d2aa5cc2fdce90be49618a4275041d6139fcda095d53453714a87db0",
+    "bytes": 61692
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1120,
+    "polygonCount": 1044,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.07000000029802322,
+        -0.07000000029802322,
+        0.0
+      ],
+      "max": [
+        0.07000000029802322,
+        0.07000000029802322,
+        0.20000000298023224
+      ],
+      "size": [
+        0.14000000059604645,
+        0.14000000059604645,
+        0.20000000298023224
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.14,
+      "depth": 0.14,
+      "height": 0.2
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "kitchen",
+    "archetype": "cup",
+    "sourceArchetype": "cup",
+    "nameZh": "厨具筒",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "organizer",
+      "utensils",
+      "countertop",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "cup"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

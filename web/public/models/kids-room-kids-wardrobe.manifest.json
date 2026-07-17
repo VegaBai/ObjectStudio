@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-kids-wardrobe",
+  "name": "Kids Wardrobe",
+  "description": "Kids Wardrobe (儿童衣柜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:23.794283+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-kids-wardrobe.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-kids-wardrobe.glb",
+    "blend": null,
+    "sha256": "c8fc880de77a196d3e71a192a8ab983de746c88d5398f9459789b4c2765e541e",
+    "bytes": 72296
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.4749999940395355,
+        -0.25,
+        0.0
+      ],
+      "max": [
+        0.4749999940395355,
+        0.25,
+        1.5499999523162842
+      ],
+      "size": [
+        0.949999988079071,
+        0.5,
+        1.5499999523162842
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.95,
+      "depth": 0.5,
+      "height": 1.55
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "kids-room",
+    "archetype": "cabinet",
+    "sourceArchetype": "wardrobe",
+    "nameZh": "儿童衣柜",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "clothing",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "cabinet"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

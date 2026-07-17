@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:50.953990+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/160-entryway-entry-plant/models/entryway-entry-plant.glb",
+  "sourceSpec": "designs/household-200/specs/entryway-entry-plant.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 98492,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 8,
+    "meshCount": 7,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 2243,
+    "polygonCount": 3144,
+    "materialCount": 3,
+    "materials": [
+      "butter_yellow",
+      "sage_paint",
+      "terracotta"
+    ],
+    "bounds": {
+      "min": [
+        -0.18999998271465302,
+        -0.18999998271465302,
+        0.0
+      ],
+      "max": [
+        0.1900000125169754,
+        0.1899999976158142,
+        0.7200000286102295
+      ],
+      "size": [
+        0.3799999952316284,
+        0.3799999803304672,
+        0.7200000286102295
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.38,
+      "actual": 0.3799999952316284,
+      "tolerance": 0.0114
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.38,
+      "actual": 0.3799999803304672,
+      "tolerance": 0.0114
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.72,
+      "actual": 0.7200000286102295,
+      "tolerance": 0.021599999999999998
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

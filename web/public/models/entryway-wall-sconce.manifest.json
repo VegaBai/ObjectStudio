@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-wall-sconce",
+  "name": "Entry Wall Sconce",
+  "description": "Entry Wall Sconce (玄关壁灯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:47.520536+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-wall-sconce.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-wall-sconce.glb",
+    "blend": null,
+    "sha256": "a893a9af05049022e8f21d5b8a4aa0b4103fcb1941c7aed93d11cbc430a05e2f",
+    "bytes": 56180
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 650,
+    "polygonCount": 654,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.10000000149011612,
+        -0.07999999821186066,
+        0.0
+      ],
+      "max": [
+        0.10000000149011612,
+        0.07999999821186066,
+        0.30000001192092896
+      ],
+      "size": [
+        0.20000000298023224,
+        0.1599999964237213,
+        0.30000001192092896
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.2,
+      "depth": 0.16,
+      "height": 0.3
+    }
+  },
+  "metadata": {
+    "category": "lighting",
+    "room": "entryway",
+    "archetype": "lamp",
+    "sourceArchetype": "lamp",
+    "nameZh": "玄关壁灯",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "lighting",
+      "wall",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "lamp"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

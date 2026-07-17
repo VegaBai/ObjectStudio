@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "id": "laundry-utility-sink",
+  "name": "Utility Sink",
+  "description": "Utility Sink (洗衣池) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.72,
+    "depth": 0.58,
+    "height": 0.9
+  },
+  "metadata": {
+    "category": "fixture",
+    "room": "laundry",
+    "archetype": "sanitary",
+    "sourceArchetype": "sanitary",
+    "nameZh": "洗衣池",
+    "styleVariant": "clean-ceramic",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "fixture",
+      "laundry",
+      "washing",
+      "household-200",
+      "cute-cozy",
+      "sanitary"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "cabinet",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.72,
+          0.58,
+          0.612
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.306
+      ],
+      "material": "sage_paint",
+      "bevel": 0.04,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "left_rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0464,
+          0.58,
+          0.198
+        ]
+      },
+      "location": [
+        -0.3368,
+        0,
+        0.711
+      ],
+      "material": "soft_white",
+      "bevel": 0.005568,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "right_rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0464,
+          0.58,
+          0.198
+        ]
+      },
+      "location": [
+        0.3368,
+        0,
+        0.711
+      ],
+      "material": "soft_white",
+      "bevel": 0.005568,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "front_rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.6048,
+          0.0464,
+          0.12276
+        ]
+      },
+      "location": [
+        0,
+        -0.2668,
+        0.67338
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.005568,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "back_rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.6048,
+          0.0464,
+          0.198
+        ]
+      },
+      "location": [
+        0,
+        0.2668,
+        0.711
+      ],
+      "material": "soft_white",
+      "bevel": 0.005568,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "basin_floor",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.504,
+          0.348,
+          0.054
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.648
+      ],
+      "material": "glass",
+      "bevel": 0.00648,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "faucet",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0203,
+        "depth": 0.252
+      },
+      "location": [
+        0.1656,
+        0.1856,
+        0.774
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "bevel": 0.001624,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

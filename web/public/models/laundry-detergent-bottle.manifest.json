@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-detergent-bottle",
+  "name": "Laundry Detergent Bottle",
+  "description": "Laundry Detergent Bottle (洗衣液瓶) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:49.027208+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-detergent-bottle.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-detergent-bottle.glb",
+    "blend": null,
+    "sha256": "6652d94f07a16efa929ec701da8f52dcf5a223c142dc47c65361025ee32b60d4",
+    "bytes": 58044
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 842,
+    "polygonCount": 810,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.07999999821186066,
+        -0.054999999701976776,
+        0.0
+      ],
+      "max": [
+        0.08000001311302185,
+        0.05500000715255737,
+        0.30000001192092896
+      ],
+      "size": [
+        0.1600000113248825,
+        0.11000000685453415,
+        0.30000001192092896
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.16,
+      "depth": 0.11,
+      "height": 0.3
+    }
+  },
+  "metadata": {
+    "category": "cleaning",
+    "room": "laundry",
+    "archetype": "bottle",
+    "sourceArchetype": "bottle",
+    "nameZh": "洗衣液瓶",
+    "styleVariant": "playful-color-block",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "cleaning",
+      "laundry",
+      "bottle",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

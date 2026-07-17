@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "dining-fruit-bowl",
+  "name": "Fruit Bowl",
+  "description": "Fruit Bowl (果盘) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.3,
+    "depth": 0.3,
+    "height": 0.14
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "dining",
+    "archetype": "bowl",
+    "sourceArchetype": "bowl",
+    "nameZh": "果盘",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "decor",
+      "fruit",
+      "tabletop",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "bowl"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "bowl_body",
+      "primitive": "cone",
+      "dimensions": {
+        "radius1": 0.054,
+        "radius2": 0.132,
+        "depth": 0.1064
+      },
+      "location": [
+        0,
+        0,
+        0.0532
+      ],
+      "material": "soft_white",
+      "segments": 48,
+      "bevel": 0.006384,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "bowl_rim",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.135,
+        "minor_radius": 0.015
+      },
+      "location": [
+        0,
+        0,
+        0.125
+      ],
+      "material": "terracotta",
+      "segments": 48,
+      "minor_segments": 12,
+      "smooth": true
+    },
+    {
+      "name": "bowl_inside",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.108,
+        "depth": 0.007
+      },
+      "location": [
+        0,
+        0,
+        0.1162
+      ],
+      "material": "cream_fabric",
+      "segments": 48,
+      "bevel": 0.00056,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

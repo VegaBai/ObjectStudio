@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:56.704786+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/162-kids-room-child-bed/models/kids-room-child-bed.glb",
+  "sourceSpec": "designs/household-200/specs/kids-room-child-bed.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 71076,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 5
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1859,
+    "polygonCount": 1280,
+    "materialCount": 5,
+    "materials": [
+      "blush_fabric",
+      "cream_fabric",
+      "sage_paint",
+      "soft_white",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.46000000834465027,
+        -0.949999988079071,
+        0.0
+      ],
+      "max": [
+        0.46000000834465027,
+        0.9500000476837158,
+        0.7599999904632568
+      ],
+      "size": [
+        0.9200000166893005,
+        1.9000000357627869,
+        0.7599999904632568
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.92,
+      "actual": 0.9200000166893005,
+      "tolerance": 0.0276
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 1.9,
+      "actual": 1.9000000357627869,
+      "tolerance": 0.056999999999999995
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.76,
+      "actual": 0.7599999904632568,
+      "tolerance": 0.0228
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

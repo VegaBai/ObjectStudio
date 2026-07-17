@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-plate-stack",
+  "name": "Plate Stack",
+  "description": "Plate Stack (餐盘叠) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:19.998398+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-plate-stack.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-plate-stack.glb",
+    "blend": null,
+    "sha256": "e88fd433f8ee8ed877f9a2179e6f0e132c710de51f5f0c19daf7c2d725a27eb6",
+    "bytes": 73104
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1344,
+    "polygonCount": 1252,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.13500000536441803,
+        -0.13500000536441803,
+        0.0
+      ],
+      "max": [
+        0.13500000536441803,
+        0.13500000536441803,
+        0.08999999612569809
+      ],
+      "size": [
+        0.27000001072883606,
+        0.27000001072883606,
+        0.08999999612569809
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.27,
+      "depth": 0.27,
+      "height": 0.09
+    }
+  },
+  "metadata": {
+    "category": "tableware",
+    "room": "kitchen",
+    "archetype": "plate",
+    "sourceArchetype": "plate",
+    "nameZh": "餐盘叠",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "tableware",
+      "stacked",
+      "ceramic",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "plate"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

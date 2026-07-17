@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-full-length-mirror",
+  "name": "Full-length Mirror",
+  "description": "Full-length Mirror (穿衣镜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:35.663360+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-full-length-mirror.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-full-length-mirror.glb",
+    "blend": null,
+    "sha256": "08932ba48737a44ce0c902e862a2543f3f3ecf10bf8bae75051e7a031a7bb359",
+    "bytes": 29936
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 192,
+    "polygonCount": 196,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.2800000011920929,
+        -0.02500000037252903,
+        0.0
+      ],
+      "max": [
+        0.2800000011920929,
+        0.02500000037252903,
+        1.649999976158142
+      ],
+      "size": [
+        0.5600000023841858,
+        0.05000000074505806,
+        1.649999976158142
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.56,
+      "depth": 0.05,
+      "height": 1.65
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "bedroom",
+    "archetype": "mirror",
+    "sourceArchetype": "mirror",
+    "nameZh": "穿衣镜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "mirror",
+      "floor",
+      "dressing",
+      "bedroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

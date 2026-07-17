@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bathroom-towel-rack",
+  "name": "Towel Rack",
+  "description": "Towel Rack (毛巾架) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:12.348462+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bathroom-towel-rack.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bathroom-towel-rack.glb",
+    "blend": null,
+    "sha256": "c22a9d4aa396d95dfa58bc716de5cffdabd92d086c1dba25060ce26665845a6e",
+    "bytes": 15448
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.3100000023841858,
+        -0.05000000074505806,
+        0.0
+      ],
+      "max": [
+        0.3100000023841858,
+        0.05000000074505806,
+        0.1599999964237213
+      ],
+      "size": [
+        0.6200000047683716,
+        0.10000000149011612,
+        0.1599999964237213
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.62,
+      "depth": 0.1,
+      "height": 0.16
+    }
+  },
+  "metadata": {
+    "category": "fixture",
+    "room": "bathroom",
+    "archetype": "textile",
+    "sourceArchetype": "fixture",
+    "nameZh": "毛巾架",
+    "styleVariant": "brushed-metal",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "fixture",
+      "wall",
+      "towel",
+      "bathroom",
+      "household-200",
+      "cute-cozy",
+      "textile"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

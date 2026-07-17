@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "id": "entryway-entry-bench",
+  "name": "Entry Bench",
+  "description": "Entry Bench (换鞋凳) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.95,
+    "depth": 0.38,
+    "height": 0.48
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "entryway",
+    "archetype": "stool",
+    "sourceArchetype": "bench",
+    "nameZh": "换鞋凳",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "seating",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "stool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "top",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.95,
+          0.38,
+          0.0864
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.4368
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.010368,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0418,
+          0.0418,
+          0.3936
+        ]
+      },
+      "location": [
+        -0.342,
+        -0.1292,
+        0.1968
+      ],
+      "material": "warm_wood",
+      "bevel": 0.005016,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0418,
+          0.0418,
+          0.3936
+        ]
+      },
+      "location": [
+        -0.342,
+        0.1292,
+        0.1968
+      ],
+      "material": "warm_wood",
+      "bevel": 0.005016,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0418,
+          0.0418,
+          0.3936
+        ]
+      },
+      "location": [
+        0.342,
+        -0.1292,
+        0.1968
+      ],
+      "material": "warm_wood",
+      "bevel": 0.005016,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0418,
+          0.0418,
+          0.3936
+        ]
+      },
+      "location": [
+        0.342,
+        0.1292,
+        0.1968
+      ],
+      "material": "warm_wood",
+      "bevel": 0.005016,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

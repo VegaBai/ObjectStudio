@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-laundry-basket",
+  "name": "Laundry Basket",
+  "description": "Laundry Basket (洗衣篮) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:56.183832+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-laundry-basket.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-laundry-basket.glb",
+    "blend": null,
+    "sha256": "31e58fb0d6df4b7cb33532c8cc5bd77bab9a1dfd4c08183701a616897154367a",
+    "bytes": 41924
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.28999999165534973,
+        -0.21000000834465027,
+        0.0
+      ],
+      "max": [
+        0.28999999165534973,
+        0.20999999344348907,
+        0.3400000035762787
+      ],
+      "size": [
+        0.5799999833106995,
+        0.42000000178813934,
+        0.3400000035762787
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.58,
+      "depth": 0.42,
+      "height": 0.34
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "laundry",
+    "archetype": "container",
+    "sourceArchetype": "basket",
+    "nameZh": "洗衣篮",
+    "styleVariant": "woven-cozy",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "basket",
+      "clothing",
+      "laundry",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

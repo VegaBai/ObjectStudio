@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:51.009743+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/126-laundry-iron/models/laundry-iron.glb",
+  "sourceSpec": "designs/household-200/specs/laundry-iron.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 69444,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1859,
+    "polygonCount": 1280,
+    "materialCount": 3,
+    "materials": [
+      "charcoal",
+      "cream_fabric",
+      "sage_paint"
+    ],
+    "bounds": {
+      "min": [
+        -0.15000000596046448,
+        -0.06499999761581421,
+        0.0
+      ],
+      "max": [
+        0.15000000596046448,
+        0.06499999761581421,
+        0.1599999964237213
+      ],
+      "size": [
+        0.30000001192092896,
+        0.12999999523162842,
+        0.1599999964237213
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.3,
+      "actual": 0.30000001192092896,
+      "tolerance": 0.009
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.13,
+      "actual": 0.12999999523162842,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.16,
+      "actual": 0.1599999964237213,
+      "tolerance": 0.0048
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

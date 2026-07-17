@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" role="img">
+<title>Desktop Printer technical blueprint</title>
+<defs>
+<pattern id="minorGrid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M 12 0 L 0 0 0 12" fill="none" stroke="#153852" stroke-width="0.65"/></pattern>
+<pattern id="majorGrid" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="url(#minorGrid)"/><path d="M 60 0 L 0 0 0 60" fill="none" stroke="#22516d" stroke-width="1"/></pattern>
+<marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#ffb25b"/></marker>
+<style>
+.panel{fill:#0b2135;stroke:#27516a;stroke-width:1.4}
+.part{fill:#6bdcff;fill-opacity:.075;stroke:#6bdcff;stroke-width:1.8}
+.inner{fill:none;stroke:#6bdcff;stroke-width:1.3}
+.centerline{stroke:#87a9bd;stroke-width:1;stroke-dasharray:7 5}
+.ground{stroke:#55778b;stroke-width:1.4;stroke-dasharray:10 5}
+.dimension line{stroke:#ffb25b;stroke-width:1.2}
+.dimension text{fill:#ffb25b;font:600 13px ui-monospace,monospace;text-anchor:middle}
+.eyebrow{fill:#81a9bf;font:600 13px ui-monospace,monospace;letter-spacing:2.4px}
+.title{fill:#f2f8fb;font:700 34px system-ui,sans-serif}
+.subtitle{fill:#9bb8c8;font:400 14px system-ui,sans-serif}
+.view-title{fill:#b7d6e5;font:700 13px ui-monospace,monospace;letter-spacing:1.3px}
+.section-title{fill:#f2f8fb;font:700 15px system-ui,sans-serif}
+.body{fill:#a7c3d1;font:400 13px system-ui,sans-serif}
+.mono{fill:#87a9bd;font:400 12px ui-monospace,monospace}
+</style></defs>
+<rect width="1440" height="980" fill="#071726"/>
+<rect width="1440" height="980" fill="url(#majorGrid)" opacity=".72"/>
+<text class="eyebrow" x="54" y="52">CODEX / PARAMETRIC OBJECT STUDY</text>
+<text class="title" x="54" y="94">Desktop Printer</text>
+<text class="subtitle" x="54" y="122">Desktop Printer (打印机) in the ObjectStudio cute and cozy dollhouse style.</text>
+<text class="mono" x="1386" y="52" text-anchor="end">SPEC 1.0.0</text>
+<text class="mono" x="1386" y="76" text-anchor="end">UNITS / METERS · DISPLAY / MILLIMETERS</text>
+<g id="view-front">
+<rect class="panel" x="46" y="154" width="416" height="550" rx="10"/>
+<text class="view-title" x="68" y="188">FRONT ELEVATION · X / Z</text>
+<g data-part="body">
+<rect class="part" x="101.00" y="492.40" width="306.00" height="149.60" rx="2"/>
+</g>
+<g data-part="top_lid">
+<rect class="part" x="128.54" y="492.40" width="250.92" height="7.48" rx="2"/>
+</g>
+<g data-part="output_slot">
+<rect class="part" x="159.14" y="575.43" width="189.72" height="25.43" rx="2"/>
+</g>
+<g data-part="paper">
+<rect class="part" x="174.44" y="600.86" width="159.12" height="7.48" rx="2"/>
+</g>
+<line class="ground" x1="77.00" y1="642.00" x2="431.00" y2="642.00"/>
+<g class="dimension"><line x1="101.00" y1="668.00" x2="407.00" y2="668.00" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="254.00" y="661.00">450 mm</text></g>
+<g class="dimension"><line x1="437.00" y1="492.40" x2="437.00" y2="642.00" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="473.00" y="571.20">220 mm</text></g>
+</g>
+<g id="view-side">
+<rect class="panel" x="482" y="154" width="416" height="550" rx="10"/>
+<text class="view-title" x="504" y="188">SIDE ELEVATION · Y / Z</text>
+<g data-part="body">
+<rect class="part" x="537.00" y="464.84" width="306.00" height="177.16" rx="2"/>
+</g>
+<g data-part="top_lid">
+<rect class="part" x="595.14" y="464.84" width="214.20" height="8.86" rx="2"/>
+</g>
+<g data-part="output_slot">
+<rect class="part" x="537.00" y="563.16" width="10.71" height="30.12" rx="2"/>
+</g>
+<g data-part="paper">
+<rect class="part" x="549.24" y="593.28" width="85.68" height="8.86" rx="2"/>
+</g>
+<line class="ground" x1="513.00" y1="642.00" x2="867.00" y2="642.00"/>
+<g class="dimension"><line x1="537.00" y1="668.00" x2="843.00" y2="668.00" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="690.00" y="661.00">380 mm</text></g>
+<g class="dimension"><line x1="873.00" y1="464.84" x2="873.00" y2="642.00" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="909.00" y="557.42">220 mm</text></g>
+</g>
+<g id="view-top">
+<rect class="panel" x="918" y="154" width="476" height="550" rx="10"/>
+<text class="view-title" x="940" y="188">PLAN · X / Y</text>
+<g data-part="body">
+<rect class="part" x="973.00" y="286.47" width="366.00" height="309.07" rx="2"/>
+</g>
+<g data-part="top_lid">
+<rect class="part" x="1005.94" y="345.19" width="300.12" height="216.35" rx="2"/>
+</g>
+<g data-part="output_slot">
+<rect class="part" x="1042.54" y="286.47" width="226.92" height="10.82" rx="2"/>
+</g>
+<g data-part="paper">
+<rect class="part" x="1060.84" y="298.83" width="190.32" height="86.54" rx="2"/>
+</g>
+<g class="dimension"><line x1="973.00" y1="622.53" x2="1339.00" y2="622.53" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="1156.00" y="615.53">450 mm</text></g>
+<g class="dimension"><line x1="1369.00" y1="286.47" x2="1369.00" y2="595.53" marker-start="url(#arrow)" marker-end="url(#arrow)"/><text x="1403.00" y="445.00">380 mm</text></g>
+</g>
+<rect class="panel" x="46" y="724" width="852" height="208" rx="10"/>
+<text class="section-title" x="70" y="756">ASSEMBLY / PRIMITIVE PARTS</text>
+<text class="mono" x="70" y="785">01  body  /  box</text>
+<text class="mono" x="70" y="809">02  top_lid  /  box</text>
+<text class="mono" x="342" y="785">03  output_slot  /  box</text>
+<text class="mono" x="342" y="809">04  paper  /  box</text>
+<rect class="panel" x="918" y="724" width="476" height="208" rx="10"/>
+<text class="section-title" x="942" y="756">MATERIAL PALETTE</text>
+<rect x="942" y="772" width="18" height="18" rx="4" fill="#0d0b0a" stroke="#d2ecf7" stroke-opacity=".45"/>
+<text class="mono" x="972" y="786">charcoal · M 0.02 / R 0.62</text>
+<rect x="942" y="800" width="18" height="18" rx="4" fill="#e5c68e" stroke="#d2ecf7" stroke-opacity=".45"/>
+<text class="mono" x="972" y="814">cream_fabric · M 0.00 / R 0.84</text>
+<rect x="942" y="828" width="18" height="18" rx="4" fill="#304d25" stroke="#d2ecf7" stroke-opacity=".45"/>
+<text class="mono" x="972" y="842">sage_paint · M 0.00 / R 0.66</text>
+<rect x="942" y="856" width="18" height="18" rx="4" fill="#e5c68e" stroke="#d2ecf7" stroke-opacity=".45"/>
+<text class="mono" x="972" y="870">soft_white · M 0.00 / R 0.58</text>
+<text class="mono" x="1386" y="958" text-anchor="end">ENVELOPE 450 mm × 380 mm × 220 mm · study-printer</text>
+</svg>

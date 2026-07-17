@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "laundry-garment-steamer",
+  "name": "Garment Steamer",
+  "description": "Garment Steamer (挂烫机) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.32,
+    "depth": 0.28,
+    "height": 1.55
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "laundry",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "挂烫机",
+    "styleVariant": "compact-modern",
+    "complexity": "high",
+    "priority": 3,
+    "tags": [
+      "appliance",
+      "clothing",
+      "steam",
+      "laundry",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.32,
+          0.28,
+          0.155
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0775
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.0186,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "water_tank",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.1984,
+          0.1736,
+          0.372
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.31
+      ],
+      "material": "glass",
+      "bevel": 0.020832,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "pole",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0126,
+        "depth": 1.147
+      },
+      "location": [
+        0,
+        0,
+        0.868
+      ],
+      "material": "warm_wood",
+      "segments": 20,
+      "bevel": 0.001008,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "hanger",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2432,
+          0.056,
+          0.186
+        ]
+      },
+      "location": [
+        0,
+        0,
+        1.457
+      ],
+      "material": "sage_paint",
+      "bevel": 0.00672,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "steam_head",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0896,
+          0.0952,
+          0.217
+        ]
+      },
+      "location": [
+        0.1024,
+        0,
+        1.209
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.010752,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-wardrobe",
+  "name": "Bedroom Wardrobe",
+  "description": "Bedroom Wardrobe (衣柜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:14.812557+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-wardrobe.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-wardrobe.glb",
+    "blend": null,
+    "sha256": "3a64403f7ac5dcb1dcbb576d100dd48262bbedc2be97adcd17e569256125544e",
+    "bytes": 72260
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.699999988079071,
+        -0.28999999165534973,
+        0.0
+      ],
+      "max": [
+        0.699999988079071,
+        0.28999999165534973,
+        2.049999952316284
+      ],
+      "size": [
+        1.399999976158142,
+        0.5799999833106995,
+        2.049999952316284
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.4,
+      "depth": 0.58,
+      "height": 2.05
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "bedroom",
+    "archetype": "cabinet",
+    "sourceArchetype": "wardrobe",
+    "nameZh": "衣柜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "clothing",
+      "storage",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "cabinet"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

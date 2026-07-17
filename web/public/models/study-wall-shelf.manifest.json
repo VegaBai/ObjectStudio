@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-wall-shelf",
+  "name": "Study Wall Shelf",
+  "description": "Study Wall Shelf (书房壁架) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:00.020188+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-wall-shelf.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-wall-shelf.glb",
+    "blend": null,
+    "sha256": "8f564fc91e91459b22ca08dad8abe2686b2df25c61cb5e46bee25c45956059fa",
+    "bytes": 96644
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 672,
+    "polygonCount": 686,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.44999998807907104,
+        -0.10999999940395355,
+        0.0
+      ],
+      "max": [
+        0.44999998807907104,
+        0.10999999940395355,
+        0.08000000566244125
+      ],
+      "size": [
+        0.8999999761581421,
+        0.2199999988079071,
+        0.08000000566244125
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.9,
+      "depth": 0.22,
+      "height": 0.08
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "study",
+    "archetype": "shelf",
+    "sourceArchetype": "shelf",
+    "nameZh": "书房壁架",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "wall",
+      "storage",
+      "books",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "shelf"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

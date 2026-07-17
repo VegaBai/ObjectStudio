@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:30.605120+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/051-bedroom-clothes-hanger/models/bedroom-clothes-hanger.glb",
+  "sourceSpec": "designs/household-200/specs/bedroom-clothes-hanger.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 72228,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1798,
+    "polygonCount": 1620,
+    "materialCount": 4,
+    "materials": [
+      "blush_fabric",
+      "butter_yellow",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.2150000035762787,
+        -0.012500000186264515,
+        0.0
+      ],
+      "max": [
+        0.2150000035762787,
+        0.012500000186264515,
+        0.2199999988079071
+      ],
+      "size": [
+        0.4300000071525574,
+        0.02500000037252903,
+        0.2199999988079071
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.43,
+      "actual": 0.4300000071525574,
+      "tolerance": 0.0129
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.025,
+      "actual": 0.02500000037252903,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.22,
+      "actual": 0.2199999988079071,
+      "tolerance": 0.0066
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

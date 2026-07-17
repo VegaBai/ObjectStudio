@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:20.004266+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/141-entryway-console-table/models/entryway-console-table.glb",
+  "sourceSpec": "designs/household-200/specs/entryway-console-table.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 82460,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 7,
+    "meshCount": 6,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 2304,
+    "polygonCount": 1128,
+    "materialCount": 3,
+    "materials": [
+      "blush_fabric",
+      "light_wood",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.5249999761581421,
+        -0.17499999701976776,
+        0.0
+      ],
+      "max": [
+        0.5249999761581421,
+        0.17499999701976776,
+        0.8199999928474426
+      ],
+      "size": [
+        1.0499999523162842,
+        0.3499999940395355,
+        0.8199999928474426
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.05,
+      "actual": 1.0499999523162842,
+      "tolerance": 0.0315
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.35,
+      "actual": 0.3499999940395355,
+      "tolerance": 0.010499999999999999
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.82,
+      "actual": 0.8199999928474426,
+      "tolerance": 0.024599999999999997
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

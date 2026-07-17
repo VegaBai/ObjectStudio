@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "study-keyboard",
+  "name": "Computer Keyboard",
+  "description": "Computer Keyboard (键盘) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:45.743577+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-keyboard.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-keyboard.glb",
+    "blend": null,
+    "sha256": "d905975537e6e30f2d2fdd20e1a1731d50319b749edd024de918dcce7bcee41a",
+    "bytes": 211976
+  },
+  "geometry": {
+    "meshCount": 16,
+    "vertexCount": 1536,
+    "polygonCount": 1568,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.2199999988079071,
+        -0.07000000029802322,
+        0.0
+      ],
+      "max": [
+        0.2199999988079071,
+        0.07000000029802322,
+        0.02500000037252903
+      ],
+      "size": [
+        0.4399999976158142,
+        0.14000000059604645,
+        0.02500000037252903
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.44,
+      "depth": 0.14,
+      "height": 0.025
+    }
+  },
+  "metadata": {
+    "category": "electronics",
+    "room": "study",
+    "archetype": "electronics",
+    "sourceArchetype": "electronics",
+    "nameZh": "键盘",
+    "styleVariant": "compact-modern",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "electronics",
+      "computer",
+      "input",
+      "study",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

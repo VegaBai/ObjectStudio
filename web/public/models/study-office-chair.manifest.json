@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-office-chair",
+  "name": "Office Chair",
+  "description": "Office Chair (办公椅) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:38.500191+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-office-chair.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-office-chair.glb",
+    "blend": null,
+    "sha256": "9e5760642b9a61641c4b15adaa76cb0c416c126f67d89f15a779e1ec3bad2041",
+    "bytes": 80956
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.3199999928474426,
+        -0.3199999928474426,
+        0.0
+      ],
+      "max": [
+        0.3199999928474426,
+        0.3199999928474426,
+        1.0499999523162842
+      ],
+      "size": [
+        0.6399999856948853,
+        0.6399999856948853,
+        1.0499999523162842
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.64,
+      "depth": 0.64,
+      "height": 1.05
+    }
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "study",
+    "archetype": "chair",
+    "sourceArchetype": "chair",
+    "nameZh": "办公椅",
+    "styleVariant": "compact-modern",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "ergonomic",
+      "work",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "chair"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-frying-pan",
+  "name": "Frying Pan",
+  "description": "Frying Pan (平底煎锅) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:12.635918+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-frying-pan.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-frying-pan.glb",
+    "blend": null,
+    "sha256": "f5e8a441db9972594d3c4b542e6a9dfb74fae7284995acac3acb29bb3bc2fe70",
+    "bytes": 81984
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1328,
+    "polygonCount": 1246,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.24000000953674316,
+        -0.14000000059604645,
+        0.0
+      ],
+      "max": [
+        0.24000000953674316,
+        0.14000000059604645,
+        0.07999999821186066
+      ],
+      "size": [
+        0.48000001907348633,
+        0.2800000011920929,
+        0.07999999821186066
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.48,
+      "depth": 0.28,
+      "height": 0.08
+    }
+  },
+  "metadata": {
+    "category": "cookware",
+    "room": "kitchen",
+    "archetype": "cookware",
+    "sourceArchetype": "cookware",
+    "nameZh": "平底煎锅",
+    "styleVariant": "brushed-metal",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "cookware",
+      "metal",
+      "stovetop",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

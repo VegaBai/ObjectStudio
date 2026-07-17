@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-plant-pot",
+  "name": "Ceramic Plant Pot",
+  "description": "Ceramic Plant Pot (陶制花盆) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:31.298969+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-plant-pot.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-plant-pot.glb",
+    "blend": null,
+    "sha256": "8e30290da0c6c00d37edf0c3b5d66267a18382d3d5d298a3d5156ac7861961fc",
+    "bytes": 75876
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1306,
+    "polygonCount": 1256,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.15000000596046448,
+        -0.15000000596046448,
+        0.0
+      ],
+      "max": [
+        0.15000000596046448,
+        0.15000000596046448,
+        0.26999998092651367
+      ],
+      "size": [
+        0.30000001192092896,
+        0.30000001192092896,
+        0.26999998092651367
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.3,
+      "depth": 0.3,
+      "height": 0.27
+    }
+  },
+  "metadata": {
+    "category": "greenery",
+    "room": "living-room",
+    "archetype": "bottle",
+    "sourceArchetype": "vase",
+    "nameZh": "陶制花盆",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "ceramic",
+      "container",
+      "plant",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "bottle"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-oven-range",
+  "name": "Oven Range",
+  "description": "Oven Range (烤箱灶台) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.76,
+    "depth": 0.66,
+    "height": 0.92
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "kitchen",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "烤箱灶台",
+    "styleVariant": "brushed-metal",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "appliance",
+      "cooking",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.76,
+          0.66,
+          0.92
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.46
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.04,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "oven_window",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.5928,
+          0.01716,
+          0.3864
+        ]
+      },
+      "location": [
+        0,
+        -0.32142,
+        0.3496
+      ],
+      "material": "glass",
+      "bevel": 0.002059,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "control_panel",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.684,
+          0.01716,
+          0.1564
+        ]
+      },
+      "location": [
+        0,
+        -0.32142,
+        0.7176
+      ],
+      "material": "sage_paint",
+      "bevel": 0.002059,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "cooktop",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.7144,
+          0.594,
+          0.01656
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.91172
+      ],
+      "material": "charcoal",
+      "bevel": 0.001987,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "burner_0",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0759,
+        "depth": 0.017885
+      },
+      "location": [
+        -0.1748,
+        -0.1452,
+        0.911058
+      ],
+      "material": "warm_wood",
+      "segments": 28,
+      "bevel": 0.001431,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "burner_1",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0759,
+        "depth": 0.017885
+      },
+      "location": [
+        0.1748,
+        -0.1452,
+        0.911058
+      ],
+      "material": "warm_wood",
+      "segments": 28,
+      "bevel": 0.001431,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "burner_2",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0759,
+        "depth": 0.017885
+      },
+      "location": [
+        -0.1748,
+        0.1452,
+        0.911058
+      ],
+      "material": "warm_wood",
+      "segments": 28,
+      "bevel": 0.001431,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "burner_3",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0759,
+        "depth": 0.017885
+      },
+      "location": [
+        0.1748,
+        0.1452,
+        0.911058
+      ],
+      "material": "warm_wood",
+      "segments": 28,
+      "bevel": 0.001431,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

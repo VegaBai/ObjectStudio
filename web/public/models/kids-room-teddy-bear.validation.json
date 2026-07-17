@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:04.115543+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/167-kids-room-teddy-bear/models/kids-room-teddy-bear.glb",
+  "sourceSpec": "designs/household-200/specs/kids-room-teddy-bear.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 174644,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 13,
+    "meshCount": 12,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 12,
+    "vertexCount": 3876,
+    "polygonCount": 6336,
+    "materialCount": 3,
+    "materials": [
+      "blush_fabric",
+      "charcoal",
+      "cream_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.1599999964237213,
+        -0.11999999731779099,
+        0.0
+      ],
+      "max": [
+        0.1600000113248825,
+        0.12000001221895218,
+        0.4599999785423279
+      ],
+      "size": [
+        0.3200000077486038,
+        0.24000000953674316,
+        0.4599999785423279
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.32,
+      "actual": 0.3200000077486038,
+      "tolerance": 0.0096
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.24,
+      "actual": 0.24000000953674316,
+      "tolerance": 0.0072
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.46,
+      "actual": 0.4599999785423279,
+      "tolerance": 0.0138
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

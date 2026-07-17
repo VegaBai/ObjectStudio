@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-night-light",
+  "name": "Kids Night Light",
+  "description": "Kids Night Light (儿童夜灯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:16.749511+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-night-light.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-night-light.glb",
+    "blend": null,
+    "sha256": "512d9e6c2ec0bc6cab1a36442a35ca6b16ade5c1296e794aa8d4f7fe1396feda",
+    "bytes": 56188
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 650,
+    "polygonCount": 654,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.10000000149011612,
+        -0.10000000149011612,
+        0.0
+      ],
+      "max": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.24000000953674316
+      ],
+      "size": [
+        0.20000000298023224,
+        0.20000000298023224,
+        0.24000000953674316
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.2,
+      "depth": 0.2,
+      "height": 0.24
+    }
+  },
+  "metadata": {
+    "category": "lighting",
+    "room": "kids-room",
+    "archetype": "lamp",
+    "sourceArchetype": "lamp",
+    "nameZh": "儿童夜灯",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "lighting",
+      "bedside",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "lamp"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

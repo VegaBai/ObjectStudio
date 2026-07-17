@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:59.951457+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/132-laundry-dustpan/models/laundry-dustpan.glb",
+  "sourceSpec": "designs/household-200/specs/laundry-dustpan.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 40680,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 4,
+    "meshCount": 3,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1012,
+    "polygonCount": 692,
+    "materialCount": 3,
+    "materials": [
+      "sage_paint",
+      "terracotta",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.1599999964237213,
+        -0.125,
+        0.0
+      ],
+      "max": [
+        0.1599999964237213,
+        0.125,
+        0.07999999821186066
+      ],
+      "size": [
+        0.3199999928474426,
+        0.25,
+        0.07999999821186066
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.32,
+      "actual": 0.3199999928474426,
+      "tolerance": 0.0096
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.25,
+      "actual": 0.25,
+      "tolerance": 0.0075
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.08,
+      "actual": 0.07999999821186066,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

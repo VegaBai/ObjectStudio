@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "id": "living-room-remote-control",
+  "name": "Remote Control",
+  "description": "Remote Control (遥控器) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.05,
+    "depth": 0.18,
+    "height": 0.025
+  },
+  "metadata": {
+    "category": "electronics",
+    "room": "living-room",
+    "archetype": "electronics",
+    "sourceArchetype": "electronics",
+    "nameZh": "遥控器",
+    "styleVariant": "compact-modern",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "electronics",
+      "handheld",
+      "small-prop",
+      "living-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.05,
+          0.18,
+          0.025
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0125
+      ],
+      "material": "charcoal",
+      "bevel": 0.003,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "button_0",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.00375
+      },
+      "location": [
+        0,
+        -0.0504,
+        0.02125
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "button_1",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.00375
+      },
+      "location": [
+        0,
+        -0.0144,
+        0.02125
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "button_2",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.00375
+      },
+      "location": [
+        0,
+        0.0216,
+        0.02125
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "button_3",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.00375
+      },
+      "location": [
+        0,
+        0.054,
+        0.02125
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

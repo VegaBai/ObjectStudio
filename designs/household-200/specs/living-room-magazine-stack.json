@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "living-room-magazine-stack",
+  "name": "Magazine Stack",
+  "description": "Magazine Stack (杂志叠) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.24,
+    "depth": 0.31,
+    "height": 0.09
+  },
+  "metadata": {
+    "category": "reading",
+    "room": "living-room",
+    "archetype": "book",
+    "sourceArchetype": "book",
+    "nameZh": "杂志叠",
+    "styleVariant": "playful-color-block",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "paper",
+      "reading",
+      "small-prop",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "book"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.24,
+          0.31,
+          0.09
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.045
+      ],
+      "material": "butter_yellow",
+      "bevel": 0.0108,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

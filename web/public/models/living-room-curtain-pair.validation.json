@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:18.838657+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/012-living-room-curtain-pair/models/living-room-curtain-pair.glb",
+  "sourceSpec": "designs/household-200/specs/living-room-curtain-pair.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 15468,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 2,
+    "meshCount": 1,
+    "materialCount": 1
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 384,
+    "polygonCount": 188,
+    "materialCount": 1,
+    "materials": [
+      "blush_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.8999999761581421,
+        -0.05000000074505806,
+        0.0
+      ],
+      "max": [
+        0.8999999761581421,
+        0.05000000074505806,
+        2.200000047683716
+      ],
+      "size": [
+        1.7999999523162842,
+        0.10000000149011612,
+        2.200000047683716
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.8,
+      "actual": 1.7999999523162842,
+      "tolerance": 0.054
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.1,
+      "actual": 0.10000000149011612,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 2.2,
+      "actual": 2.200000047683716,
+      "tolerance": 0.066
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

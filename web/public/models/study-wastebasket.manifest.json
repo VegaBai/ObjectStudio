@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-wastebasket",
+  "name": "Study Wastebasket",
+  "description": "Study Wastebasket (书房废纸篓) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:59.913802+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-wastebasket.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-wastebasket.glb",
+    "blend": null,
+    "sha256": "0fe2266cef6ee30573648bf05d0e6c99f3c938ec5b4293700a739008f48e2d00",
+    "bytes": 43188
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.14000000059604645,
+        -0.14000000059604645,
+        0.0
+      ],
+      "max": [
+        0.14000000059604645,
+        0.14000000059604645,
+        0.3400000035762787
+      ],
+      "size": [
+        0.2800000011920929,
+        0.2800000011920929,
+        0.3400000035762787
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.28,
+      "depth": 0.28,
+      "height": 0.34
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "study",
+    "archetype": "container",
+    "sourceArchetype": "basket",
+    "nameZh": "书房废纸篓",
+    "styleVariant": "woven-cozy",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "basket",
+      "paper",
+      "floor",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

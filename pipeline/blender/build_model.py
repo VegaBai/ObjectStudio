@@ -15,7 +15,7 @@ import bpy
 from mathutils import Vector
 
 
-SUPPORTED_PRIMITIVES = {"box", "cylinder", "cone", "sphere", "torus"}
+SUPPORTED_PRIMITIVES = {"box", "cylinder", "cone", "sphere", "ellipsoid", "torus"}
 MINIMUM_BLENDER_VERSION = (5, 2, 0)
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 
@@ -103,7 +103,7 @@ def validate_spec(spec: dict[str, Any]) -> None:
         dims = part.get("dimensions")
         if not isinstance(dims, dict):
             raise ValueError(f"{name}.dimensions must be an object")
-        if primitive == "box":
+        if primitive in {"box", "ellipsoid"}:
             if any(value <= 0 for value in vector(dims.get("size"), f"{name}.dimensions.size", 3)):
                 raise ValueError(f"{name}.dimensions.size values must be > 0")
         elif primitive == "cylinder":
@@ -173,6 +173,14 @@ def add_primitive(part: dict[str, Any]) -> bpy.types.Object:
 
     if primitive == "box":
         bpy.ops.mesh.primitive_cube_add(size=1, location=location, rotation=rotation)
+        obj = bpy.context.object
+        obj.dimensions = vector(dims["size"], f"{part['name']}.dimensions.size", 3)
+        bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    elif primitive == "ellipsoid":
+        ring_count = int(part.get("ring_count", max(8, segments // 2)))
+        bpy.ops.mesh.primitive_uv_sphere_add(
+            segments=segments, ring_count=ring_count, radius=1.0, location=location, rotation=rotation
+        )
         obj = bpy.context.object
         obj.dimensions = vector(dims["size"], f"{part['name']}.dimensions.size", 3)
         bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)

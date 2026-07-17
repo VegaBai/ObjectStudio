@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-range-hood",
+  "name": "Range Hood",
+  "description": "Range Hood (抽油烟机) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.78,
+    "depth": 0.5,
+    "height": 0.35
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "kitchen",
+    "archetype": "fixture",
+    "sourceArchetype": "fixture",
+    "nameZh": "抽油烟机",
+    "styleVariant": "brushed-metal",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "appliance",
+      "ventilation",
+      "wall",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "fixture"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_light": {
+      "emission_color": [
+        1.0,
+        0.64448,
+        0.201556,
+        1.0
+      ],
+      "roughness": 0.42,
+      "emission_strength": 1.6,
+      "base_color": [
+        1.0,
+        0.64448,
+        0.201556,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "hood",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.78,
+          0.5,
+          0.147
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0735
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.01764,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "chimney",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2964,
+          0.24,
+          0.252
+        ]
+      },
+      "location": [
+        0,
+        0.07,
+        0.224
+      ],
+      "material": "sage_paint",
+      "bevel": 0.0288,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "vent",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.5304,
+          0.35,
+          0.0175
+        ]
+      },
+      "location": [
+        0,
+        -0.04,
+        0.028
+      ],
+      "material": "charcoal",
+      "bevel": 0.0021,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "light",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.02
+      },
+      "location": [
+        0.2184,
+        -0.125,
+        0.0245
+      ],
+      "material": "warm_light",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

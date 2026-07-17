@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:36.295719+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/119-bathroom-bathroom-scale/models/bathroom-bathroom-scale.glb",
+  "sourceSpec": "designs/household-200/specs/bathroom-bathroom-scale.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 59088,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1414,
+    "polygonCount": 1432,
+    "materialCount": 3,
+    "materials": [
+      "butter_yellow",
+      "charcoal",
+      "glass"
+    ],
+    "bounds": {
+      "min": [
+        -0.1599999964237213,
+        -0.1599999964237213,
+        0.0
+      ],
+      "max": [
+        0.1599999964237213,
+        0.1599999964237213,
+        0.03500000014901161
+      ],
+      "size": [
+        0.3199999928474426,
+        0.3199999928474426,
+        0.03500000014901161
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.32,
+      "actual": 0.3199999928474426,
+      "tolerance": 0.0096
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.32,
+      "actual": 0.3199999928474426,
+      "tolerance": 0.0096
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.035,
+      "actual": 0.03500000014901161,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

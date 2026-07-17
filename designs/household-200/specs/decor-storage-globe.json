@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "decor-storage-globe",
+  "name": "Desktop Globe",
+  "description": "Desktop Globe (桌面地球仪) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.3,
+    "depth": 0.3,
+    "height": 0.42
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "decor-object",
+    "sourceArchetype": "decor-object",
+    "nameZh": "桌面地球仪",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 4,
+    "tags": [
+      "decor",
+      "education",
+      "tabletop",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "decor-object"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "sculpted_body",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.3,
+          0.3,
+          0.42
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.21
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.216,
+          0.216,
+          0.0504
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0252
+      ],
+      "material": "warm_wood",
+      "bevel": 0.006048,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

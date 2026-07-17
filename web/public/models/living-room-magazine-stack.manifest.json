@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-magazine-stack",
+  "name": "Magazine Stack",
+  "description": "Magazine Stack (杂志叠) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:31.350716+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-magazine-stack.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-magazine-stack.glb",
+    "blend": null,
+    "sha256": "20bc5858641341516b8cb66a6c54b8b0369ed588a1acd4be3195508d8b987fee",
+    "bytes": 15476
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.11999999731779099,
+        -0.1550000011920929,
+        0.0
+      ],
+      "max": [
+        0.11999999731779099,
+        0.1550000011920929,
+        0.09000000357627869
+      ],
+      "size": [
+        0.23999999463558197,
+        0.3100000023841858,
+        0.09000000357627869
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.24,
+      "depth": 0.31,
+      "height": 0.09
+    }
+  },
+  "metadata": {
+    "category": "reading",
+    "room": "living-room",
+    "archetype": "book",
+    "sourceArchetype": "book",
+    "nameZh": "杂志叠",
+    "styleVariant": "playful-color-block",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "paper",
+      "reading",
+      "small-prop",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "book"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

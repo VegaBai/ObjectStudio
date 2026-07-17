@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:11.355327+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/006-living-room-tv-console/models/living-room-tv-console.glb",
+  "sourceSpec": "designs/household-200/specs/living-room-tv-console.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 71056,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1798,
+    "polygonCount": 1620,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.7099999785423279,
+        -0.21000000834465027,
+        0.0
+      ],
+      "max": [
+        0.7099999785423279,
+        0.20999999344348907,
+        0.550000011920929
+      ],
+      "size": [
+        1.4199999570846558,
+        0.42000000178813934,
+        0.550000011920929
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.42,
+      "actual": 1.4199999570846558,
+      "tolerance": 0.0426
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.42000000178813934,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.55,
+      "actual": 0.550000011920929,
+      "tolerance": 0.0165
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

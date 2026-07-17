@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:43.522473+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/122-laundry-dryer/models/laundry-dryer.glb",
+  "sourceSpec": "designs/household-200/specs/laundry-dryer.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 73612,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1737,
+    "polygonCount": 1960,
+    "materialCount": 4,
+    "materials": [
+      "charcoal",
+      "cream_fabric",
+      "glass",
+      "sage_paint"
+    ],
+    "bounds": {
+      "min": [
+        -0.3100000023841858,
+        -0.33000001311302185,
+        0.0
+      ],
+      "max": [
+        0.3100000023841858,
+        0.33000001311302185,
+        0.8600000143051147
+      ],
+      "size": [
+        0.6200000047683716,
+        0.6600000262260437,
+        0.8600000143051147
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.62,
+      "actual": 0.6200000047683716,
+      "tolerance": 0.0186
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.66,
+      "actual": 0.6600000262260437,
+      "tolerance": 0.0198
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.86,
+      "actual": 0.8600000143051147,
+      "tolerance": 0.0258
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

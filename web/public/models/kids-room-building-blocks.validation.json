@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:11.259473+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/170-kids-room-building-blocks/models/kids-room-building-blocks.glb",
+  "sourceSpec": "designs/household-200/specs/kids-room-building-blocks.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 68580,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 5
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1920,
+    "polygonCount": 940,
+    "materialCount": 5,
+    "materials": [
+      "butter_yellow",
+      "cream_fabric",
+      "sage_paint",
+      "terracotta",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.20999999344348907,
+        -0.1599999964237213,
+        0.0
+      ],
+      "max": [
+        0.20999999344348907,
+        0.1599999964237213,
+        0.18000000715255737
+      ],
+      "size": [
+        0.41999998688697815,
+        0.3199999928474426,
+        0.18000000715255737
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.41999998688697815,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.32,
+      "actual": 0.3199999928474426,
+      "tolerance": 0.0096
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.18,
+      "actual": 0.18000000715255737,
+      "tolerance": 0.005399999999999999
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

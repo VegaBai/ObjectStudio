@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "id": "laundry-bucket",
+  "name": "Cleaning Bucket",
+  "description": "Cleaning Bucket (清洁水桶) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.34,
+    "depth": 0.34,
+    "height": 0.31
+  },
+  "metadata": {
+    "category": "cleaning",
+    "room": "laundry",
+    "archetype": "container",
+    "sourceArchetype": "basket",
+    "nameZh": "清洁水桶",
+    "styleVariant": "playful-color-block",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "cleaning",
+      "water",
+      "container",
+      "laundry",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.34,
+          0.34,
+          0.31
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.155
+      ],
+      "material": "light_wood",
+      "bevel": 0.0372,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.3196,
+          0.3196,
+          0.0372
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.2914
+      ],
+      "material": "sage_paint",
+      "bevel": 0.004464,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "label",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.1564,
+          0.0085,
+          0.0682
+        ]
+      },
+      "location": [
+        0,
+        -0.16575,
+        0.1488
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00102,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-floating-shelf",
+  "name": "Floating Shelf",
+  "description": "Floating Shelf (悬浮搁板) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:31.268877+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-floating-shelf.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-floating-shelf.glb",
+    "blend": null,
+    "sha256": "65fe108f7fed6c130555af915dbf677398b7cdac019fb8bed184353cbc7f5fb1",
+    "bytes": 96688
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 672,
+    "polygonCount": 686,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.4099999964237213,
+        -0.10999999940395355,
+        0.0
+      ],
+      "max": [
+        0.4099999964237213,
+        0.10999999940395355,
+        0.08000000566244125
+      ],
+      "size": [
+        0.8199999928474426,
+        0.2199999988079071,
+        0.08000000566244125
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.82,
+      "depth": 0.22,
+      "height": 0.08
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "decor-storage",
+    "archetype": "shelf",
+    "sourceArchetype": "shelf",
+    "nameZh": "悬浮搁板",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "wall",
+      "display",
+      "storage",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "shelf"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

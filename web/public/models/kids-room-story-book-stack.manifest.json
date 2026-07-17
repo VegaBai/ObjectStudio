@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-story-book-stack",
+  "name": "Storybook Stack",
+  "description": "Storybook Stack (故事书叠) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:09.515064+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-story-book-stack.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-story-book-stack.glb",
+    "blend": null,
+    "sha256": "b8ead01befc89198460a58a575d2610e10e1440a3839fe0b35e8e50502bb64e3",
+    "bytes": 15480
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.11999999731779099,
+        -0.10000000149011612,
+        0.0
+      ],
+      "max": [
+        0.11999999731779099,
+        0.10000000149011612,
+        0.18000000715255737
+      ],
+      "size": [
+        0.23999999463558197,
+        0.20000000298023224,
+        0.18000000715255737
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.24,
+      "depth": 0.2,
+      "height": 0.18
+    }
+  },
+  "metadata": {
+    "category": "reading",
+    "room": "kids-room",
+    "archetype": "book",
+    "sourceArchetype": "book",
+    "nameZh": "故事书叠",
+    "styleVariant": "playful-color-block",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "books",
+      "children",
+      "reading",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "book"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

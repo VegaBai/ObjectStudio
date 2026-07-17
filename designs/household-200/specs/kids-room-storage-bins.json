@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "kids-room-storage-bins",
+  "name": "Color Storage Bin Set",
+  "description": "Color Storage Bin Set (彩色收纳箱组) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.78,
+    "depth": 0.34,
+    "height": 0.42
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "kids-room",
+    "archetype": "container",
+    "sourceArchetype": "basket",
+    "nameZh": "彩色收纳箱组",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "storage",
+      "toys",
+      "modular",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.78,
+          0.34,
+          0.42
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.21
+      ],
+      "material": "light_wood",
+      "bevel": 0.04,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.7332,
+          0.3196,
+          0.0504
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.3948
+      ],
+      "material": "sage_paint",
+      "bevel": 0.006048,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "label",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.3588,
+          0.0085,
+          0.0924
+        ]
+      },
+      "location": [
+        0,
+        -0.16575,
+        0.2016
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00102,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

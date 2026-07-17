@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "decor-storage-potted-succulent",
+  "name": "Potted Succulent",
+  "description": "Potted Succulent (多肉盆栽) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.18,
+    "depth": 0.18,
+    "height": 0.22
+  },
+  "metadata": {
+    "category": "greenery",
+    "room": "decor-storage",
+    "archetype": "plant",
+    "sourceArchetype": "plant",
+    "nameZh": "多肉盆栽",
+    "styleVariant": "organic-greenery",
+    "complexity": "high",
+    "priority": 3,
+    "tags": [
+      "plant",
+      "small",
+      "tabletop",
+      "decor-storage",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "pot",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0864,
+          0.0864,
+          0.0748
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0374
+      ],
+      "material": "butter_yellow",
+      "bevel": 0.008976,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "stem",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0108,
+        "depth": 0.0924
+      },
+      "location": [
+        0,
+        0,
+        0.1078
+      ],
+      "material": "sage_paint",
+      "segments": 20,
+      "bevel": 0.000864,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "top_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0612,
+          0.0612,
+          0.1276
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1562
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "left_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0576,
+          0.0756,
+          0.0924
+        ]
+      },
+      "location": [
+        -0.0612,
+        0,
+        0.1408
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "right_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0576,
+          0.0756,
+          0.0924
+        ]
+      },
+      "location": [
+        0.0612,
+        0,
+        0.1408
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "front_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0756,
+          0.0576,
+          0.0836
+        ]
+      },
+      "location": [
+        0,
+        -0.0612,
+        0.1232
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "back_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0756,
+          0.0576,
+          0.0836
+        ]
+      },
+      "location": [
+        0,
+        0.0612,
+        0.1298
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

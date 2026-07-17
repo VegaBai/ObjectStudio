@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-toaster",
+  "name": "Toaster",
+  "description": "Toaster (烤面包机) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.3,
+    "depth": 0.18,
+    "height": 0.2
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "kitchen",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "烤面包机",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "appliance",
+      "breakfast",
+      "countertop",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.3,
+          0.18,
+          0.2
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1
+      ],
+      "material": "butter_yellow",
+      "bevel": 0.0216,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "slot_left",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.102,
+          0.1008,
+          0.005
+        ]
+      },
+      "location": [
+        -0.063,
+        0,
+        0.1975
+      ],
+      "material": "charcoal",
+      "bevel": 0.0006,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "slot_right",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.102,
+          0.1008,
+          0.005
+        ]
+      },
+      "location": [
+        0.063,
+        0,
+        0.1975
+      ],
+      "material": "charcoal",
+      "bevel": 0.0006,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "dial",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.0162
+      },
+      "location": [
+        0.096,
+        -0.0738,
+        0.084
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

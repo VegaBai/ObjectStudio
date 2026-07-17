@@ -95,7 +95,7 @@
       "required": ["name", "primitive", "location", "material"],
       "properties": {
         "name": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
-        "primitive": { "enum": ["box", "cylinder", "cone", "sphere", "torus"] },
+        "primitive": { "enum": ["box", "cylinder", "cone", "sphere", "ellipsoid", "torus"] },
         "location": { "$ref": "#/$defs/vector3" },
         "rotation_deg": { "$ref": "#/$defs/vector3" },
         "material": { "type": "string", "minLength": 1 },

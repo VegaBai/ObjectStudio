@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "id": "laundry-storage-shelf",
+  "name": "Laundry Storage Shelf",
+  "description": "Laundry Storage Shelf (洗衣房置物架) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.9,
+    "depth": 0.38,
+    "height": 1.7
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "laundry",
+    "archetype": "shelf",
+    "sourceArchetype": "shelf",
+    "nameZh": "洗衣房置物架",
+    "styleVariant": "compact-modern",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "furniture",
+      "laundry",
+      "storage",
+      "household-200",
+      "cute-cozy",
+      "shelf"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "left_side",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0266,
+          0.38,
+          1.7
+        ]
+      },
+      "location": [
+        -0.4367,
+        0,
+        0.85
+      ],
+      "material": "sage_paint",
+      "bevel": 0.003192,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "right_side",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0266,
+          0.38,
+          1.7
+        ]
+      },
+      "location": [
+        0.4367,
+        0,
+        0.85
+      ],
+      "material": "sage_paint",
+      "bevel": 0.003192,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "back",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.8468,
+          0.0304,
+          1.7
+        ]
+      },
+      "location": [
+        0,
+        0.1748,
+        0.85
+      ],
+      "material": "light_wood",
+      "bevel": 0.003648,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "shelf_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.8468,
+          0.38,
+          0.0266
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0133
+      ],
+      "material": "warm_wood",
+      "bevel": 0.003192,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "shelf_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.8468,
+          0.38,
+          0.0266
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.578
+      ],
+      "material": "warm_wood",
+      "bevel": 0.003192,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "shelf_2",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.8468,
+          0.38,
+          0.0266
+        ]
+      },
+      "location": [
+        0,
+        0,
+        1.122
+      ],
+      "material": "warm_wood",
+      "bevel": 0.003192,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "shelf_3",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.8468,
+          0.38,
+          0.0266
+        ]
+      },
+      "location": [
+        0,
+        0,
+        1.6867
+      ],
+      "material": "warm_wood",
+      "bevel": 0.003192,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

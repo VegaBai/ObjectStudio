@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-bunk-bed",
+  "name": "Kids Bunk Bed",
+  "description": "Kids Bunk Bed (儿童双层床) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:54.461186+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-bunk-bed.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-bunk-bed.glb",
+    "blend": null,
+    "sha256": "4bbb06837a5062ba3f068e4db84e97d947098a7414ba89ac5ea28459a50382a3",
+    "bytes": 71064
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 650,
+    "polygonCount": 680,
+    "materialCount": 5,
+    "bounds": {
+      "min": [
+        -0.5249999761581421,
+        -1.0099999904632568,
+        0.0
+      ],
+      "max": [
+        0.5249999761581421,
+        1.0099999904632568,
+        1.7200000286102295
+      ],
+      "size": [
+        1.0499999523162842,
+        2.0199999809265137,
+        1.7200000286102295
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.05,
+      "depth": 2.02,
+      "height": 1.72
+    }
+  },
+  "metadata": {
+    "category": "sleeping",
+    "room": "kids-room",
+    "archetype": "bed",
+    "sourceArchetype": "bed",
+    "nameZh": "儿童双层床",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "sleep",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "bed"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "id": "study-keyboard",
+  "name": "Computer Keyboard",
+  "description": "Computer Keyboard (键盘) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.44,
+    "depth": 0.14,
+    "height": 0.025
+  },
+  "metadata": {
+    "category": "electronics",
+    "room": "study",
+    "archetype": "electronics",
+    "sourceArchetype": "electronics",
+    "nameZh": "键盘",
+    "styleVariant": "compact-modern",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "electronics",
+      "computer",
+      "input",
+      "study",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.44,
+          0.14,
+          0.025
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0125
+      ],
+      "material": "charcoal",
+      "bevel": 0.003,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_0_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        -0.1584,
+        -0.035,
+        0.0215
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_0_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        -0.0792,
+        -0.035,
+        0.0215
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_0_2",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        0.0,
+        -0.035,
+        0.0215
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_0_3",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        0.0792,
+        -0.035,
+        0.0215
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_0_4",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        0.1584,
+        -0.035,
+        0.0215
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_1_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        -0.1584,
+        0.0,
+        0.0215
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_1_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        -0.0792,
+        0.0,
+        0.0215
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_1_2",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        0.0,
+        0.0,
+        0.0215
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_1_3",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        0.0792,
+        0.0,
+        0.0215
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_1_4",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        0.1584,
+        0.0,
+        0.0215
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_2_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        -0.1584,
+        0.035,
+        0.0215
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_2_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        -0.0792,
+        0.035,
+        0.0215
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_2_2",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        0.0,
+        0.035,
+        0.0215
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_2_3",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        0.0792,
+        0.035,
+        0.0215
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "key_2_4",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0572,
+          0.0252,
+          0.007
+        ]
+      },
+      "location": [
+        0.1584,
+        0.035,
+        0.0215
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.00084,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

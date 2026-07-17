@@ -62,7 +62,7 @@ def mm(value: float) -> str:
 def primitive_size(part: dict[str, Any]) -> tuple[float, float, float]:
     primitive = part["primitive"]
     dims = part.get("dimensions", {})
-    if primitive == "box":
+    if primitive in ("box", "ellipsoid"):
         return vec3(dims.get("size"), f"{part['name']}.dimensions.size")
     if primitive == "cylinder":
         diameter = 2 * number(dims.get("radius"), f"{part['name']}.radius")
@@ -114,7 +114,7 @@ def project_part(
     output: list[str] = [f'<g data-part="{html.escape(str(part["name"]))}">']
 
     if view == "top":
-        if primitive in ("cylinder", "cone", "sphere"):
+        if primitive in ("cylinder", "cone", "sphere", "ellipsoid"):
             output.append(svg_ellipse(cx, cy, width / 2, height / 2))
         elif primitive == "torus":
             output.append(svg_ellipse(cx, cy, width / 2, height / 2))
@@ -122,7 +122,7 @@ def project_part(
             output.append(svg_ellipse(cx, cy, max(1, width / 2 - minor), max(1, height / 2 - minor), "inner"))
         else:
             output.append(svg_rect(left, top, width, height))
-    elif primitive == "sphere":
+    elif primitive in ("sphere", "ellipsoid"):
         output.append(svg_ellipse(cx, cy, width / 2, height / 2))
     elif primitive == "cone":
         dims = part["dimensions"]

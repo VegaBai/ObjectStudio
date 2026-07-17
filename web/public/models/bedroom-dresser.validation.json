@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:23.181832+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/045-bedroom-dresser/models/bedroom-dresser.glb",
+  "sourceSpec": "designs/household-200/specs/bedroom-dresser.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 98408,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 8,
+    "meshCount": 7,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 2505,
+    "polygonCount": 2336,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "light_wood",
+      "terracotta",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.5,
+        -0.24000000953674316,
+        0.0
+      ],
+      "max": [
+        0.5,
+        0.23999999463558197,
+        0.8199999928474426
+      ],
+      "size": [
+        1.0,
+        0.48000000417232513,
+        0.8199999928474426
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.0,
+      "actual": 1.0,
+      "tolerance": 0.03
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.48,
+      "actual": 0.48000000417232513,
+      "tolerance": 0.0144
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.82,
+      "actual": 0.8199999928474426,
+      "tolerance": 0.024599999999999997
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

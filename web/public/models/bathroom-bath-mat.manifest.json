@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "bathroom-bath-mat",
+  "name": "Bath Mat",
+  "description": "Bath Mat (浴室脚垫) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:19.465009+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bathroom-bath-mat.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bathroom-bath-mat.glb",
+    "blend": null,
+    "sha256": "dd4905a6ea2da1f3912db7da6e2cfa937989c8c29b44b5ef3052448ec85ca8a1",
+    "bytes": 15424
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.36000001430511475,
+        -0.23999999463558197,
+        0.0
+      ],
+      "max": [
+        0.36000001430511475,
+        0.23999999463558197,
+        0.02500000037252903
+      ],
+      "size": [
+        0.7200000286102295,
+        0.47999998927116394,
+        0.02500000037252903
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.72,
+      "depth": 0.48,
+      "height": 0.025
+    }
+  },
+  "metadata": {
+    "category": "textile",
+    "room": "bathroom",
+    "archetype": "textile",
+    "sourceArchetype": "rug",
+    "nameZh": "浴室脚垫",
+    "styleVariant": "woven-cozy",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "textile",
+      "floor",
+      "bathroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

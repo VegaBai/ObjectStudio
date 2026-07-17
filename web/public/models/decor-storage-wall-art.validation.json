@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:40.660137+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/187-decor-storage-wall-art/models/decor-storage-wall-art.glb",
+  "sourceSpec": "designs/household-200/specs/decor-storage-wall-art.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 29908,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 3,
+    "meshCount": 2,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 768,
+    "polygonCount": 376,
+    "materialCount": 2,
+    "materials": [
+      "blush_fabric",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.3499999940395355,
+        -0.019999999552965164,
+        0.0
+      ],
+      "max": [
+        0.3499999940395355,
+        0.019999999552965164,
+        0.5
+      ],
+      "size": [
+        0.699999988079071,
+        0.03999999910593033,
+        0.5
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.7,
+      "actual": 0.699999988079071,
+      "tolerance": 0.020999999999999998
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.04,
+      "actual": 0.03999999910593033,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.5,
+      "actual": 0.5,
+      "tolerance": 0.015
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

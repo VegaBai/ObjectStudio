@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "dining-napkin-holder",
+  "name": "Napkin Holder",
+  "description": "Napkin Holder (餐巾架) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:49.605184+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/dining-napkin-holder.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "dining-napkin-holder.glb",
+    "blend": null,
+    "sha256": "45c2ee8663c150fcfe53a0305f61bddc088e26bc1619699601e77067d2ce6f23",
+    "bytes": 41944
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.07999999821186066,
+        -0.03500000014901161,
+        0.0
+      ],
+      "max": [
+        0.07999999821186066,
+        0.03500000014901161,
+        0.12000000476837158
+      ],
+      "size": [
+        0.1599999964237213,
+        0.07000000029802322,
+        0.12000000476837158
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.16,
+      "depth": 0.07,
+      "height": 0.12
+    }
+  },
+  "metadata": {
+    "category": "tableware",
+    "room": "dining",
+    "archetype": "container",
+    "sourceArchetype": "box",
+    "nameZh": "餐巾架",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "tableware",
+      "organizer",
+      "tabletop",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

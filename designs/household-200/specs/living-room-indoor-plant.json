@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "living-room-indoor-plant",
+  "name": "Indoor Floor Plant",
+  "description": "Indoor Floor Plant (大型绿植) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.58,
+    "depth": 0.58,
+    "height": 1.15
+  },
+  "metadata": {
+    "category": "greenery",
+    "room": "living-room",
+    "archetype": "plant",
+    "sourceArchetype": "plant",
+    "nameZh": "大型绿植",
+    "styleVariant": "organic-greenery",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "plant",
+      "foliage",
+      "floor",
+      "living-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "pot",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2784,
+          0.2784,
+          0.391
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1955
+      ],
+      "material": "butter_yellow",
+      "bevel": 0.033408,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "stem",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0348,
+        "depth": 0.483
+      },
+      "location": [
+        0,
+        0,
+        0.5635
+      ],
+      "material": "sage_paint",
+      "segments": 20,
+      "bevel": 0.002784,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "top_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1972,
+          0.1972,
+          0.667
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.8165
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "left_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1856,
+          0.2436,
+          0.483
+        ]
+      },
+      "location": [
+        -0.1972,
+        0,
+        0.736
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "right_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1856,
+          0.2436,
+          0.483
+        ]
+      },
+      "location": [
+        0.1972,
+        0,
+        0.736
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "front_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.2436,
+          0.1856,
+          0.437
+        ]
+      },
+      "location": [
+        0,
+        -0.1972,
+        0.644
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "back_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.2436,
+          0.1856,
+          0.437
+        ]
+      },
+      "location": [
+        0,
+        0.1972,
+        0.6785
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:55.413848+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/194-decor-storage-bookends/models/decor-storage-bookends.glb",
+  "sourceSpec": "designs/household-200/specs/decor-storage-bookends.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 30068,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 3,
+    "meshCount": 2,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 707,
+    "polygonCount": 716,
+    "materialCount": 2,
+    "materials": [
+      "terracotta",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.13999997079372406,
+        -0.0599999874830246,
+        0.0
+      ],
+      "max": [
+        0.14000001549720764,
+        0.06000000610947609,
+        0.20000000298023224
+      ],
+      "size": [
+        0.2799999862909317,
+        0.11999999359250069,
+        0.20000000298023224
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.28,
+      "actual": 0.2799999862909317,
+      "tolerance": 0.008400000000000001
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.12,
+      "actual": 0.11999999359250069,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.2,
+      "actual": 0.20000000298023224,
+      "tolerance": 0.006
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-rocking-horse",
+  "name": "Wooden Rocking Horse",
+  "description": "Wooden Rocking Horse (木摇马) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:10.895840+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-rocking-horse.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-rocking-horse.glb",
+    "blend": null,
+    "sha256": "23244a232538454fb65823c2184ad11d61fba607d3b7ddc3623fa9209b167b39",
+    "bytes": 125980
+  },
+  "geometry": {
+    "meshCount": 9,
+    "vertexCount": 1544,
+    "polygonCount": 1642,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.38999998569488525,
+        -0.15000000596046448,
+        0.0
+      ],
+      "max": [
+        0.38999998569488525,
+        0.15000002086162567,
+        0.6199999451637268
+      ],
+      "size": [
+        0.7799999713897705,
+        0.30000002682209015,
+        0.6199999451637268
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.78,
+      "depth": 0.3,
+      "height": 0.62
+    }
+  },
+  "metadata": {
+    "category": "toy",
+    "room": "kids-room",
+    "archetype": "toy",
+    "sourceArchetype": "toy",
+    "nameZh": "木摇马",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 3,
+    "tags": [
+      "toy",
+      "wood",
+      "ride-on",
+      "kids-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

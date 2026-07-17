@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "dining-fork",
+  "name": "Dining Fork",
+  "description": "Dining Fork (餐叉) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:42.119635+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/dining-fork.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "dining-fork.glb",
+    "blend": null,
+    "sha256": "e5ea48d60d4b4eeb03fe5eb4bc18d05114610f418a029d9fe40659a191c360e3",
+    "bytes": 80828
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.012500000186264515,
+        -0.10000000149011612,
+        0.0
+      ],
+      "max": [
+        0.012500000186264515,
+        0.09999999403953552,
+        0.014999999664723873
+      ],
+      "size": [
+        0.02500000037252903,
+        0.19999999552965164,
+        0.014999999664723873
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.025,
+      "depth": 0.2,
+      "height": 0.015
+    }
+  },
+  "metadata": {
+    "category": "cutlery",
+    "room": "dining",
+    "archetype": "tool",
+    "sourceArchetype": "tool",
+    "nameZh": "餐叉",
+    "styleVariant": "brushed-metal",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "cutlery",
+      "metal",
+      "table-setting",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

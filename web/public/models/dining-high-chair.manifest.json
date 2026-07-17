@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "dining-high-chair",
+  "name": "Child High Chair",
+  "description": "Child High Chair (儿童餐椅) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:58.628855+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/dining-high-chair.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "dining-high-chair.glb",
+    "blend": null,
+    "sha256": "79086ece8b70e6387370a3f86ffe3fabb438d0d5eae19134d243157da32120d6",
+    "bytes": 82236
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.2800000011920929,
+        -0.3100000023841858,
+        0.0
+      ],
+      "max": [
+        0.2800000011920929,
+        0.3100000023841858,
+        0.949999988079071
+      ],
+      "size": [
+        0.5600000023841858,
+        0.6200000047683716,
+        0.949999988079071
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.56,
+      "depth": 0.62,
+      "height": 0.95
+    }
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "dining",
+    "archetype": "chair",
+    "sourceArchetype": "chair",
+    "nameZh": "儿童餐椅",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 4,
+    "tags": [
+      "furniture",
+      "child",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "chair"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

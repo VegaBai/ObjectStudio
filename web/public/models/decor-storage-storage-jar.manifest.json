@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-storage-jar",
+  "name": "Lidded Storage Jar",
+  "description": "Lidded Storage Jar (带盖储物罐) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:17:00.916301+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-storage-jar.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-storage-jar.glb",
+    "blend": null,
+    "sha256": "3de62852aa9cd5f54d47f43e69fc14d9767e73fb4691ea52b31b5e455eb47cad",
+    "bytes": 75696
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1306,
+    "polygonCount": 1256,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.07999999821186066,
+        -0.07999999821186066,
+        0.0
+      ],
+      "max": [
+        0.07999999821186066,
+        0.07999999821186066,
+        0.24000000953674316
+      ],
+      "size": [
+        0.1599999964237213,
+        0.1599999964237213,
+        0.24000000953674316
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.16,
+      "depth": 0.16,
+      "height": 0.24
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "decor-storage",
+    "archetype": "bottle",
+    "sourceArchetype": "bottle",
+    "nameZh": "带盖储物罐",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "storage",
+      "ceramic",
+      "lidded",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "bottle"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

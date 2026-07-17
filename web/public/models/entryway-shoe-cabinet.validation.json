@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:20.127342+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/142-entryway-shoe-cabinet/models/entryway-shoe-cabinet.glb",
+  "sourceSpec": "designs/household-200/specs/entryway-shoe-cabinet.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 72264,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1798,
+    "polygonCount": 1620,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.5,
+        -0.17499999701976776,
+        0.0
+      ],
+      "max": [
+        0.5,
+        0.17499999701976776,
+        1.0499999523162842
+      ],
+      "size": [
+        1.0,
+        0.3499999940395355,
+        1.0499999523162842
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.0,
+      "actual": 1.0,
+      "tolerance": 0.03
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.35,
+      "actual": 0.3499999940395355,
+      "tolerance": 0.010499999999999999
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.05,
+      "actual": 1.0499999523162842,
+      "tolerance": 0.0315
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

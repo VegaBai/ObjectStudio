@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:15.746853+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/108-bathroom-bath-towel/models/bathroom-bath-towel.glb",
+  "sourceSpec": "designs/household-200/specs/bathroom-bath-towel.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 15424,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 2,
+    "meshCount": 1,
+    "materialCount": 1
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 384,
+    "polygonCount": 188,
+    "materialCount": 1,
+    "materials": [
+      "blush_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.3400000035762787,
+        -0.1899999976158142,
+        0.0
+      ],
+      "max": [
+        0.3400000035762787,
+        0.1899999976158142,
+        0.11999999731779099
+      ],
+      "size": [
+        0.6800000071525574,
+        0.3799999952316284,
+        0.11999999731779099
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.68,
+      "actual": 0.6800000071525574,
+      "tolerance": 0.0204
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.38,
+      "actual": 0.3799999952316284,
+      "tolerance": 0.0114
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.12,
+      "actual": 0.11999999731779099,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

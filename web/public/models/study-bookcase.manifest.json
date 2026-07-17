@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-bookcase",
+  "name": "Bookcase",
+  "description": "Bookcase (书柜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:38.550750+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-bookcase.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-bookcase.glb",
+    "blend": null,
+    "sha256": "d348caab95eba575b59a9b0baf68eee64e687fdd7830c891ed9bbf6c3aa816dd",
+    "bytes": 94064
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 672,
+    "polygonCount": 686,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.45000001788139343,
+        -0.1599999964237213,
+        0.0
+      ],
+      "max": [
+        0.45000001788139343,
+        0.1599999964237213,
+        1.7999999523162842
+      ],
+      "size": [
+        0.9000000357627869,
+        0.3199999928474426,
+        1.7999999523162842
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.9,
+      "depth": 0.32,
+      "height": 1.8
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "study",
+    "archetype": "shelf",
+    "sourceArchetype": "shelf",
+    "nameZh": "书柜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "books",
+      "vertical",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "shelf"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-storage-shelf",
+  "name": "Laundry Storage Shelf",
+  "description": "Laundry Storage Shelf (洗衣房置物架) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:10.934135+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-storage-shelf.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-storage-shelf.glb",
+    "blend": null,
+    "sha256": "59aa0620eb66cda62d444d8e87acc255b8ccedbc6c6d1c67d4c9bf887e225736",
+    "bytes": 94128
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 672,
+    "polygonCount": 686,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.44999998807907104,
+        -0.1899999976158142,
+        0.0
+      ],
+      "max": [
+        0.44999998807907104,
+        0.1899999976158142,
+        1.7000000476837158
+      ],
+      "size": [
+        0.8999999761581421,
+        0.3799999952316284,
+        1.7000000476837158
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.9,
+      "depth": 0.38,
+      "height": 1.7
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "laundry",
+    "archetype": "shelf",
+    "sourceArchetype": "shelf",
+    "nameZh": "洗衣房置物架",
+    "styleVariant": "compact-modern",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "furniture",
+      "laundry",
+      "storage",
+      "household-200",
+      "cute-cozy",
+      "shelf"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

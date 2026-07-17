@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:13:45.783520+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/092-dining-spoon/models/dining-spoon.glb",
+  "sourceSpec": "designs/household-200/specs/dining-spoon.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 44496,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 4,
+    "meshCount": 3,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1030,
+    "polygonCount": 1244,
+    "materialCount": 2,
+    "materials": [
+      "butter_yellow",
+      "charcoal"
+    ],
+    "bounds": {
+      "min": [
+        -0.019999995827674866,
+        -0.09999999403953552,
+        0.0
+      ],
+      "max": [
+        0.020000003278255463,
+        0.10000000894069672,
+        0.017999999225139618
+      ],
+      "size": [
+        0.03999999910593033,
+        0.20000000298023224,
+        0.017999999225139618
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.04,
+      "actual": 0.03999999910593033,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.2,
+      "actual": 0.20000000298023224,
+      "tolerance": 0.006
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.018,
+      "actual": 0.017999999225139618,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

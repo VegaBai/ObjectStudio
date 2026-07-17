@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:41.800508+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/153-entryway-tote-bag/models/entryway-tote-bag.glb",
+  "sourceSpec": "designs/household-200/specs/entryway-tote-bag.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 69296,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1920,
+    "polygonCount": 940,
+    "materialCount": 3,
+    "materials": [
+      "blush_fabric",
+      "cream_fabric",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.20000000298023224,
+        -0.04000000283122063,
+        0.0
+      ],
+      "max": [
+        0.20000000298023224,
+        0.03999999910593033,
+        0.41999998688697815
+      ],
+      "size": [
+        0.4000000059604645,
+        0.08000000193715096,
+        0.41999998688697815
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.4,
+      "actual": 0.4000000059604645,
+      "tolerance": 0.012
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.08,
+      "actual": 0.08000000193715096,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.41999998688697815,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

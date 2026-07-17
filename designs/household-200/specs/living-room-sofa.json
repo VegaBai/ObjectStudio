@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "id": "living-room-sofa",
+  "name": "Loveseat Sofa",
+  "description": "Loveseat Sofa (双人沙发) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 1.65,
+    "depth": 0.82,
+    "height": 0.82
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "living-room",
+    "archetype": "sofa",
+    "sourceArchetype": "sofa",
+    "nameZh": "双人沙发",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "upholstered",
+      "cozy",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "sofa"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          1.65,
+          0.82,
+          0.1804
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1558
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.021648,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "back",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          1.65,
+          0.1476,
+          0.574
+        ]
+      },
+      "location": [
+        0,
+        0.3362,
+        0.533
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.017712,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0656,
+          0.0656,
+          0.0656
+        ]
+      },
+      "location": [
+        -0.66,
+        -0.287,
+        0.0328
+      ],
+      "material": "warm_wood",
+      "bevel": 0.007872,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0656,
+          0.0656,
+          0.0656
+        ]
+      },
+      "location": [
+        -0.66,
+        0.287,
+        0.0328
+      ],
+      "material": "warm_wood",
+      "bevel": 0.007872,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0656,
+          0.0656,
+          0.0656
+        ]
+      },
+      "location": [
+        0.66,
+        -0.287,
+        0.0328
+      ],
+      "material": "warm_wood",
+      "bevel": 0.007872,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0656,
+          0.0656,
+          0.0656
+        ]
+      },
+      "location": [
+        0.66,
+        0.287,
+        0.0328
+      ],
+      "material": "warm_wood",
+      "bevel": 0.007872,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "arm_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.198,
+          0.6724,
+          0.2952
+        ]
+      },
+      "location": [
+        -0.726,
+        -0.0328,
+        0.3936
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.02376,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "arm_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.198,
+          0.6724,
+          0.2952
+        ]
+      },
+      "location": [
+        0.726,
+        -0.0328,
+        0.3936
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.02376,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "seat_cushion",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          1.122,
+          0.5248,
+          0.1066
+        ]
+      },
+      "location": [
+        0,
+        -0.082,
+        0.2993
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

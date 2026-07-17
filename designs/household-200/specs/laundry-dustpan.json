@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "laundry-dustpan",
+  "name": "Dustpan",
+  "description": "Dustpan (簸箕) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.32,
+    "depth": 0.25,
+    "height": 0.08
+  },
+  "metadata": {
+    "category": "cleaning",
+    "room": "laundry",
+    "archetype": "cleaning-tool",
+    "sourceArchetype": "cleaning-tool",
+    "nameZh": "簸箕",
+    "styleVariant": "compact-modern",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "cleaning",
+      "floor",
+      "tool",
+      "laundry",
+      "household-200",
+      "cute-cozy",
+      "cleaning-tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "head",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.32,
+          0.25,
+          0.0128
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0064
+      ],
+      "material": "terracotta",
+      "bevel": 0.001536,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0125,
+        "depth": 0.0672
+      },
+      "location": [
+        0,
+        0,
+        0.0464
+      ],
+      "material": "warm_wood",
+      "segments": 20,
+      "bevel": 0.001,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "grip",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0768,
+          0.05,
+          0.0096
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0752
+      ],
+      "material": "sage_paint",
+      "bevel": 0.001152,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}
