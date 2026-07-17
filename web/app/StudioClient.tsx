@@ -6,6 +6,9 @@ import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { TransformControls } from "three/examples/jsm/controls/TransformControls.js";
 import { GLTFExporter } from "three/examples/jsm/exporters/GLTFExporter.js";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
+import { EffectComposer } from "three/examples/jsm/postprocessing/EffectComposer.js";
+import { OutlinePass } from "three/examples/jsm/postprocessing/OutlinePass.js";
+import { RenderPass } from "three/examples/jsm/postprocessing/RenderPass.js";
 import { clone as cloneSkinned } from "three/examples/jsm/utils/SkeletonUtils.js";
 import {
   type AssetRecord,
@@ -22,6 +25,12 @@ import {
   parseSceneDocument,
   stringifySceneDocument,
 } from "./sceneDocument";
+import {
+  type StudioMode,
+  getPortalTarget,
+  getStudioModeCapabilities,
+  resolvePresentationInteraction,
+} from "./presentationInteractions";
 
 type Vec3 = [number, number, number];
 type TransformMode = "translate" | "rotate" | "scale";
@@ -43,11 +52,14 @@ type Runtime = {
   scene: THREE.Scene;
   camera: THREE.PerspectiveCamera;
   renderer: THREE.WebGLRenderer;
+  composer: EffectComposer;
+  outlinePass: OutlinePass;
   orbit: OrbitControls;
   transform: TransformControls;
   transformHelper: THREE.Object3D;
   content: THREE.Group;
   rooms: Map<RoomId, THREE.Group>;
+  portals: Map<RoomId, THREE.Group>;
   loader: GLTFLoader;
   templates: Map<string, Promise<THREE.Object3D>>;
   objects: Map<string, THREE.Object3D>;
@@ -60,6 +72,16 @@ type Runtime = {
 };
 
 type RoomView = RoomId | "all";
+type CameraPose = {
+  position: THREE.Vector3;
+  target: THREE.Vector3;
+  roomView: RoomView;
+};
+type HoveredInteraction =
+  | { kind: "focusable"; entityId: string }
+  | { kind: "portal"; targetRoomId: RoomId; x: number; y: number }
+  | { kind: "room"; roomId: RoomId }
+  | null;
 
 const ROOM_SIZE = 4;
 const ROOM_OFFSETS: Record<RoomId, readonly [number, number]> = {
@@ -73,6 +95,19 @@ const ROOM_OFFSETS: Record<RoomId, readonly [number, number]> = {
   entryway: [0, 3],
   "kids-room": [5, 3],
   "decor-storage": [10, 3],
+};
+
+const ROOM_PORTAL_TARGETS: Record<RoomId, RoomId> = {
+  "living-room": "study",
+  study: "bedroom",
+  bedroom: "kitchen",
+  kitchen: "dining",
+  dining: "bathroom",
+  bathroom: "laundry",
+  laundry: "entryway",
+  entryway: "kids-room",
+  "kids-room": "decor-storage",
+  "decor-storage": "living-room",
 };
 
 const ROOM_FLOOR_COLORS = [0xe8d7bb, 0xd7d4b2, 0xf0d7ce, 0xe6c998, 0xd8c5aa] as const;
@@ -183,11 +218,16 @@ export function StudioClient() {
   const mountRef = useRef<HTMLDivElement>(null);
   const runtimeRef = useRef<Runtime | null>(null);
   const entitiesRef = useRef<SceneEntity[]>([]);
+  const assetsRef = useRef<AssetRecord[]>([fallbackAsset]);
   const selectedRef = useRef<string | null>(null);
+  const studioModeRef = useRef<StudioMode>("edit");
+  const roomViewRef = useRef<RoomView>("living-room");
   const undoRef = useRef<SceneEntity[][]>([]);
   const redoRef = useRef<SceneEntity[][]>([]);
   const transformStartRef = useRef<SceneEntity[] | null>(null);
   const localUrlsRef = useRef<string[]>([]);
+  const cameraTweenRef = useRef<number | null>(null);
+  const focusReturnRef = useRef<CameraPose | null>(null);
   const importedCameraRef = useRef<{
     position: Vec3;
     target: Vec3;
@@ -204,6 +244,10 @@ export function StudioClient() {
   const [roomView, setRoomView] = useState<RoomView>("living-room");
   const [entities, setEntities] = useState<SceneEntity[]>([]);
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [studioMode, setStudioMode] = useState<StudioMode>("edit");
+  const [focusedEntityId, setFocusedEntityId] = useState<string | null>(null);
+  const [hoveredInteraction, setHoveredInteraction] = useState<HoveredInteraction>(null);
+  const [isTouring, setIsTouring] = useState(false);
   const [mode, setMode] = useState<TransformMode>("translate");
   const [environment, setEnvironment] = useState<EnvironmentMode>("studio");
   const [status, setStatus] = useState("模型库就绪");
@@ -212,8 +256,11 @@ export function StudioClient() {
 
   useEffect(() => {
     entitiesRef.current = entities;
+    assetsRef.current = assets;
     selectedRef.current = selectedId;
-  }, [entities, selectedId]);
+    studioModeRef.current = studioMode;
+    roomViewRef.current = roomView;
+  }, [assets, entities, roomView, selectedId, studioMode]);
 
   const selected = useMemo(
     () => entities.find((entity) => entity.id === selectedId) ?? null,
@@ -223,6 +270,18 @@ export function StudioClient() {
     () => assets.find((asset) => asset.id === selected?.assetId),
     [assets, selected],
   );
+  const focusedEntity = useMemo(
+    () => entities.find((entity) => entity.id === focusedEntityId) ?? null,
+    [entities, focusedEntityId],
+  );
+  const focusedAsset = useMemo(
+    () => assets.find((asset) => asset.id === focusedEntity?.assetId),
+    [assets, focusedEntity],
+  );
+  const activeRoom = roomView === "all" ? null : ROOM_BY_ID[roomView];
+  const hoveredPortalTarget = hoveredInteraction?.kind === "portal"
+    ? getPortalTarget(hoveredInteraction.targetRoomId)
+    : null;
   const filteredAssets = useMemo(
     () => filterAssets(assets, assetQuery, roomFilter),
     [assetQuery, assets, roomFilter],
@@ -247,6 +306,10 @@ export function StudioClient() {
 
   const changeEntities = useCallback(
     (recipe: (current: SceneEntity[]) => SceneEntity[]) => {
+      if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) {
+        setStatus("展示模式为只读，请切换到编辑模式");
+        return;
+      }
       const current = cloneEntities(entitiesRef.current);
       const next = recipe(cloneEntities(current));
       pushHistory(current);
@@ -256,6 +319,7 @@ export function StudioClient() {
   );
 
   const undo = useCallback(() => {
+    if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) return;
     const previous = undoRef.current.pop();
     if (!previous) return;
     redoRef.current.push(cloneEntities(entitiesRef.current));
@@ -265,6 +329,7 @@ export function StudioClient() {
   }, []);
 
   const redo = useCallback(() => {
+    if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) return;
     const next = redoRef.current.pop();
     if (!next) return;
     undoRef.current.push(cloneEntities(entitiesRef.current));
@@ -274,12 +339,14 @@ export function StudioClient() {
   }, []);
 
   const chooseMode = useCallback((nextMode: TransformMode) => {
+    if (!getStudioModeCapabilities(studioModeRef.current).canTransformObjects) return;
     setMode(nextMode);
     runtimeRef.current?.transform.setMode(nextMode);
   }, []);
 
   const addAsset = useCallback(
     (asset: AssetRecord) => {
+      if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) return;
       const sameAssetCount = entitiesRef.current.filter((entity) => entity.assetId === asset.id).length;
       const next: SceneEntity = {
         id: uid("object"),
@@ -301,6 +368,7 @@ export function StudioClient() {
   );
 
   const deleteSelected = useCallback(() => {
+    if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) return;
     const id = selectedRef.current;
     if (!id) return;
     changeEntities((current) => current.filter((entity) => entity.id !== id));
@@ -309,6 +377,7 @@ export function StudioClient() {
   }, [changeEntities]);
 
   const duplicateSelected = useCallback(() => {
+    if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) return;
     const entity = entitiesRef.current.find((item) => item.id === selectedRef.current);
     if (!entity) return;
     const copy: SceneEntity = {
@@ -322,19 +391,136 @@ export function StudioClient() {
     setStatus("已创建副本");
   }, [changeEntities]);
 
+  const animateCameraTo = useCallback(
+    (position: THREE.Vector3, target: THREE.Vector3, duration = 620) => {
+      const runtime = runtimeRef.current;
+      if (!runtime) return;
+      if (cameraTweenRef.current !== null) cancelAnimationFrame(cameraTweenRef.current);
+      const startPosition = runtime.camera.position.clone();
+      const startTarget = runtime.orbit.target.clone();
+      const startedAt = performance.now();
+      runtime.orbit.enabled = false;
+
+      const tick = (now: number) => {
+        const progress = Math.min(1, (now - startedAt) / duration);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        runtime.camera.position.lerpVectors(startPosition, position, eased);
+        runtime.orbit.target.lerpVectors(startTarget, target, eased);
+        runtime.orbit.update();
+        if (progress < 1) {
+          cameraTweenRef.current = requestAnimationFrame(tick);
+        } else {
+          cameraTweenRef.current = null;
+          runtime.orbit.enabled = true;
+        }
+      };
+      cameraTweenRef.current = requestAnimationFrame(tick);
+    },
+    [],
+  );
+
   const resetCamera = useCallback(() => {
     const runtime = runtimeRef.current;
     if (!runtime) return;
+    const position = new THREE.Vector3();
+    const target = new THREE.Vector3();
     if (roomView === "all") {
-      runtime.camera.position.set(0, 17, 23);
-      runtime.orbit.target.set(0, 0.35, 0);
+      position.set(0, 17, 23);
+      target.set(0, 0.35, 0);
     } else {
       const offset = roomOffset(roomView);
-      runtime.camera.position.copy(offset).add(new THREE.Vector3(3.4, 2.8, 3.8));
-      runtime.orbit.target.copy(offset).add(new THREE.Vector3(0, 0.55, 0));
+      position.copy(offset).add(new THREE.Vector3(3.4, 2.8, 3.8));
+      target.copy(offset).add(new THREE.Vector3(0, 0.55, 0));
     }
-    runtime.orbit.update();
-  }, [roomView]);
+    if (studioModeRef.current === "present") {
+      animateCameraTo(position, target);
+    } else {
+      runtime.camera.position.copy(position);
+      runtime.orbit.target.copy(target);
+      runtime.orbit.update();
+    }
+  }, [animateCameraTo, roomView]);
+
+  const exitFocus = useCallback(() => {
+    setFocusedEntityId(null);
+    const returnPose = focusReturnRef.current;
+    focusReturnRef.current = null;
+    if (returnPose) {
+      animateCameraTo(returnPose.position, returnPose.target);
+      setStatus("已退出物件近景");
+    } else {
+      resetCamera();
+    }
+  }, [animateCameraTo, resetCamera]);
+
+  const visitRoom = useCallback((roomId: RoomId) => {
+    focusReturnRef.current = null;
+    setFocusedEntityId(null);
+    setHoveredInteraction(null);
+    setIsTouring(false);
+    setTargetRoom(roomId);
+    roomViewRef.current = roomId;
+    setRoomView(roomId);
+    setStatus(`正在参观${ROOM_BY_ID[roomId].nameZh}`);
+  }, []);
+
+  const showHouseOverview = useCallback(() => {
+    focusReturnRef.current = null;
+    setFocusedEntityId(null);
+    setHoveredInteraction(null);
+    setIsTouring(false);
+    roomViewRef.current = "all";
+    setRoomView("all");
+    setStatus("全屋总览");
+  }, []);
+
+  const stepRoom = useCallback(
+    (direction: -1 | 1) => {
+      const currentIndex = roomView === "all"
+        ? direction > 0 ? -1 : 0
+        : ROOMS.findIndex((room) => room.id === roomView);
+      const nextIndex = (currentIndex + direction + ROOMS.length) % ROOMS.length;
+      visitRoom(ROOMS[nextIndex].id);
+    },
+    [roomView, visitRoom],
+  );
+
+  const toggleTour = useCallback(() => {
+    const next = !isTouring;
+    setIsTouring(next);
+    setStatus(next ? "自动导览已开始，每个房间停留 5 秒" : "自动导览已暂停");
+  }, [isTouring]);
+
+  const switchStudioMode = useCallback(
+    (nextMode: StudioMode) => {
+      if (nextMode === studioModeRef.current) return;
+      studioModeRef.current = nextMode;
+      setStudioMode(nextMode);
+      setIsTouring(false);
+      setHoveredInteraction(null);
+      const runtime = runtimeRef.current;
+      if (runtime) {
+        if (cameraTweenRef.current !== null) cancelAnimationFrame(cameraTweenRef.current);
+        cameraTweenRef.current = null;
+        runtime.orbit.enabled = true;
+        runtime.outlinePass.selectedObjects = [];
+        runtime.renderer.domElement.style.cursor = "default";
+        runtime.transform.detach();
+        runtime.transform.enabled = nextMode === "edit";
+        runtime.transformHelper.visible = nextMode === "edit";
+      }
+      if (nextMode === "present") {
+        setSelectedId(null);
+        focusReturnRef.current = null;
+        setStatus("展示模式：点击物件聚焦，点击发光门传送");
+      } else {
+        setFocusedEntityId(null);
+        focusReturnRef.current = null;
+        setStatus("编辑模式：点击物件后可移动、旋转或缩放");
+      }
+    },
+    [],
+  );
 
   const exportSceneJson = useCallback(() => {
     const runtime = runtimeRef.current;
@@ -397,6 +583,18 @@ export function StudioClient() {
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     mount.replaceChildren(renderer.domElement);
 
+    const composer = new EffectComposer(renderer);
+    composer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    composer.addPass(new RenderPass(scene, camera));
+    const outlinePass = new OutlinePass(new THREE.Vector2(1, 1), scene, camera);
+    outlinePass.visibleEdgeColor.set(0xffb36b);
+    outlinePass.hiddenEdgeColor.set(0x6f8b5c);
+    outlinePass.edgeStrength = 4.5;
+    outlinePass.edgeGlow = 0.7;
+    outlinePass.edgeThickness = 1.4;
+    outlinePass.pulsePeriod = 1.8;
+    composer.addPass(outlinePass);
+
     const orbit = new OrbitControls(camera, renderer.domElement);
     orbit.enableDamping = true;
     orbit.dampingFactor = 0.07;
@@ -427,6 +625,7 @@ export function StudioClient() {
     scene.add(content);
 
     const rooms = new Map<RoomId, THREE.Group>();
+    const portals = new Map<RoomId, THREE.Group>();
     ROOMS.forEach((room, index) => {
       const roomGroup = new THREE.Group();
       roomGroup.name = `${room.nameEn} room`;
@@ -463,6 +662,62 @@ export function StudioClient() {
       (grid.material as THREE.Material).transparent = true;
       (grid.material as THREE.Material).opacity = 0.28;
       roomGroup.add(grid);
+
+      const portalTargetRoomId = ROOM_PORTAL_TARGETS[room.id];
+      const portal = new THREE.Group();
+      portal.name = `${room.nameEn} portal to ${ROOM_BY_ID[portalTargetRoomId].nameEn}`;
+      portal.position.set(1.28, 0, ROOM_SIZE / 2 + 0.075);
+      const portalData = {
+        interactionKind: "portal",
+        portalRoomId: room.id,
+        portalTargetRoomId,
+      };
+      Object.assign(portal.userData, portalData);
+
+      const doorMaterial = new THREE.MeshStandardMaterial({
+        color: index % 2 === 0 ? 0x9d6652 : 0x758a67,
+        roughness: 0.58,
+        metalness: 0.04,
+      });
+      const trimMaterial = new THREE.MeshStandardMaterial({
+        color: 0xf1c98f,
+        roughness: 0.5,
+        emissive: 0x7a4d2c,
+        emissiveIntensity: 0.12,
+      });
+      const glowMaterial = new THREE.MeshBasicMaterial({
+        color: 0xffd59d,
+        transparent: true,
+        opacity: 0.28,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+      });
+      const door = new THREE.Mesh(new THREE.BoxGeometry(0.72, 1.12, 0.075), doorMaterial);
+      door.position.y = 0.56;
+      door.castShadow = true;
+      portal.add(door);
+      const frameTop = new THREE.Mesh(new THREE.BoxGeometry(0.88, 0.09, 0.11), trimMaterial);
+      frameTop.position.y = 1.165;
+      portal.add(frameTop);
+      const frameLeft = new THREE.Mesh(new THREE.BoxGeometry(0.09, 1.2, 0.11), trimMaterial);
+      frameLeft.position.set(-0.395, 0.6, 0);
+      portal.add(frameLeft);
+      const frameRight = frameLeft.clone();
+      frameRight.position.x = 0.395;
+      portal.add(frameRight);
+      const threshold = new THREE.Mesh(new THREE.BoxGeometry(0.8, 0.035, 0.2), glowMaterial);
+      threshold.position.set(0, 0.028, -0.04);
+      portal.add(threshold);
+      const knob = new THREE.Mesh(
+        new THREE.SphereGeometry(0.045, 18, 12),
+        new THREE.MeshStandardMaterial({ color: 0xf4c66f, metalness: 0.7, roughness: 0.22 }),
+      );
+      knob.position.set(0.245, 0.58, 0.065);
+      portal.add(knob);
+      portal.traverse((child) => Object.assign(child.userData, portalData));
+      roomGroup.add(portal);
+      portals.set(room.id, portal);
+
       content.add(roomGroup);
       rooms.set(room.id, roomGroup);
     });
@@ -476,12 +731,14 @@ export function StudioClient() {
     let transforming = false;
     transform.addEventListener("dragging-changed", (event) => {
       transforming = Boolean((event as unknown as { value: boolean }).value);
-      orbit.enabled = !transforming;
+      orbit.enabled = !transforming && cameraTweenRef.current === null;
     });
     transform.addEventListener("mouseDown", () => {
+      if (!getStudioModeCapabilities(studioModeRef.current).canTransformObjects) return;
       transformStartRef.current = cloneEntities(entitiesRef.current);
     });
     transform.addEventListener("objectChange", () => {
+      if (!getStudioModeCapabilities(studioModeRef.current).canTransformObjects) return;
       const id = selectedRef.current;
       const object = transform.object;
       if (!id || !object) return;
@@ -499,24 +756,176 @@ export function StudioClient() {
       );
     });
     transform.addEventListener("mouseUp", () => {
+      if (!getStudioModeCapabilities(studioModeRef.current).canTransformObjects) return;
       if (transformStartRef.current) pushHistory(transformStartRef.current);
       transformStartRef.current = null;
     });
 
     const raycaster = new THREE.Raycaster();
     const pointer = new THREE.Vector2();
-    const onPointerDown = (event: PointerEvent) => {
-      if (transforming || event.button !== 0) return;
+    type SceneRayHit =
+      | { kind: "portal"; roomId: RoomId; targetRoomId: RoomId; object: THREE.Object3D }
+      | { kind: "entity"; entityId: string; object: THREE.Object3D }
+      | { kind: "room"; roomId: RoomId; object: THREE.Object3D }
+      | null;
+    const resolveSceneHit = (event: PointerEvent): SceneRayHit => {
       const bounds = renderer.domElement.getBoundingClientRect();
       pointer.x = ((event.clientX - bounds.left) / bounds.width) * 2 - 1;
       pointer.y = -((event.clientY - bounds.top) / bounds.height) * 2 + 1;
       raycaster.setFromCamera(pointer, camera);
-      const hit = raycaster.intersectObjects(content.children, true)[0];
-      let object: THREE.Object3D | null = hit?.object ?? null;
-      while (object && !object.userData.entityId) object = object.parent;
-      setSelectedId(object?.userData.entityId ?? null);
+      const visibleRooms = content.children.filter((room) => room.visible);
+      const intersections = raycaster.intersectObjects(visibleRooms, true);
+      for (const intersection of intersections) {
+        let object: THREE.Object3D | null = intersection.object;
+        while (object && object !== content) {
+          const portalTarget = getPortalTarget(object.userData.portalTargetRoomId);
+          const portalRoom = getPortalTarget(object.userData.portalRoomId);
+          if (portalTarget && portalRoom) {
+            return {
+              kind: "portal",
+              roomId: portalRoom.roomId,
+              targetRoomId: portalTarget.roomId,
+              object: portals.get(portalRoom.roomId) ?? object,
+            };
+          }
+          if (typeof object.userData.entityId === "string") {
+            return {
+              kind: "entity",
+              entityId: object.userData.entityId,
+              object: runtimeRef.current?.objects.get(object.userData.entityId) ?? object,
+            };
+          }
+          const room = getPortalTarget(object.userData.roomId);
+          if (room) return { kind: "room", roomId: room.roomId, object };
+          object = object.parent;
+        }
+      }
+      return null;
+    };
+
+    const clearPresentationHover = () => {
+      outlinePass.selectedObjects = [];
+      renderer.domElement.style.cursor = "default";
+      setHoveredInteraction(null);
+    };
+
+    const applyPresentationHit = (hit: SceneRayHit) => {
+      if (!hit) return;
+      clearPresentationHover();
+      setIsTouring(false);
+
+      if (hit.kind === "portal") {
+        focusReturnRef.current = null;
+        setFocusedEntityId(null);
+        roomViewRef.current = hit.targetRoomId;
+        setTargetRoom(hit.targetRoomId);
+        setRoomView(hit.targetRoomId);
+        setStatus(`已通过传送门抵达${ROOM_BY_ID[hit.targetRoomId].nameZh}`);
+        return;
+      }
+      if (hit.kind === "room") {
+        if (roomViewRef.current === "all") {
+          focusReturnRef.current = null;
+          setFocusedEntityId(null);
+          roomViewRef.current = hit.roomId;
+          setTargetRoom(hit.roomId);
+          setRoomView(hit.roomId);
+          setStatus(`已进入${ROOM_BY_ID[hit.roomId].nameZh}`);
+        }
+        return;
+      }
+
+      const entity = entitiesRef.current.find((item) => item.id === hit.entityId);
+      const asset = assetsRef.current.find((item) => item.id === entity?.assetId);
+      const interaction = resolvePresentationInteraction(entity, asset);
+      if (interaction.kind === "portal") {
+        focusReturnRef.current = null;
+        setFocusedEntityId(null);
+        roomViewRef.current = interaction.target.roomId;
+        setTargetRoom(interaction.target.roomId);
+        setRoomView(interaction.target.roomId);
+        setStatus(`已传送到${interaction.target.nameZh}`);
+      } else if (interaction.kind === "focusable") {
+        setFocusedEntityId(interaction.entityId);
+      }
+    };
+
+    let pointerStart: { id: number; x: number; y: number } | null = null;
+    const onPointerDown = (event: PointerEvent) => {
+      if (transforming || event.button !== 0) return;
+      pointerStart = { id: event.pointerId, x: event.clientX, y: event.clientY };
+    };
+    const onPointerUp = (event: PointerEvent) => {
+      if (!pointerStart || pointerStart.id !== event.pointerId || transforming || event.button !== 0) {
+        pointerStart = null;
+        return;
+      }
+      const distance = Math.hypot(event.clientX - pointerStart.x, event.clientY - pointerStart.y);
+      pointerStart = null;
+      if (distance > 5) return;
+      const hit = resolveSceneHit(event);
+      if (studioModeRef.current === "edit") {
+        setSelectedId(hit?.kind === "entity" ? hit.entityId : null);
+      } else {
+        applyPresentationHit(hit);
+      }
+    };
+    const onPointerMove = (event: PointerEvent) => {
+      if (studioModeRef.current !== "present") return;
+      const hit = resolveSceneHit(event);
+      const bounds = renderer.domElement.getBoundingClientRect();
+      if (!hit) {
+        clearPresentationHover();
+        return;
+      }
+      if (hit.kind === "portal") {
+        outlinePass.selectedObjects = [hit.object];
+        renderer.domElement.style.cursor = "pointer";
+        setHoveredInteraction({
+          kind: "portal",
+          targetRoomId: hit.targetRoomId,
+          x: event.clientX - bounds.left,
+          y: event.clientY - bounds.top,
+        });
+        return;
+      }
+      if (hit.kind === "room") {
+        outlinePass.selectedObjects = [];
+        renderer.domElement.style.cursor = roomViewRef.current === "all" ? "pointer" : "grab";
+        setHoveredInteraction(
+          roomViewRef.current === "all" ? { kind: "room", roomId: hit.roomId } : null,
+        );
+        return;
+      }
+      const entity = entitiesRef.current.find((item) => item.id === hit.entityId);
+      const asset = assetsRef.current.find((item) => item.id === entity?.assetId);
+      const interaction = resolvePresentationInteraction(entity, asset);
+      if (interaction.kind === "portal") {
+        outlinePass.selectedObjects = [hit.object];
+        renderer.domElement.style.cursor = "pointer";
+        setHoveredInteraction({
+          kind: "portal",
+          targetRoomId: interaction.target.roomId,
+          x: event.clientX - bounds.left,
+          y: event.clientY - bounds.top,
+        });
+      } else if (interaction.kind === "focusable") {
+        outlinePass.selectedObjects = [hit.object];
+        renderer.domElement.style.cursor = "zoom-in";
+        setHoveredInteraction({ kind: "focusable", entityId: interaction.entityId });
+      } else {
+        clearPresentationHover();
+      }
+    };
+    const onPointerCancel = () => {
+      pointerStart = null;
+      if (studioModeRef.current === "present") clearPresentationHover();
     };
     renderer.domElement.addEventListener("pointerdown", onPointerDown);
+    renderer.domElement.addEventListener("pointerup", onPointerUp);
+    renderer.domElement.addEventListener("pointermove", onPointerMove);
+    renderer.domElement.addEventListener("pointerleave", onPointerCancel);
+    renderer.domElement.addEventListener("pointercancel", onPointerCancel);
 
     const resize = () => {
       const width = Math.max(1, mount.clientWidth);
@@ -524,6 +933,8 @@ export function StudioClient() {
       camera.aspect = width / height;
       camera.updateProjectionMatrix();
       renderer.setSize(width, height, false);
+      composer.setSize(width, height);
+      outlinePass.setSize(width, height);
     };
     const resizeObserver = new ResizeObserver(resize);
     resizeObserver.observe(mount);
@@ -532,7 +943,7 @@ export function StudioClient() {
     let frame = 0;
     const render = () => {
       orbit.update();
-      renderer.render(scene, camera);
+      composer.render();
       frame = requestAnimationFrame(render);
     };
     render();
@@ -541,11 +952,14 @@ export function StudioClient() {
       scene,
       camera,
       renderer,
+      composer,
+      outlinePass,
       orbit,
       transform,
       transformHelper,
       content,
       rooms,
+      portals,
       loader: new GLTFLoader(),
       templates: new Map(),
       objects: new Map(),
@@ -556,11 +970,19 @@ export function StudioClient() {
       frame,
       dispose: () => {
         cancelAnimationFrame(frame);
+        if (cameraTweenRef.current !== null) cancelAnimationFrame(cameraTweenRef.current);
+        cameraTweenRef.current = null;
         resizeObserver.disconnect();
         renderer.domElement.removeEventListener("pointerdown", onPointerDown);
+        renderer.domElement.removeEventListener("pointerup", onPointerUp);
+        renderer.domElement.removeEventListener("pointermove", onPointerMove);
+        renderer.domElement.removeEventListener("pointerleave", onPointerCancel);
+        renderer.domElement.removeEventListener("pointercancel", onPointerCancel);
         transform.detach();
         transform.dispose();
         orbit.dispose();
+        outlinePass.dispose();
+        composer.dispose();
         renderer.dispose();
         scene.traverse((object) => {
           if (object instanceof THREE.Mesh) {
@@ -583,6 +1005,18 @@ export function StudioClient() {
     if (!runtime) return;
     runtime.transform.setMode(mode);
   }, [mode]);
+
+  useEffect(() => {
+    const runtime = runtimeRef.current;
+    if (!runtime) return;
+    const canTransform = getStudioModeCapabilities(studioMode).canTransformObjects;
+    runtime.transform.enabled = canTransform;
+    runtime.transformHelper.visible = canTransform;
+    if (!canTransform) runtime.transform.detach();
+    runtime.outlinePass.selectedObjects = canTransform && selectedId
+      ? [runtime.objects.get(selectedId)].filter((object): object is THREE.Object3D => Boolean(object))
+      : [];
+  }, [selectedId, studioMode]);
 
   useEffect(() => {
     const runtime = runtimeRef.current;
@@ -648,7 +1082,7 @@ export function StudioClient() {
         existing.rotation.set(...entity.rotation);
         existing.scale.fromArray(entity.scale);
         existing.visible = entity.visible;
-        if (entity.id === selectedId && !entity.locked) runtime.transform.attach(existing);
+        if (studioMode === "edit" && entity.id === selectedId && !entity.locked) runtime.transform.attach(existing);
         if (entity.id === selectedId && entity.locked && runtime.transform.object === existing) runtime.transform.detach();
         continue;
       }
@@ -681,7 +1115,10 @@ export function StudioClient() {
           if (!room) throw new Error(`Unknown room ${entity.roomId}`);
           room.add(object);
           runtime.objects.set(entity.id, object);
-          if (entity.id === selectedRef.current && !entity.locked) runtime.transform.attach(object);
+          if (studioModeRef.current === "edit" && entity.id === selectedRef.current && !entity.locked) {
+            runtime.transform.attach(object);
+            runtime.outlinePass.selectedObjects = [object];
+          }
           setStatus(`${asset.name} 已载入`);
         })
         .catch((error: unknown) => {
@@ -689,16 +1126,84 @@ export function StudioClient() {
           setStatus(`${asset.name} 载入失败`);
         });
     }
-    if (!selectedId) runtime.transform.detach();
+    if (!selectedId || studioMode !== "edit") runtime.transform.detach();
     return () => {
       cancelled = true;
     };
-  }, [assets, entities, selectedId]);
+  }, [assets, entities, selectedId, studioMode]);
+
+  useEffect(() => {
+    if (studioMode !== "present" || !focusedEntityId) return;
+    const runtime = runtimeRef.current;
+    const object = runtime?.objects.get(focusedEntityId);
+    const entity = entitiesRef.current.find((item) => item.id === focusedEntityId);
+    if (!runtime || !object || !entity) return;
+
+    object.updateWorldMatrix(true, true);
+    const bounds = new THREE.Box3().setFromObject(object);
+    if (bounds.isEmpty()) return;
+    const sphere = bounds.getBoundingSphere(new THREE.Sphere());
+    const center = sphere.center;
+    const direction = runtime.camera.position.clone().sub(center);
+    if (direction.lengthSq() < 0.0001) direction.set(1.6, 1.1, 1.8);
+    direction.normalize();
+    const verticalFov = THREE.MathUtils.degToRad(runtime.camera.fov);
+    const horizontalFov = 2 * Math.atan(Math.tan(verticalFov / 2) * runtime.camera.aspect);
+    const fitFov = Math.max(0.2, Math.min(verticalFov, horizontalFov));
+    const distance = THREE.MathUtils.clamp(
+      (Math.max(sphere.radius, 0.08) / Math.tan(fitFov / 2)) * 1.22,
+      0.38,
+      9,
+    );
+    if (!focusReturnRef.current) {
+      focusReturnRef.current = {
+        position: runtime.camera.position.clone(),
+        target: runtime.orbit.target.clone(),
+        roomView: roomViewRef.current,
+      };
+    }
+    animateCameraTo(center.clone().addScaledVector(direction, distance), center, 680);
+    runtime.outlinePass.selectedObjects = [object];
+    setStatus(`正在聚焦 ${entity.name}`);
+  }, [animateCameraTo, focusedEntityId, studioMode]);
+
+  useEffect(() => {
+    if (studioMode !== "present" || !isTouring) return;
+    const interval = window.setInterval(() => {
+      const currentIndex = roomViewRef.current === "all"
+        ? -1
+        : ROOMS.findIndex((room) => room.id === roomViewRef.current);
+      const nextRoom = ROOMS[(currentIndex + 1) % ROOMS.length];
+      focusReturnRef.current = null;
+      setFocusedEntityId(null);
+      roomViewRef.current = nextRoom.id;
+      setTargetRoom(nextRoom.id);
+      setRoomView(nextRoom.id);
+      setStatus(`自动导览：${nextRoom.nameZh}`);
+    }, 5000);
+    return () => window.clearInterval(interval);
+  }, [isTouring, studioMode]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement | null;
       if (target?.matches("input, textarea, select")) return;
+      if (studioMode === "present") {
+        if (event.key === "Escape" && focusedEntityId) {
+          event.preventDefault();
+          exitFocus();
+        } else if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          stepRoom(-1);
+        } else if (event.key === "ArrowRight") {
+          event.preventDefault();
+          stepRoom(1);
+        } else if (event.code === "Space") {
+          event.preventDefault();
+          toggleTour();
+        }
+        return;
+      }
       if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "z") {
         event.preventDefault();
         if (event.shiftKey) redo();
@@ -714,10 +1219,11 @@ export function StudioClient() {
       if (event.key.toLowerCase() === "e") chooseMode("rotate");
       if (event.key.toLowerCase() === "r") chooseMode("scale");
       if (event.key === "Delete" || event.key === "Backspace") deleteSelected();
+      if (event.key === "Escape") setSelectedId(null);
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [chooseMode, deleteSelected, exportSceneJson, redo, undo]);
+  }, [chooseMode, deleteSelected, exitFocus, exportSceneJson, focusedEntityId, redo, stepRoom, studioMode, toggleTour, undo]);
 
   useEffect(() => {
     const localUrls = localUrlsRef.current;
@@ -726,6 +1232,7 @@ export function StudioClient() {
 
   const importGlb = useCallback(
     (file: File) => {
+      if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) return;
       if (!file.name.toLowerCase().endsWith(".glb")) {
         setStatus("请选择 .glb 文件");
         return;
@@ -756,6 +1263,7 @@ export function StudioClient() {
   const onDrop = (event: DragEvent<HTMLDivElement>) => {
     event.preventDefault();
     setIsDraggingFile(false);
+    if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) return;
     const file = event.dataTransfer.files?.[0];
     if (file) importGlb(file);
   };
@@ -763,6 +1271,7 @@ export function StudioClient() {
   const importSceneJson = async (event: ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
     event.target.value = "";
+    if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) return;
     if (!file) return;
     try {
       const result = parseSceneDocument(await file.text(), { catalog: assets });
@@ -863,6 +1372,7 @@ export function StudioClient() {
   };
 
   const updateSelected = (field: "position" | "rotation" | "scale", axis: number, rawValue: string) => {
+    if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) return;
     const value = Number(rawValue);
     if (!Number.isFinite(value) || !selectedId) return;
     changeEntities((current) =>
@@ -876,11 +1386,13 @@ export function StudioClient() {
   };
 
   const toggleSelected = (field: "visible" | "locked") => {
+    if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) return;
     if (!selectedId) return;
     changeEntities((current) => current.map((entity) => (entity.id === selectedId ? { ...entity, [field]: !entity[field] } : entity)));
   };
 
   const moveSelectedToRoom = (roomId: RoomId) => {
+    if (!getStudioModeCapabilities(studioModeRef.current).canEditScene) return;
     if (!selectedId) return;
     changeEntities((current) =>
       current.map((entity) =>
@@ -894,12 +1406,15 @@ export function StudioClient() {
 
   return (
     <main
-      className={`studio-shell${isDraggingFile ? " is-dropping" : ""}`}
+      className={`studio-shell${studioMode === "present" ? " presentation-mode" : ""}${isDraggingFile ? " is-dropping" : ""}`}
       onDragEnter={(event) => {
         event.preventDefault();
+        if (studioMode !== "edit") return;
         setIsDraggingFile(true);
       }}
-      onDragOver={(event) => event.preventDefault()}
+      onDragOver={(event) => {
+        if (studioMode === "edit") event.preventDefault();
+      }}
       onDragLeave={(event) => {
         if (event.currentTarget === event.target) setIsDraggingFile(false);
       }}
@@ -927,6 +1442,24 @@ export function StudioClient() {
           <button className="text-button danger" onClick={deleteSelected} disabled={!selected}>删除</button>
         </div>
         <div className="topbar-actions">
+          <div className="mode-switch" role="group" aria-label="工作模式">
+            <button
+              type="button"
+              className={`mode-button${studioMode === "edit" ? " mode-button-active" : ""}`}
+              aria-pressed={studioMode === "edit"}
+              onClick={() => switchStudioMode("edit")}
+            >
+              ✎ 编辑
+            </button>
+            <button
+              type="button"
+              className={`mode-button${studioMode === "present" ? " mode-button-active" : ""}`}
+              aria-pressed={studioMode === "present"}
+              onClick={() => switchStudioMode("present")}
+            >
+              ◉ 展示
+            </button>
+          </div>
           <label className="text-button file-button">载入场景<input type="file" accept="application/json,.json" onChange={importSceneJson} /></label>
           <button className="primary-button" onClick={exportSceneJson}>保存场景</button>
         </div>
@@ -1072,7 +1605,100 @@ export function StudioClient() {
               <button onClick={exportComposedGlb}>导出场景 GLB</button>
             </div>
           </div>
-          <div className="viewport-hint">拖动旋转 · 滚轮缩放 · 点击选择</div>
+          <div className="viewport-hint">拖动旋转 · 滚轮缩放 · 点击物件选定并显示操作</div>
+
+          {studioMode === "present" && (
+            <div className="presentation-shell" aria-label="房屋展示导航">
+              <div className="presentation-hud">
+                <div className="presentation-title">
+                  <strong>{activeRoom ? activeRoom.nameZh : "全屋总览"}</strong>
+                  <span>
+                    {activeRoom
+                      ? `${activeRoom.nameEn} · 点击物件进入近景`
+                      : "House Overview · 点击房间地面进入，或选择下方房间"}
+                  </span>
+                </div>
+                <div className="presentation-actions">
+                  {focusedEntity && (
+                    <button type="button" className="focus-exit-button" onClick={exitFocus}>
+                      ↙ 退出近景
+                    </button>
+                  )}
+                  <button type="button" onClick={() => stepRoom(-1)} aria-label="上一个房间">← 上一间</button>
+                  <button type="button" onClick={() => stepRoom(1)} aria-label="下一个房间">下一间 →</button>
+                  <button
+                    type="button"
+                    aria-pressed={isTouring}
+                    onClick={toggleTour}
+                  >
+                    {isTouring ? "暂停导览" : "自动导览"}
+                  </button>
+                  <button type="button" onClick={showHouseOverview} disabled={roomView === "all"}>全屋</button>
+                </div>
+              </div>
+
+              {focusedEntity && (
+                <article className="display-selection-card" aria-live="polite">
+                  <span className="interactive-badge">OBJECT FOCUS</span>
+                  <strong>{focusedEntity.name}</strong>
+                  <small>
+                    {focusedAsset?.nameZh ?? focusedAsset?.name ?? focusedEntity.assetId}
+                    {focusedAsset?.dimensions
+                      ? ` · ${formatMetric(focusedAsset.dimensions.width)} × ${formatMetric(focusedAsset.dimensions.depth)} × ${formatMetric(focusedAsset.dimensions.height)}`
+                      : ""}
+                  </small>
+                  <p>{focusedAsset?.description || "拖动查看物件各个角度，滚轮可继续缩放。"}</p>
+                  <button type="button" className="focus-exit-button" onClick={exitFocus}>退出到远距离视角</button>
+                </article>
+              )}
+
+              {hoveredInteraction?.kind === "portal" && hoveredPortalTarget && (
+                <div
+                  className="portal-tooltip"
+                  style={{
+                    left: `clamp(12px, ${hoveredInteraction.x}px, calc(100% - 280px))`,
+                    top: `clamp(72px, ${hoveredInteraction.y}px, calc(100% - 120px))`,
+                  }}
+                  role="status"
+                >
+                  <span className="interactive-badge">INTERACTIVE PORTAL</span>
+                  <strong>{hoveredPortalTarget.enterLabelZh}</strong>
+                  <span>{hoveredPortalTarget.enterLabelEn} · 点击传送</span>
+                </div>
+              )}
+
+              {!focusedEntity && (
+                <div className="interaction-hint">
+                  {hoveredInteraction?.kind === "room"
+                    ? `点击进入${ROOM_BY_ID[hoveredInteraction.roomId].nameZh}`
+                    : "点击物件聚焦 · 发光描边的门可传送 · 拖动环视 · 滚轮缩放"}
+                </div>
+              )}
+
+              <nav className="house-nav" aria-label="房间快速导航">
+                <button
+                  type="button"
+                  className={`house-nav-button${roomView === "all" ? " house-nav-button-active" : ""}`}
+                  aria-current={roomView === "all" ? "page" : undefined}
+                  onClick={showHouseOverview}
+                >
+                  全屋
+                </button>
+                {ROOMS.map((room) => (
+                  <button
+                    type="button"
+                    key={room.id}
+                    className={`house-nav-button${roomView === room.id ? " house-nav-button-active" : ""}`}
+                    aria-current={roomView === room.id ? "page" : undefined}
+                    title={room.nameEn}
+                    onClick={() => visitRoom(room.id)}
+                  >
+                    {room.nameZh}
+                  </button>
+                ))}
+              </nav>
+            </div>
+          )}
         </section>
 
         <aside className="sidebar inspector-panel">

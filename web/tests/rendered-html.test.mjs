@@ -74,7 +74,8 @@ test("ships the validated 200-model household catalog and GLB artifacts", async 
 
   assert.match(page, /StudioClient/);
   assert.match(layout, /Object Studio/);
-  assert.match(layout, /\/objectstudio-social-card\.png/);
+  assert.match(layout, /\/og-interactions\.png/);
+  assert.match(layout, /x-forwarded-host/);
   assert.match(packageJson, /"three": "0\.180\.0"/);
   assert.doesNotMatch(packageJson, /react-loading-skeleton/);
 
@@ -83,6 +84,7 @@ test("ships the validated 200-model household catalog and GLB artifacts", async 
     access(new URL("../public/models/pocket-lamp.manifest.json", import.meta.url)),
     access(new URL("../public/favicon.svg", import.meta.url)),
     access(new URL("../public/objectstudio-social-card.png", import.meta.url)),
+    access(new URL("../public/og-interactions.png", import.meta.url)),
     ...household.flatMap((model) => [
       access(new URL(`../public${model.url}`, import.meta.url)),
       access(new URL(`../public${model.manifestUrl}`, import.meta.url)),
@@ -90,4 +92,25 @@ test("ships the validated 200-model household catalog and GLB artifacts", async 
       access(new URL(`../public${model.blueprintUrl}`, import.meta.url)),
     ]),
   ]);
+});
+
+test("wires edit and presentation modes into the Three.js runtime", async () => {
+  const [studio, interactions, styles] = await Promise.all([
+    readFile(new URL("../app/StudioClient.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../app/presentationInteractions.ts", import.meta.url), "utf8"),
+    readFile(new URL("../app/globals.css", import.meta.url), "utf8"),
+  ]);
+
+  assert.match(studio, /EffectComposer/);
+  assert.match(studio, /OutlinePass/);
+  assert.match(studio, /ROOM_PORTAL_TARGETS/);
+  assert.match(studio, /switchStudioMode\("present"\)/);
+  assert.match(studio, /退出到远距离视角/);
+  assert.match(studio, /自动导览/);
+  assert.match(studio, /distance > 5/);
+  assert.match(interactions, /canEditScene: false/);
+  assert.match(interactions, /highlightOnHover: true/);
+  assert.match(styles, /\.presentation-mode \.toolbar/);
+  assert.match(styles, /\.portal-tooltip/);
+  assert.match(styles, /\.house-nav-button-active/);
 });
