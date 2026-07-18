@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "id": "entryway-wall-sconce",
+  "name": "Entry Wall Sconce",
+  "description": "Entry Wall Sconce (玄关壁灯) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.2,
+    "depth": 0.16,
+    "height": 0.3
+  },
+  "metadata": {
+    "category": "lighting",
+    "room": "entryway",
+    "archetype": "lamp",
+    "sourceArchetype": "lamp",
+    "nameZh": "玄关壁灯",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "lighting",
+      "wall",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "lamp"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_light": {
+      "emission_color": [
+        1.0,
+        0.64448,
+        0.201556,
+        1.0
+      ],
+      "roughness": 0.42,
+      "emission_strength": 1.6,
+      "base_color": [
+        1.0,
+        0.64448,
+        0.201556,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2,
+          0.16,
+          0.024
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.012
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00288,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "stem",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0128,
+        "depth": 0.174
+      },
+      "location": [
+        0,
+        0,
+        0.111
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "bevel": 0.001024,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "shade",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2,
+          0.16,
+          0.102
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.249
+      ],
+      "material": "warm_light",
+      "bevel": 0.01224,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "switch",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.0064
+      },
+      "location": [
+        0,
+        -0.0288,
+        0.0156
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

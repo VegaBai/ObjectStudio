@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-folding-stool",
+  "name": "Folding Step Stool",
+  "description": "Folding Step Stool (折叠凳) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:12.741419+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-folding-stool.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-folding-stool.glb",
+    "blend": null,
+    "sha256": "e6e4a36db0ca825a3c7e78f2ffb218836e0e924ae134f34a0da0b0f675ca8130",
+    "bytes": 69180
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 480,
+    "polygonCount": 490,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.20999999344348907,
+        -0.18000000715255737,
+        0.0
+      ],
+      "max": [
+        0.20999999344348907,
+        0.18000000715255737,
+        0.4599999785423279
+      ],
+      "size": [
+        0.41999998688697815,
+        0.36000001430511475,
+        0.4599999785423279
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.42,
+      "depth": 0.36,
+      "height": 0.46
+    }
+  },
+  "metadata": {
+    "category": "utility",
+    "room": "laundry",
+    "archetype": "stool",
+    "sourceArchetype": "stool",
+    "nameZh": "折叠凳",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "stool",
+      "folding",
+      "utility",
+      "laundry",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

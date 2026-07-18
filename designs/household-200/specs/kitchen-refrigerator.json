@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-refrigerator",
+  "name": "Refrigerator",
+  "description": "Refrigerator (冰箱) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.78,
+    "depth": 0.72,
+    "height": 1.82
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "kitchen",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "冰箱",
+    "styleVariant": "compact-modern",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "appliance",
+      "cold-storage",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.78,
+          0.72,
+          1.82
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.91
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.04,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "upper_door",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.7098,
+          0.018,
+          1.0556
+        ]
+      },
+      "location": [
+        0,
+        -0.351,
+        1.2376
+      ],
+      "material": "sage_paint",
+      "bevel": 0.00216,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "lower_door",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.7098,
+          0.018,
+          0.4914
+        ]
+      },
+      "location": [
+        0,
+        -0.351,
+        0.3458
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.00216,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "upper_handle",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0273,
+          0.0252,
+          0.5824
+        ]
+      },
+      "location": [
+        0.2964,
+        -0.3474,
+        1.2012
+      ],
+      "material": "warm_wood",
+      "bevel": 0.003024,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "lower_handle",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0273,
+          0.0252,
+          0.273
+        ]
+      },
+      "location": [
+        0.2964,
+        -0.3474,
+        0.364
+      ],
+      "material": "warm_wood",
+      "bevel": 0.003024,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

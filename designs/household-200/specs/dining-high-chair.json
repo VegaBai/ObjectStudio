@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "id": "dining-high-chair",
+  "name": "Child High Chair",
+  "description": "Child High Chair (儿童餐椅) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.56,
+    "depth": 0.62,
+    "height": 0.95
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "dining",
+    "archetype": "chair",
+    "sourceArchetype": "chair",
+    "nameZh": "儿童餐椅",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 4,
+    "tags": [
+      "furniture",
+      "child",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "chair"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "seat",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.56,
+          0.62,
+          0.114
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.4275
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.01368,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0504,
+          0.0504,
+          0.3705
+        ]
+      },
+      "location": [
+        -0.2128,
+        -0.2232,
+        0.18525
+      ],
+      "material": "warm_wood",
+      "bevel": 0.006048,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0504,
+          0.0504,
+          0.3705
+        ]
+      },
+      "location": [
+        -0.2128,
+        0.2232,
+        0.18525
+      ],
+      "material": "warm_wood",
+      "bevel": 0.006048,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0504,
+          0.0504,
+          0.3705
+        ]
+      },
+      "location": [
+        0.2128,
+        -0.2232,
+        0.18525
+      ],
+      "material": "warm_wood",
+      "bevel": 0.006048,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0504,
+          0.0504,
+          0.3705
+        ]
+      },
+      "location": [
+        0.2128,
+        0.2232,
+        0.18525
+      ],
+      "material": "warm_wood",
+      "bevel": 0.006048,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "back",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.504,
+          0.0992,
+          0.4655
+        ]
+      },
+      "location": [
+        0,
+        0.2604,
+        0.71725
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.011904,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

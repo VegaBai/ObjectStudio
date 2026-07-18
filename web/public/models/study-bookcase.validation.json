@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:40.404128+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/023-study-bookcase/models/study-bookcase.glb",
+  "sourceSpec": "designs/household-200/specs/study-bookcase.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 94064,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 8,
+    "meshCount": 7,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 2688,
+    "polygonCount": 1316,
+    "materialCount": 3,
+    "materials": [
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.45000001788139343,
+        -0.1599999964237213,
+        0.0
+      ],
+      "max": [
+        0.45000001788139343,
+        0.1599999964237213,
+        1.7999999523162842
+      ],
+      "size": [
+        0.9000000357627869,
+        0.3199999928474426,
+        1.7999999523162842
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.9,
+      "actual": 0.9000000357627869,
+      "tolerance": 0.027
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.32,
+      "actual": 0.3199999928474426,
+      "tolerance": 0.0096
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.8,
+      "actual": 1.7999999523162842,
+      "tolerance": 0.054
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

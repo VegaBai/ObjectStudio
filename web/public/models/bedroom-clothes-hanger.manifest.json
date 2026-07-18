@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-clothes-hanger",
+  "name": "Clothes Hanger",
+  "description": "Clothes Hanger (衣架) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:28.696936+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-clothes-hanger.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-clothes-hanger.glb",
+    "blend": null,
+    "sha256": "f5d38487e50c267deaa4684f007592b5e4b75bb21365e5d0cf2e18b30f9ffb15",
+    "bytes": 72228
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.2150000035762787,
+        -0.012500000186264515,
+        0.0
+      ],
+      "max": [
+        0.2150000035762787,
+        0.012500000186264515,
+        0.2199999988079071
+      ],
+      "size": [
+        0.4300000071525574,
+        0.02500000037252903,
+        0.2199999988079071
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.43,
+      "depth": 0.025,
+      "height": 0.22
+    }
+  },
+  "metadata": {
+    "category": "clothing-storage",
+    "room": "bedroom",
+    "archetype": "hanger",
+    "sourceArchetype": "hanger",
+    "nameZh": "衣架",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "clothing",
+      "closet",
+      "hanger",
+      "bedroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

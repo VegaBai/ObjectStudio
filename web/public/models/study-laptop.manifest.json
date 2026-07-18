@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-laptop",
+  "name": "Laptop Computer",
+  "description": "Laptop Computer (笔记本电脑) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:45.517752+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-laptop.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-laptop.glb",
+    "blend": null,
+    "sha256": "03a4874fca3a54f64e5380af02cfc12145c342673f412d4a2d0f9fc5eb1be110",
+    "bytes": 56248
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 384,
+    "polygonCount": 392,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.17000000178813934,
+        -0.11999999731779099,
+        0.0
+      ],
+      "max": [
+        0.17000000178813934,
+        0.11999999731779099,
+        0.019999999552965164
+      ],
+      "size": [
+        0.3400000035762787,
+        0.23999999463558197,
+        0.019999999552965164
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.34,
+      "depth": 0.24,
+      "height": 0.02
+    }
+  },
+  "metadata": {
+    "category": "electronics",
+    "room": "study",
+    "archetype": "screen",
+    "sourceArchetype": "screen",
+    "nameZh": "笔记本电脑",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 1,
+    "tags": [
+      "electronics",
+      "computer",
+      "portable",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "screen"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "id": "entryway-umbrella",
+  "name": "Long Umbrella",
+  "description": "Long Umbrella (长柄雨伞) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.09,
+    "depth": 0.09,
+    "height": 0.88
+  },
+  "metadata": {
+    "category": "personal",
+    "room": "entryway",
+    "archetype": "tool",
+    "sourceArchetype": "tool",
+    "nameZh": "长柄雨伞",
+    "styleVariant": "playful-color-block",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "umbrella",
+      "weather",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "grip",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0378,
+          0.0198,
+          0.0704
+        ]
+      },
+      "location": [
+        0.0153,
+        0,
+        0.0352
+      ],
+      "material": "warm_wood",
+      "bevel": 0.002376,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "shaft",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.00495,
+        "depth": 0.7216
+      },
+      "location": [
+        0,
+        0,
+        0.396
+      ],
+      "material": "charcoal",
+      "segments": 20,
+      "bevel": 0.000396,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "canopy",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.09,
+          0.09,
+          0.1584
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.8008
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "tip",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.00594
+      },
+      "location": [
+        0,
+        0,
+        0.87406
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

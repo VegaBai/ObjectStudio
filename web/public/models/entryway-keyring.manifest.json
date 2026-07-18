@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-keyring",
+  "name": "Key Ring",
+  "description": "Key Ring (钥匙串) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:32.728545+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-keyring.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-keyring.glb",
+    "blend": null,
+    "sha256": "c07459a499f3b2e42d64493819d895b0da9662fd55297b3fdc57de7ba03cfe22",
+    "bytes": 44684
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 628,
+    "polygonCount": 674,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.0299999937415123,
+        -0.01499999687075615,
+        0.0
+      ],
+      "max": [
+        0.030000004917383194,
+        0.015000001527369022,
+        0.012000000104308128
+      ],
+      "size": [
+        0.05999999865889549,
+        0.02999999839812517,
+        0.012000000104308128
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.06,
+      "depth": 0.03,
+      "height": 0.012
+    }
+  },
+  "metadata": {
+    "category": "personal",
+    "room": "entryway",
+    "archetype": "tool",
+    "sourceArchetype": "tool",
+    "nameZh": "钥匙串",
+    "styleVariant": "brushed-metal",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "keys",
+      "metal",
+      "small-prop",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

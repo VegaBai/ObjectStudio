@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-plate-stack",
+  "name": "Plate Stack",
+  "description": "Plate Stack (餐盘叠) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.27,
+    "depth": 0.27,
+    "height": 0.09
+  },
+  "metadata": {
+    "category": "tableware",
+    "room": "kitchen",
+    "archetype": "plate",
+    "sourceArchetype": "plate",
+    "nameZh": "餐盘叠",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "tableware",
+      "stacked",
+      "ceramic",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "plate"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "plate_base",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.135,
+        "depth": 0.0378
+      },
+      "location": [
+        0,
+        0,
+        0.0189
+      ],
+      "material": "soft_white",
+      "segments": 48,
+      "bevel": 0.003024,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "raised_rim",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.1215,
+        "minor_radius": 0.0135
+      },
+      "location": [
+        0,
+        0,
+        0.0765
+      ],
+      "material": "blush_fabric",
+      "segments": 48,
+      "minor_segments": 12,
+      "smooth": true
+    },
+    {
+      "name": "inner_glaze",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0972,
+        "depth": 0.0054
+      },
+      "location": [
+        0,
+        0,
+        0.0522
+      ],
+      "material": "cream_fabric",
+      "segments": 48,
+      "bevel": 0.000432,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

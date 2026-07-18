@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-trash-bin",
+  "name": "Kitchen Trash Bin",
+  "description": "Kitchen Trash Bin (厨房垃圾桶) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:21.099700+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-trash-bin.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-trash-bin.glb",
+    "blend": null,
+    "sha256": "e2b4b0477fc1f10de483acbed7c04b83de413ae09890b98327d040d65b81b772",
+    "bytes": 41936
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.18000000715255737,
+        -0.15000000596046448,
+        0.0
+      ],
+      "max": [
+        0.18000000715255737,
+        0.15000000596046448,
+        0.6200000047683716
+      ],
+      "size": [
+        0.36000001430511475,
+        0.30000001192092896,
+        0.6200000047683716
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.36,
+      "depth": 0.3,
+      "height": 0.62
+    }
+  },
+  "metadata": {
+    "category": "utility",
+    "room": "kitchen",
+    "archetype": "container",
+    "sourceArchetype": "basket",
+    "nameZh": "厨房垃圾桶",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "waste",
+      "utility",
+      "floor",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

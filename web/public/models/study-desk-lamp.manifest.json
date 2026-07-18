@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-desk-lamp",
+  "name": "Desk Lamp",
+  "description": "Desk Lamp (书桌灯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:38.864526+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-desk-lamp.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-desk-lamp.glb",
+    "blend": null,
+    "sha256": "8ee3d5c1ab7dba5a520f19b6b369a6ad909381da9508d1a621daae988ca250f4",
+    "bytes": 56140
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 650,
+    "polygonCount": 654,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.10999999940395355,
+        -0.1599999964237213,
+        0.0
+      ],
+      "max": [
+        0.10999999940395355,
+        0.1599999964237213,
+        0.48000001907348633
+      ],
+      "size": [
+        0.2199999988079071,
+        0.3199999928474426,
+        0.48000001907348633
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.22,
+      "depth": 0.32,
+      "height": 0.48
+    }
+  },
+  "metadata": {
+    "category": "lighting",
+    "room": "study",
+    "archetype": "lamp",
+    "sourceArchetype": "lamp",
+    "nameZh": "书桌灯",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "lighting",
+      "task",
+      "adjustable",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "lamp"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

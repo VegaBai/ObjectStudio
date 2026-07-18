@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-laundry-hamper",
+  "name": "Bedroom Laundry Hamper",
+  "description": "Bedroom Laundry Hamper (卧室脏衣篮) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:29.335496+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-laundry-hamper.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-laundry-hamper.glb",
+    "blend": null,
+    "sha256": "7c5dc575abaa227e0ab10842d630cc3e65f57c61ddf7e76f8aef5e8b9dfd94e9",
+    "bytes": 41956
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.20999999344348907,
+        -0.21000000834465027,
+        0.0
+      ],
+      "max": [
+        0.20999999344348907,
+        0.20999999344348907,
+        0.5799999833106995
+      ],
+      "size": [
+        0.41999998688697815,
+        0.42000000178813934,
+        0.5799999833106995
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.42,
+      "depth": 0.42,
+      "height": 0.58
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "bedroom",
+    "archetype": "container",
+    "sourceArchetype": "basket",
+    "nameZh": "卧室脏衣篮",
+    "styleVariant": "woven-cozy",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "basket",
+      "clothing",
+      "storage",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

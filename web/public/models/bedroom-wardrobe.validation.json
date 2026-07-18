@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:16.730273+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/044-bedroom-wardrobe/models/bedroom-wardrobe.glb",
+  "sourceSpec": "designs/household-200/specs/bedroom-wardrobe.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 72260,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1798,
+    "polygonCount": 1620,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.699999988079071,
+        -0.28999999165534973,
+        0.0
+      ],
+      "max": [
+        0.699999988079071,
+        0.28999999165534973,
+        2.049999952316284
+      ],
+      "size": [
+        1.399999976158142,
+        0.5799999833106995,
+        2.049999952316284
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.4,
+      "actual": 1.399999976158142,
+      "tolerance": 0.041999999999999996
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.58,
+      "actual": 0.5799999833106995,
+      "tolerance": 0.0174
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 2.05,
+      "actual": 2.049999952316284,
+      "tolerance": 0.06149999999999999
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

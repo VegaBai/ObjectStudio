@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-candle-lantern",
+  "name": "Candle Lantern",
+  "description": "Candle Lantern (烛灯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:45.966343+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-candle-lantern.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-candle-lantern.glb",
+    "blend": null,
+    "sha256": "f0f9bd1077b73bb56b053a0b78edc285b6fb610eb02d88d831cc3d740a896ce2",
+    "bytes": 56192
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 650,
+    "polygonCount": 654,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.10999999940395355,
+        -0.10999999940395355,
+        0.0
+      ],
+      "max": [
+        0.10999999940395355,
+        0.10999999940395355,
+        0.3799999952316284
+      ],
+      "size": [
+        0.2199999988079071,
+        0.2199999988079071,
+        0.3799999952316284
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.22,
+      "depth": 0.22,
+      "height": 0.38
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "lamp",
+    "sourceArchetype": "lamp",
+    "nameZh": "烛灯",
+    "styleVariant": "brushed-metal",
+    "complexity": "high",
+    "priority": 4,
+    "tags": [
+      "decor",
+      "lantern",
+      "ambient",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "lamp"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

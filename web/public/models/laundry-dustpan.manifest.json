@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-dustpan",
+  "name": "Dustpan",
+  "description": "Dustpan (簸箕) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:57.937195+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-dustpan.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-dustpan.glb",
+    "blend": null,
+    "sha256": "c85d401e60c39e8687c26f4d896ae7ad5111da06cf8f4f1fcb939b9435be1cef",
+    "bytes": 40680
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 352,
+    "polygonCount": 338,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.1599999964237213,
+        -0.125,
+        0.0
+      ],
+      "max": [
+        0.1599999964237213,
+        0.125,
+        0.07999999821186066
+      ],
+      "size": [
+        0.3199999928474426,
+        0.25,
+        0.07999999821186066
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.32,
+      "depth": 0.25,
+      "height": 0.08
+    }
+  },
+  "metadata": {
+    "category": "cleaning",
+    "room": "laundry",
+    "archetype": "cleaning-tool",
+    "sourceArchetype": "cleaning-tool",
+    "nameZh": "簸箕",
+    "styleVariant": "compact-modern",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "cleaning",
+      "floor",
+      "tool",
+      "laundry",
+      "household-200",
+      "cute-cozy",
+      "cleaning-tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

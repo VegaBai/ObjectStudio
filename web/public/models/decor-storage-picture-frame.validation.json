@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:40.493510+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/186-decor-storage-picture-frame/models/decor-storage-picture-frame.glb",
+  "sourceSpec": "designs/household-200/specs/decor-storage-picture-frame.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 28724,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 3,
+    "meshCount": 2,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 768,
+    "polygonCount": 376,
+    "materialCount": 2,
+    "materials": [
+      "blush_fabric",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.10999999940395355,
+        -0.029999999329447746,
+        0.0
+      ],
+      "max": [
+        0.10999999940395355,
+        0.029999999329447746,
+        0.2800000011920929
+      ],
+      "size": [
+        0.2199999988079071,
+        0.05999999865889549,
+        0.2800000011920929
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.22,
+      "actual": 0.2199999988079071,
+      "tolerance": 0.0066
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.06,
+      "actual": 0.05999999865889549,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.28,
+      "actual": 0.2800000011920929,
+      "tolerance": 0.008400000000000001
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

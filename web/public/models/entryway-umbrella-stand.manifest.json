@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-umbrella-stand",
+  "name": "Umbrella Stand",
+  "description": "Umbrella Stand (伞桶) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:25.420933+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-umbrella-stand.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-umbrella-stand.glb",
+    "blend": null,
+    "sha256": "2ec37c70929493ac0deb085ac465a092b373812dc3381f7502839fec8c3fb120",
+    "bytes": 43208
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.12999999523162842,
+        -0.1300000101327896,
+        0.0
+      ],
+      "max": [
+        0.12999999523162842,
+        0.12999999523162842,
+        0.5199999809265137
+      ],
+      "size": [
+        0.25999999046325684,
+        0.26000000536441803,
+        0.5199999809265137
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.26,
+      "depth": 0.26,
+      "height": 0.52
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "entryway",
+    "archetype": "container",
+    "sourceArchetype": "basket",
+    "nameZh": "伞桶",
+    "styleVariant": "brushed-metal",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "storage",
+      "umbrella",
+      "floor",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-wall-art",
+  "name": "Framed Wall Art",
+  "description": "Framed Wall Art (墙面装饰画) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:38.739533+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-wall-art.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-wall-art.glb",
+    "blend": null,
+    "sha256": "262c6428b272e5bce7419f7314ca5b70ac8ae39bcf697d68afe311b8ac0a76ca",
+    "bytes": 29908
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 192,
+    "polygonCount": 196,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.3499999940395355,
+        -0.019999999552965164,
+        0.0
+      ],
+      "max": [
+        0.3499999940395355,
+        0.019999999552965164,
+        0.5
+      ],
+      "size": [
+        0.699999988079071,
+        0.03999999910593033,
+        0.5
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.7,
+      "depth": 0.04,
+      "height": 0.5
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "frame",
+    "sourceArchetype": "frame",
+    "nameZh": "墙面装饰画",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "decor",
+      "wall",
+      "art",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "frame"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

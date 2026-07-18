@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-candle",
+  "name": "Scented Candle",
+  "description": "Scented Candle (香薰蜡烛) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:45.845809+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-candle.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-candle.glb",
+    "blend": null,
+    "sha256": "9f129d1924884a1dce969c69a924e2f782be7d00056a4a76371c99e44e8b90b5",
+    "bytes": 56196
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 650,
+    "polygonCount": 654,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.04500000178813934,
+        -0.04500000178813934,
+        0.0
+      ],
+      "max": [
+        0.04500000178813934,
+        0.04500000178813934,
+        0.12000000476837158
+      ],
+      "size": [
+        0.09000000357627869,
+        0.09000000357627869,
+        0.12000000476837158
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.09,
+      "depth": 0.09,
+      "height": 0.12
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "lamp",
+    "sourceArchetype": "lamp",
+    "nameZh": "香薰蜡烛",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "decor",
+      "candle",
+      "small-prop",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "lamp"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

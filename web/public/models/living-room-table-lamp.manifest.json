@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-table-lamp",
+  "name": "Table Lamp",
+  "description": "Table Lamp (台灯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:09.399792+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-table-lamp.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-table-lamp.glb",
+    "blend": null,
+    "sha256": "deb494a8def3083137de9bb3ad6e4cffe93a4242c492bbe92f1ae7ffd0056616",
+    "bytes": 56188
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 650,
+    "polygonCount": 654,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.12999999523162842,
+        -0.12999999523162842,
+        0.0
+      ],
+      "max": [
+        0.12999999523162842,
+        0.12999999523162842,
+        0.4599999785423279
+      ],
+      "size": [
+        0.25999999046325684,
+        0.25999999046325684,
+        0.4599999785423279
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.26,
+      "depth": 0.26,
+      "height": 0.46
+    }
+  },
+  "metadata": {
+    "category": "lighting",
+    "room": "living-room",
+    "archetype": "lamp",
+    "sourceArchetype": "lamp",
+    "nameZh": "台灯",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "lighting",
+      "small-prop",
+      "ambient",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "lamp"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

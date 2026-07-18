@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-side-table",
+  "name": "Side Table",
+  "description": "Side Table (边几) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:02.100702+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-side-table.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-side-table.glb",
+    "blend": null,
+    "sha256": "736d054bb9f2982cc304b1e38e4c8b20a75d0a5549428f71dea1c71fbffe31cb",
+    "bytes": 81188
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.2199999988079071,
+        -0.2199999988079071,
+        0.0
+      ],
+      "max": [
+        0.2199999988079071,
+        0.2199999988079071,
+        0.5199999809265137
+      ],
+      "size": [
+        0.4399999976158142,
+        0.4399999976158142,
+        0.5199999809265137
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.44,
+      "depth": 0.44,
+      "height": 0.52
+    }
+  },
+  "metadata": {
+    "category": "surface",
+    "room": "living-room",
+    "archetype": "table",
+    "sourceArchetype": "table",
+    "nameZh": "边几",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "furniture",
+      "wood",
+      "compact",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

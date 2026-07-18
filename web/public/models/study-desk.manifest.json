@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-desk",
+  "name": "Writing Desk",
+  "description": "Writing Desk (书桌) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:38.489005+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-desk.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-desk.glb",
+    "blend": null,
+    "sha256": "4b7a7975d558c12651f3037b25af902c2ca6e1fb0005d146363ef27501338445",
+    "bytes": 81092
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.625,
+        -0.3100000023841858,
+        0.0
+      ],
+      "max": [
+        0.625,
+        0.3100000023841858,
+        0.75
+      ],
+      "size": [
+        1.25,
+        0.6200000047683716,
+        0.75
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.25,
+      "depth": 0.62,
+      "height": 0.75
+    }
+  },
+  "metadata": {
+    "category": "work-surface",
+    "room": "study",
+    "archetype": "table",
+    "sourceArchetype": "desk",
+    "nameZh": "书桌",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "work",
+      "wood",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

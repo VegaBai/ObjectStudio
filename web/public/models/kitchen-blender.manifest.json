@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-blender",
+  "name": "Countertop Blender",
+  "description": "Countertop Blender (料理机) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:05.221193+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-blender.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-blender.glb",
+    "blend": null,
+    "sha256": "373efc49463dc85a4f1f73f4915415ca76d62af5ef214f4b717e34ae61d2ade9",
+    "bytes": 56524
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 554,
+    "polygonCount": 582,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.10000000149011612,
+        -0.10000000149011612,
+        0.0
+      ],
+      "max": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.429999977350235
+      ],
+      "size": [
+        0.20000000298023224,
+        0.20000000298023224,
+        0.429999977350235
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.2,
+      "depth": 0.2,
+      "height": 0.43
+    }
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "kitchen",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "料理机",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "appliance",
+      "food-prep",
+      "countertop",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

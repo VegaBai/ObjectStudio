@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:12.759704+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/137-laundry-cleaning-cloth/models/laundry-cleaning-cloth.glb",
+  "sourceSpec": "designs/household-200/specs/laundry-cleaning-cloth.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 15468,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 2,
+    "meshCount": 1,
+    "materialCount": 1
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 384,
+    "polygonCount": 188,
+    "materialCount": 1,
+    "materials": [
+      "blush_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.14000000059604645,
+        -0.10000000149011612,
+        0.0
+      ],
+      "max": [
+        0.14000000059604645,
+        0.10000000149011612,
+        0.03999999910593033
+      ],
+      "size": [
+        0.2800000011920929,
+        0.20000000298023224,
+        0.03999999910593033
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.28,
+      "actual": 0.2800000011920929,
+      "tolerance": 0.008400000000000001
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.2,
+      "actual": 0.20000000298023224,
+      "tolerance": 0.006
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.04,
+      "actual": 0.03999999910593033,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

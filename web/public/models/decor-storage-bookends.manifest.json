@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-bookends",
+  "name": "Bookend Pair",
+  "description": "Bookend Pair (书挡一对) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:53.259010+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-bookends.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-bookends.glb",
+    "blend": null,
+    "sha256": "648124e6c6cda21aecd915d7579e274ebfd498e30aa25c3a6e7d08a7ad3386a8",
+    "bytes": 30068
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 362,
+    "polygonCount": 386,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.13999997079372406,
+        -0.0599999874830246,
+        0.0
+      ],
+      "max": [
+        0.14000001549720764,
+        0.06000000610947609,
+        0.20000000298023224
+      ],
+      "size": [
+        0.2799999862909317,
+        0.11999999359250069,
+        0.20000000298023224
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.28,
+      "depth": 0.12,
+      "height": 0.2
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "decor-object",
+    "sourceArchetype": "decor-object",
+    "nameZh": "书挡一对",
+    "styleVariant": "brushed-metal",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "books",
+      "pair",
+      "shelf",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "decor-object"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

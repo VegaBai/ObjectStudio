@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "bathroom-toilet",
+  "name": "Toilet",
+  "description": "Toilet (坐便器) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.4,
+    "depth": 0.68,
+    "height": 0.76
+  },
+  "metadata": {
+    "category": "sanitary",
+    "room": "bathroom",
+    "archetype": "sanitary",
+    "sourceArchetype": "sanitary",
+    "nameZh": "坐便器",
+    "styleVariant": "clean-ceramic",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "sanitary",
+      "ceramic",
+      "bathroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "pedestal",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.224,
+          0.34,
+          0.2584
+        ]
+      },
+      "location": [
+        0,
+        -0.034,
+        0.1292
+      ],
+      "material": "soft_white",
+      "bevel": 0.02688,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "bowl",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.4,
+          0.4624,
+          0.2432
+        ]
+      },
+      "location": [
+        0,
+        -0.1088,
+        0.3192
+      ],
+      "material": "soft_white",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "seat",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.368,
+          0.4216,
+          0.1368
+        ]
+      },
+      "location": [
+        0,
+        -0.1088,
+        0.418
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "seat_opening",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.232,
+          0.2584,
+          0.0456
+        ]
+      },
+      "location": [
+        0,
+        -0.1224,
+        0.4788
+      ],
+      "material": "glass",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "tank",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.344,
+          0.2176,
+          0.4864
+        ]
+      },
+      "location": [
+        0,
+        0.2312,
+        0.5168
+      ],
+      "material": "soft_white",
+      "bevel": 0.026112,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "flush",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.072,
+          0.0204,
+          0.0608
+        ]
+      },
+      "location": [
+        0,
+        0.3298,
+        0.6916
+      ],
+      "material": "sage_paint",
+      "bevel": 0.002448,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

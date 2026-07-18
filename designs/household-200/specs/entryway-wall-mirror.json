@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "entryway-wall-mirror",
+  "name": "Entryway Wall Mirror",
+  "description": "Entryway Wall Mirror (玄关镜) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.62,
+    "depth": 0.04,
+    "height": 0.9
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "entryway",
+    "archetype": "mirror",
+    "sourceArchetype": "mirror",
+    "nameZh": "玄关镜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "mirror",
+      "wall",
+      "entryway",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "frame",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.62,
+          0.04,
+          0.9
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.45
+      ],
+      "material": "warm_wood",
+      "bevel": 0.0048,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "inset",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.4836,
+          0.0048,
+          0.702
+        ]
+      },
+      "location": [
+        0,
+        -0.0176,
+        0.45
+      ],
+      "material": "glass",
+      "bevel": 0.000576,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

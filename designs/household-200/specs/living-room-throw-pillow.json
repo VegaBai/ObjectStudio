@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "living-room-throw-pillow",
+  "name": "Throw Pillow",
+  "description": "Throw Pillow (抱枕) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.45,
+    "depth": 0.16,
+    "height": 0.45
+  },
+  "metadata": {
+    "category": "textile",
+    "room": "living-room",
+    "archetype": "cushion",
+    "sourceArchetype": "cushion",
+    "nameZh": "抱枕",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "textile",
+      "soft",
+      "decor",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "cushion"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "cushion",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.45,
+          0.16,
+          0.45
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.225
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

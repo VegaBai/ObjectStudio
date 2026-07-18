@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-table-vase",
+  "name": "Table Vase",
+  "description": "Table Vase (桌面花瓶) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:40.186970+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-table-vase.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-table-vase.glb",
+    "blend": null,
+    "sha256": "0c58f360f05708e4c1f3d0e1d0556e0a8567a635d5be5285db9f5a816aa62045",
+    "bytes": 75872
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1306,
+    "polygonCount": 1256,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.09000000357627869,
+        -0.09000000357627869,
+        0.0
+      ],
+      "max": [
+        0.09000000357627869,
+        0.09000000357627869,
+        0.30000001192092896
+      ],
+      "size": [
+        0.18000000715255737,
+        0.18000000715255737,
+        0.30000001192092896
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.18,
+      "depth": 0.18,
+      "height": 0.3
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "bottle",
+    "sourceArchetype": "vase",
+    "nameZh": "桌面花瓶",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "decor",
+      "ceramic",
+      "tabletop",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "bottle"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

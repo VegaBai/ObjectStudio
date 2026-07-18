@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-sofa",
+  "name": "Loveseat Sofa",
+  "description": "Loveseat Sofa (双人沙发) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:02.039967+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-sofa.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-sofa.glb",
+    "blend": null,
+    "sha256": "9736e11f8f152a6b1fe9187fdf213c819d25238d558877f1c26196ec56c707b8",
+    "bytes": 121712
+  },
+  "geometry": {
+    "meshCount": 9,
+    "vertexCount": 1034,
+    "polygonCount": 1072,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.824999988079071,
+        -0.4099999964237213,
+        0.0
+      ],
+      "max": [
+        0.824999988079071,
+        0.4099999964237213,
+        0.8199999928474426
+      ],
+      "size": [
+        1.649999976158142,
+        0.8199999928474426,
+        0.8199999928474426
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.65,
+      "depth": 0.82,
+      "height": 0.82
+    }
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "living-room",
+    "archetype": "sofa",
+    "sourceArchetype": "sofa",
+    "nameZh": "双人沙发",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "upholstered",
+      "cozy",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "sofa"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

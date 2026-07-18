@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "id": "living-room-armchair",
+  "name": "Lounge Armchair",
+  "description": "Lounge Armchair (休闲扶手椅) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.78,
+    "depth": 0.78,
+    "height": 0.84
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "living-room",
+    "archetype": "chair",
+    "sourceArchetype": "chair",
+    "nameZh": "休闲扶手椅",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "upholstered",
+      "reading",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "chair"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "seat",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.78,
+          0.78,
+          0.1008
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.378
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.012096,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0702,
+          0.0702,
+          0.3276
+        ]
+      },
+      "location": [
+        -0.2964,
+        -0.2808,
+        0.1638
+      ],
+      "material": "warm_wood",
+      "bevel": 0.008424,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0702,
+          0.0702,
+          0.3276
+        ]
+      },
+      "location": [
+        -0.2964,
+        0.2808,
+        0.1638
+      ],
+      "material": "warm_wood",
+      "bevel": 0.008424,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0702,
+          0.0702,
+          0.3276
+        ]
+      },
+      "location": [
+        0.2964,
+        -0.2808,
+        0.1638
+      ],
+      "material": "warm_wood",
+      "bevel": 0.008424,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0702,
+          0.0702,
+          0.3276
+        ]
+      },
+      "location": [
+        0.2964,
+        0.2808,
+        0.1638
+      ],
+      "material": "warm_wood",
+      "bevel": 0.008424,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "back",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.702,
+          0.1248,
+          0.4116
+        ]
+      },
+      "location": [
+        0,
+        0.3276,
+        0.6342
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.014976,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

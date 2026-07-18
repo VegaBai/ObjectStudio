@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-console-table",
+  "name": "Entry Console Table",
+  "description": "Entry Console Table (玄关桌) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:18.094504+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-console-table.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-console-table.glb",
+    "blend": null,
+    "sha256": "5df88fbb9686ea758d3ad21d327bf1ad19fd43f20264cf5d6d5369bfed4f96e6",
+    "bytes": 82460
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.5249999761581421,
+        -0.17499999701976776,
+        0.0
+      ],
+      "max": [
+        0.5249999761581421,
+        0.17499999701976776,
+        0.8199999928474426
+      ],
+      "size": [
+        1.0499999523162842,
+        0.3499999940395355,
+        0.8199999928474426
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.05,
+      "depth": 0.35,
+      "height": 0.82
+    }
+  },
+  "metadata": {
+    "category": "surface",
+    "room": "entryway",
+    "archetype": "table",
+    "sourceArchetype": "table",
+    "nameZh": "玄关桌",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "entryway",
+      "surface",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

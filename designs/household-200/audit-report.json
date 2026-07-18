@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "household-200",
+  "phase": "all",
+  "auditedAt": "2026-07-17T07:32:50.886992+00:00",
+  "inventory": "designs/household-200/inventory.json",
+  "assets": "web/public/models",
+  "passed": true,
+  "checked": {
+    "assets": 200,
+    "catalogHouseholdModels": 200,
+    "catalogRoomGroups": 10,
+    "inventoryItems": 200,
+    "roomGroups": 10,
+    "specs": 200
+  },
+  "errors": [],
+  "warnings": []
+}

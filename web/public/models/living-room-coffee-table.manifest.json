@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-coffee-table",
+  "name": "Coffee Table",
+  "description": "Coffee Table (茶几) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:02.041175+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-coffee-table.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-coffee-table.glb",
+    "blend": null,
+    "sha256": "cd2c2dee48d492fd514d3c63eabdfe855d4eb046c2437ac5c42098987abfe778",
+    "bytes": 82456
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.4749999940395355,
+        -0.2750000059604645,
+        0.0
+      ],
+      "max": [
+        0.4749999940395355,
+        0.2750000059604645,
+        0.4000000059604645
+      ],
+      "size": [
+        0.949999988079071,
+        0.550000011920929,
+        0.4000000059604645
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.95,
+      "depth": 0.55,
+      "height": 0.4
+    }
+  },
+  "metadata": {
+    "category": "surface",
+    "room": "living-room",
+    "archetype": "table",
+    "sourceArchetype": "table",
+    "nameZh": "茶几",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "wood",
+      "centerpiece",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-mop",
+  "name": "Floor Mop",
+  "description": "Floor Mop (拖把) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:03.595432+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-mop.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-mop.glb",
+    "blend": null,
+    "sha256": "43aae24a020165920da59caa4503b05ad52e6df9c7e71dea47e86db2a0ec3ebf",
+    "bytes": 39436
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 352,
+    "polygonCount": 338,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.17000000178813934,
+        -0.05999999865889549,
+        0.0
+      ],
+      "max": [
+        0.17000000178813934,
+        0.05999999865889549,
+        1.399999976158142
+      ],
+      "size": [
+        0.3400000035762787,
+        0.11999999731779099,
+        1.399999976158142
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.34,
+      "depth": 0.12,
+      "height": 1.4
+    }
+  },
+  "metadata": {
+    "category": "cleaning",
+    "room": "laundry",
+    "archetype": "cleaning-tool",
+    "sourceArchetype": "cleaning-tool",
+    "nameZh": "拖把",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "cleaning",
+      "floor",
+      "tool",
+      "laundry",
+      "household-200",
+      "cute-cozy",
+      "cleaning-tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

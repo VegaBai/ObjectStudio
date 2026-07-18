@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "bedroom-full-length-mirror",
+  "name": "Full-length Mirror",
+  "description": "Full-length Mirror (穿衣镜) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.56,
+    "depth": 0.05,
+    "height": 1.65
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "bedroom",
+    "archetype": "mirror",
+    "sourceArchetype": "mirror",
+    "nameZh": "穿衣镜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "mirror",
+      "floor",
+      "dressing",
+      "bedroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "frame",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.56,
+          0.05,
+          1.65
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.825
+      ],
+      "material": "warm_wood",
+      "bevel": 0.006,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "inset",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.4368,
+          0.006,
+          1.287
+        ]
+      },
+      "location": [
+        0,
+        -0.022,
+        0.825
+      ],
+      "material": "glass",
+      "bevel": 0.00072,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

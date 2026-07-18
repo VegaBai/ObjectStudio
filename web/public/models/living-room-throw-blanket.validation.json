@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:18.711378+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/011-living-room-throw-blanket/models/living-room-throw-blanket.glb",
+  "sourceSpec": "designs/household-200/specs/living-room-throw-blanket.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 15464,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 2,
+    "meshCount": 1,
+    "materialCount": 1
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 384,
+    "polygonCount": 188,
+    "materialCount": 1,
+    "materials": [
+      "blush_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.3199999928474426,
+        -0.20999999344348907,
+        0.0
+      ],
+      "max": [
+        0.3199999928474426,
+        0.20999999344348907,
+        0.11999999731779099
+      ],
+      "size": [
+        0.6399999856948853,
+        0.41999998688697815,
+        0.11999999731779099
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.64,
+      "actual": 0.6399999856948853,
+      "tolerance": 0.0192
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.41999998688697815,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.12,
+      "actual": 0.11999999731779099,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

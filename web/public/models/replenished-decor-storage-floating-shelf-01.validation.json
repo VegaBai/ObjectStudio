@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T23:50:46.019955+00:00",
+  "input": "work/collection-stage/20260717T235039105Z/004-replenished-decor-storage-floating-shelf-01/models/replenished-decor-storage-floating-shelf-01.glb",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-decor-storage-floating-shelf-01.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 94388,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 8,
+    "meshCount": 7,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 2688,
+    "polygonCount": 1316,
+    "materialCount": 3,
+    "materials": [
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.3499999940395355,
+        -0.07999999821186066,
+        0.0
+      ],
+      "max": [
+        0.3499999940395355,
+        0.07999999821186066,
+        0.08000000566244125
+      ],
+      "size": [
+        0.699999988079071,
+        0.1599999964237213,
+        0.08000000566244125
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.7,
+      "actual": 0.699999988079071,
+      "tolerance": 0.020999999999999998
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.16,
+      "actual": 0.1599999964237213,
+      "tolerance": 0.0048
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.08,
+      "actual": 0.08000000566244125,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

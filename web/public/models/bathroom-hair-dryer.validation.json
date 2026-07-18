@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:36.127908+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/118-bathroom-hair-dryer/models/bathroom-hair-dryer.glb",
+  "sourceSpec": "designs/household-200/specs/bathroom-hair-dryer.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 58012,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1414,
+    "polygonCount": 1432,
+    "materialCount": 4,
+    "materials": [
+      "blush_fabric",
+      "butter_yellow",
+      "charcoal",
+      "cream_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.11999998986721039,
+        -0.04999999701976776,
+        0.0
+      ],
+      "max": [
+        0.12000000476837158,
+        0.05000000819563866,
+        0.2199999988079071
+      ],
+      "size": [
+        0.23999999463558197,
+        0.10000000521540642,
+        0.2199999988079071
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.24,
+      "actual": 0.23999999463558197,
+      "tolerance": 0.0072
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.1,
+      "actual": 0.10000000521540642,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.22,
+      "actual": 0.2199999988079071,
+      "tolerance": 0.0066
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

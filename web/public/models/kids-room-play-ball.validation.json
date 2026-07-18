@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:25.932178+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/179-kids-room-play-ball/models/kids-room-play-ball.glb",
+  "sourceSpec": "designs/household-200/specs/kids-room-play-ball.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 15516,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 2,
+    "meshCount": 1,
+    "materialCount": 1
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 323,
+    "polygonCount": 528,
+    "materialCount": 1,
+    "materials": [
+      "blush_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.1199999749660492,
+        -0.1199999749660492,
+        0.0
+      ],
+      "max": [
+        0.12000001966953278,
+        0.12000001221895218,
+        0.23999999463558197
+      ],
+      "size": [
+        0.23999999463558197,
+        0.23999998718500137,
+        0.23999999463558197
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.24,
+      "actual": 0.23999999463558197,
+      "tolerance": 0.0072
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.24,
+      "actual": 0.23999998718500137,
+      "tolerance": 0.0072
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.24,
+      "actual": 0.23999999463558197,
+      "tolerance": 0.0072
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

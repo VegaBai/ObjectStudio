@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-iron",
+  "name": "Steam Iron",
+  "description": "Steam Iron (电熨斗) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:49.098353+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-iron.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-iron.glb",
+    "blend": null,
+    "sha256": "bfd349a22db3261412a6a52f0759a9a22c8d0cc7b5c551f6316fd5b24da0d14b",
+    "bytes": 69444
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 650,
+    "polygonCount": 680,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.15000000596046448,
+        -0.06499999761581421,
+        0.0
+      ],
+      "max": [
+        0.15000000596046448,
+        0.06499999761581421,
+        0.1599999964237213
+      ],
+      "size": [
+        0.30000001192092896,
+        0.12999999523162842,
+        0.1599999964237213
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.3,
+      "depth": 0.13,
+      "height": 0.16
+    }
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "laundry",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "电熨斗",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "appliance",
+      "ironing",
+      "handheld",
+      "laundry",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

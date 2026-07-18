@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-coat-hooks",
+  "name": "Wall Coat Hooks",
+  "description": "Wall Coat Hooks (墙面衣钩) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:20.017109+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-coat-hooks.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-coat-hooks.glb",
+    "blend": null,
+    "sha256": "469be1f920c7a0e538cce53986c2e95a5c74dc0a4df1e0415f58e50d2db4192e",
+    "bytes": 70960
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.36000001430511475,
+        -0.04500000178813934,
+        0.0
+      ],
+      "max": [
+        0.36000001430511475,
+        0.04500000178813934,
+        0.18000000715255737
+      ],
+      "size": [
+        0.7200000286102295,
+        0.09000000357627869,
+        0.18000000715255737
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.72,
+      "depth": 0.09,
+      "height": 0.18
+    }
+  },
+  "metadata": {
+    "category": "clothing-storage",
+    "room": "entryway",
+    "archetype": "hanger",
+    "sourceArchetype": "hanger",
+    "nameZh": "墙面衣钩",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "wall",
+      "clothing",
+      "hanger",
+      "entryway",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

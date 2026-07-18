@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "id": "laundry-iron",
+  "name": "Steam Iron",
+  "description": "Steam Iron (电熨斗) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.3,
+    "depth": 0.13,
+    "height": 0.16
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "laundry",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "电熨斗",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "appliance",
+      "ironing",
+      "handheld",
+      "laundry",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "sole",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.3,
+          0.13,
+          0.0288
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0144
+      ],
+      "material": "charcoal",
+      "bevel": 0.003456,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "body",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.246,
+          0.1014,
+          0.0864
+        ]
+      },
+      "location": [
+        -0.009,
+        0,
+        0.0608
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "handle_left",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.03,
+          0.0286,
+          0.08
+        ]
+      },
+      "location": [
+        -0.072,
+        0,
+        0.1072
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.003432,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle_right",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.03,
+          0.0286,
+          0.08
+        ]
+      },
+      "location": [
+        0.072,
+        0,
+        0.1072
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.003432,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle_top",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.174,
+          0.0286,
+          0.0192
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1504
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.002304,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

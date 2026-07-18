@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "dining-pendant-light",
+  "name": "Dining Pendant Light",
+  "description": "Dining Pendant Light (餐厅吊灯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:28.747583+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/dining-pendant-light.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "dining-pendant-light.glb",
+    "blend": null,
+    "sha256": "3ebc2c9327ae7dae0613faf8d0281667491d555c9195dcc115ddedc78f5c6efa",
+    "bytes": 56160
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 650,
+    "polygonCount": 654,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.23999999463558197,
+        -0.23999999463558197,
+        0.0
+      ],
+      "max": [
+        0.23999999463558197,
+        0.23999999463558197,
+        0.42000001668930054
+      ],
+      "size": [
+        0.47999998927116394,
+        0.47999998927116394,
+        0.42000001668930054
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.48,
+      "depth": 0.48,
+      "height": 0.42
+    }
+  },
+  "metadata": {
+    "category": "lighting",
+    "room": "dining",
+    "archetype": "lamp",
+    "sourceArchetype": "lamp",
+    "nameZh": "餐厅吊灯",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "lighting",
+      "ceiling",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "lamp"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

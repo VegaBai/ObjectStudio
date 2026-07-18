@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-desk-organizer",
+  "name": "Desk Organizer",
+  "description": "Desk Organizer (桌面收纳盒) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:00.335807+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-desk-organizer.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-desk-organizer.glb",
+    "blend": null,
+    "sha256": "620f5c3fdf7fbe7c3dc45ef69e80d1d5dee95fe0a820ac08fb8693b738ae81fd",
+    "bytes": 41956
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.14000000059604645,
+        -0.09000000357627869,
+        0.0
+      ],
+      "max": [
+        0.14000000059604645,
+        0.09000000357627869,
+        0.10000000149011612
+      ],
+      "size": [
+        0.2800000011920929,
+        0.18000000715255737,
+        0.10000000149011612
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.28,
+      "depth": 0.18,
+      "height": 0.1
+    }
+  },
+  "metadata": {
+    "category": "stationery",
+    "room": "study",
+    "archetype": "container",
+    "sourceArchetype": "box",
+    "nameZh": "桌面收纳盒",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "organizer",
+      "desk",
+      "stationery",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

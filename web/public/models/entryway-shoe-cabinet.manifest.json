@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-shoe-cabinet",
+  "name": "Shoe Cabinet",
+  "description": "Shoe Cabinet (鞋柜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:18.229065+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-shoe-cabinet.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-shoe-cabinet.glb",
+    "blend": null,
+    "sha256": "7cc511ad6e9a0700768314b56a361fd254737ebe7572cd633e26a99ce0f32fa3",
+    "bytes": 72264
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.5,
+        -0.17499999701976776,
+        0.0
+      ],
+      "max": [
+        0.5,
+        0.17499999701976776,
+        1.0499999523162842
+      ],
+      "size": [
+        1.0,
+        0.3499999940395355,
+        1.0499999523162842
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.0,
+      "depth": 0.35,
+      "height": 1.05
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "entryway",
+    "archetype": "cabinet",
+    "sourceArchetype": "cabinet",
+    "nameZh": "鞋柜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "shoes",
+      "storage",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "cabinet"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bathroom-bathroom-scale",
+  "name": "Bathroom Scale",
+  "description": "Bathroom Scale (体重秤) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:34.334810+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bathroom-bathroom-scale.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bathroom-bathroom-scale.glb",
+    "blend": null,
+    "sha256": "80acae5311cbf5d531e725c7b1240bdf0335fc370edeacf428a1a0a338b4cf6f",
+    "bytes": 59088
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 724,
+    "polygonCount": 772,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.1599999964237213,
+        -0.1599999964237213,
+        0.0
+      ],
+      "max": [
+        0.1599999964237213,
+        0.1599999964237213,
+        0.03500000014901161
+      ],
+      "size": [
+        0.3199999928474426,
+        0.3199999928474426,
+        0.03500000014901161
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.32,
+      "depth": 0.32,
+      "height": 0.035
+    }
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "bathroom",
+    "archetype": "electronics",
+    "sourceArchetype": "electronics",
+    "nameZh": "体重秤",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "appliance",
+      "floor",
+      "measurement",
+      "bathroom",
+      "household-200",
+      "cute-cozy",
+      "electronics"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

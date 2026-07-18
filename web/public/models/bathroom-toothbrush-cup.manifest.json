@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bathroom-toothbrush-cup",
+  "name": "Toothbrush Cup",
+  "description": "Toothbrush Cup (牙刷杯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:21.020138+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bathroom-toothbrush-cup.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bathroom-toothbrush-cup.glb",
+    "blend": null,
+    "sha256": "1aa724591246ed22bb62a80022b4f402673cd23ccd406dd40b6f4d976daa9a12",
+    "bytes": 61716
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1120,
+    "polygonCount": 1044,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.04500000178813934,
+        -0.04500000178813934,
+        0.0
+      ],
+      "max": [
+        0.04500000178813934,
+        0.04500000178813934,
+        0.12000000476837158
+      ],
+      "size": [
+        0.09000000357627869,
+        0.09000000357627869,
+        0.12000000476837158
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.09,
+      "depth": 0.09,
+      "height": 0.12
+    }
+  },
+  "metadata": {
+    "category": "toiletry",
+    "room": "bathroom",
+    "archetype": "cup",
+    "sourceArchetype": "cup",
+    "nameZh": "牙刷杯",
+    "styleVariant": "clean-ceramic",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "toiletry",
+      "organizer",
+      "countertop",
+      "bathroom",
+      "household-200",
+      "cute-cozy",
+      "cup"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

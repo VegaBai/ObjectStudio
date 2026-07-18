@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "bedroom-sleeping-pillow",
+  "name": "Sleeping Pillow",
+  "description": "Sleeping Pillow (睡眠枕) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.68,
+    "depth": 0.42,
+    "height": 0.18
+  },
+  "metadata": {
+    "category": "bedding",
+    "room": "bedroom",
+    "archetype": "cushion",
+    "sourceArchetype": "cushion",
+    "nameZh": "睡眠枕",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "bedding",
+      "soft",
+      "sleep",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "cushion"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "cushion",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.68,
+          0.42,
+          0.18
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.09
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

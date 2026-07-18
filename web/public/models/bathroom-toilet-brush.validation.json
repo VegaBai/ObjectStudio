@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:28.823607+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/114-bathroom-toilet-brush/models/bathroom-toilet-brush.glb",
+  "sourceSpec": "designs/household-200/specs/bathroom-toilet-brush.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 85424,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 7,
+    "meshCount": 6,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 2121,
+    "polygonCount": 2148,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "glass",
+      "soft_white",
+      "terracotta"
+    ],
+    "bounds": {
+      "min": [
+        -0.06499998271465302,
+        -0.06499999016523361,
+        0.0
+      ],
+      "max": [
+        0.0650000050663948,
+        0.06499999761581421,
+        0.42000001668930054
+      ],
+      "size": [
+        0.12999998778104782,
+        0.12999998778104782,
+        0.42000001668930054
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.13,
+      "actual": 0.12999998778104782,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.13,
+      "actual": 0.12999998778104782,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.42000001668930054,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

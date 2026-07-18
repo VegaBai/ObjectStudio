@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:52.465842+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/062-kitchen-oven-range/models/kitchen-oven-range.glb",
+  "sourceSpec": "designs/household-200/specs/kitchen-oven-range.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 104884,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 9,
+    "meshCount": 8,
+    "materialCount": 5
+  },
+  "geometry": {
+    "meshCount": 8,
+    "vertexCount": 2896,
+    "polygonCount": 2528,
+    "materialCount": 5,
+    "materials": [
+      "charcoal",
+      "cream_fabric",
+      "glass",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.3799999952316284,
+        -0.33000001311302185,
+        0.0
+      ],
+      "max": [
+        0.3799999952316284,
+        0.33000001311302185,
+        0.9200004935264587
+      ],
+      "size": [
+        0.7599999904632568,
+        0.6600000262260437,
+        0.9200004935264587
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.76,
+      "actual": 0.7599999904632568,
+      "tolerance": 0.0228
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.66,
+      "actual": 0.6600000262260437,
+      "tolerance": 0.0198
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.92,
+      "actual": 0.9200004935264587,
+      "tolerance": 0.0276
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

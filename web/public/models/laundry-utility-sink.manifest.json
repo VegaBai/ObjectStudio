@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-utility-sink",
+  "name": "Utility Sink",
+  "description": "Utility Sink (洗衣池) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:41.719193+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-utility-sink.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-utility-sink.glb",
+    "blend": null,
+    "sha256": "733776a21b95741e732a6f8773ae235ce339e8a1d9af5ca0ac169057b9e38187",
+    "bytes": 95336
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 768,
+    "polygonCount": 758,
+    "materialCount": 5,
+    "bounds": {
+      "min": [
+        -0.36000001430511475,
+        -0.28999999165534973,
+        0.0
+      ],
+      "max": [
+        0.36000001430511475,
+        0.28999999165534973,
+        0.8999999761581421
+      ],
+      "size": [
+        0.7200000286102295,
+        0.5799999833106995,
+        0.8999999761581421
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.72,
+      "depth": 0.58,
+      "height": 0.9
+    }
+  },
+  "metadata": {
+    "category": "fixture",
+    "room": "laundry",
+    "archetype": "sanitary",
+    "sourceArchetype": "sanitary",
+    "nameZh": "洗衣池",
+    "styleVariant": "clean-ceramic",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "fixture",
+      "laundry",
+      "washing",
+      "household-200",
+      "cute-cozy",
+      "sanitary"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

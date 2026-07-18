@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-kettle",
+  "name": "Electric Kettle",
+  "description": "Electric Kettle (电热水壶) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.22,
+    "depth": 0.18,
+    "height": 0.26
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "kitchen",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "电热水壶",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "appliance",
+      "water",
+      "countertop",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.22,
+          0.18,
+          0.0208
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0104
+      ],
+      "material": "charcoal",
+      "bevel": 0.002496,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "body",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1716,
+          0.1584,
+          0.182
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1118
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "lid",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0504,
+        "depth": 0.0312
+      },
+      "location": [
+        0,
+        0,
+        0.2444
+      ],
+      "material": "sage_paint",
+      "segments": 28,
+      "bevel": 0.002496,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "spout",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0616,
+          0.045,
+          0.052
+        ]
+      },
+      "location": [
+        -0.0748,
+        0,
+        0.1482
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.0054,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle_left",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0176,
+          0.0288,
+          0.1196
+        ]
+      },
+      "location": [
+        0.0814,
+        0,
+        0.1404
+      ],
+      "material": "warm_wood",
+      "bevel": 0.002112,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle_top",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0616,
+          0.0288,
+          0.0208
+        ]
+      },
+      "location": [
+        0.0594,
+        0,
+        0.195
+      ],
+      "material": "warm_wood",
+      "bevel": 0.002496,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

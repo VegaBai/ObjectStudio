@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:05.782680+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/135-laundry-vacuum/models/laundry-vacuum.glb",
+  "sourceSpec": "designs/household-200/specs/laundry-vacuum.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 83016,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 7,
+    "meshCount": 6,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 1981,
+    "polygonCount": 2276,
+    "materialCount": 4,
+    "materials": [
+      "butter_yellow",
+      "charcoal",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.15000000596046448,
+        -0.20999999344348907,
+        0.0
+      ],
+      "max": [
+        0.15000000596046448,
+        0.20999999344348907,
+        0.949999988079071
+      ],
+      "size": [
+        0.30000001192092896,
+        0.41999998688697815,
+        0.949999988079071
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.3,
+      "actual": 0.30000001192092896,
+      "tolerance": 0.009
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.41999998688697815,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.95,
+      "actual": 0.949999988079071,
+      "tolerance": 0.028499999999999998
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

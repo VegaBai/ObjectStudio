@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:47.939783+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/028-study-mouse/models/study-mouse.glb",
+  "sourceSpec": "designs/household-200/specs/study-mouse.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 40872,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 4,
+    "meshCount": 3,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 951,
+    "polygonCount": 1032,
+    "materialCount": 3,
+    "materials": [
+      "charcoal",
+      "cream_fabric",
+      "terracotta"
+    ],
+    "bounds": {
+      "min": [
+        -0.034999992698431015,
+        -0.0599999874830246,
+        0.0
+      ],
+      "max": [
+        0.03500000387430191,
+        0.06000000610947609,
+        0.04000000283122063
+      ],
+      "size": [
+        0.06999999657273293,
+        0.11999999359250069,
+        0.04000000283122063
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.07,
+      "actual": 0.06999999657273293,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.12,
+      "actual": 0.11999999359250069,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.04,
+      "actual": 0.04000000283122063,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

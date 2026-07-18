@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "id": "replenished-bathroom-vanity-cabinet-01",
+  "name": "Bathroom Vanity Cabinet Replenishment 01",
+  "description": "Bathroom Vanity Cabinet Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.46,
+    "depth": 0.32,
+    "height": 0.75
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "bathroom",
+    "archetype": "cabinet",
+    "sourceArchetype": "cabinet",
+    "nameZh": "浴室柜 补充款 01",
+    "styleVariant": "warm-natural-wood-variant-01",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "bathroom",
+      "storage",
+      "vanity-cabinet",
+      "replenishment",
+      "blender-5.2",
+      "cute-cozy",
+      "cabinet",
+      "household-replenishment"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex Object Studio replenishment pipeline",
+    "design_notes": "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+    "collectionId": "household-replenishment"
+  },
+  "materials": {
+    "cream_fabric": {
+      "roughness": 0.84,
+      "metallic": 0.0,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ]
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "metallic": 0.0,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ]
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "metallic": 0.0,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ]
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "metallic": 0.0,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ]
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.46,
+          0.32,
+          0.75
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.375
+      ],
+      "material": "light_wood",
+      "bevel": 0.0384,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "door_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.1932,
+          0.0112,
+          0.615
+        ]
+      },
+      "location": [
+        -0.1058,
+        -0.1544,
+        0.39
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.001344,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "knob_0",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.0115
+      },
+      "location": [
+        -0.03703,
+        -0.1485,
+        0.39
+      ],
+      "material": "warm_wood",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "door_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.1932,
+          0.0112,
+          0.615
+        ]
+      },
+      "location": [
+        0.1058,
+        -0.1544,
+        0.39
+      ],
+      "material": "sage_paint",
+      "bevel": 0.001344,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "knob_1",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.0115
+      },
+      "location": [
+        0.03703,
+        -0.1485,
+        0.39
+      ],
+      "material": "warm_wood",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "dining-soup-bowl",
+  "name": "Soup Bowl",
+  "description": "Soup Bowl (汤碗) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.18,
+    "depth": 0.18,
+    "height": 0.08
+  },
+  "metadata": {
+    "category": "tableware",
+    "room": "dining",
+    "archetype": "bowl",
+    "sourceArchetype": "bowl",
+    "nameZh": "汤碗",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "tableware",
+      "ceramic",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "bowl"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "bowl_body",
+      "primitive": "cone",
+      "dimensions": {
+        "radius1": 0.0324,
+        "radius2": 0.0792,
+        "depth": 0.0608
+      },
+      "location": [
+        0,
+        0,
+        0.0304
+      ],
+      "material": "soft_white",
+      "segments": 48,
+      "bevel": 0.003648,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "bowl_rim",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.081,
+        "minor_radius": 0.009
+      },
+      "location": [
+        0,
+        0,
+        0.071
+      ],
+      "material": "butter_yellow",
+      "segments": 48,
+      "minor_segments": 12,
+      "smooth": true
+    },
+    {
+      "name": "bowl_inside",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0648,
+        "depth": 0.004
+      },
+      "location": [
+        0,
+        0,
+        0.0664
+      ],
+      "material": "cream_fabric",
+      "segments": 48,
+      "bevel": 0.00032,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

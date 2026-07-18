@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "id": "household-200-cozy-dollhouse",
+  "name": "Household 200 Cozy Dollhouse Palette",
+  "version": "1.0.0",
+  "colorSpace": {
+    "authoringHex": "sRGB",
+    "materialArrays": "linear RGBA",
+    "note": "Copy the materials object directly into a model_spec materials field."
+  },
+  "materials": {
+    "warm_wood": {
+      "base_color": [0.658375, 0.323143, 0.144128, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.5
+    },
+    "light_wood": {
+      "base_color": [0.768151, 0.417885, 0.223228, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.48
+    },
+    "dark_wood": {
+      "base_color": [0.223228, 0.099899, 0.059511, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.55
+    },
+    "blush_fabric": {
+      "base_color": [0.854993, 0.287441, 0.304987, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.82
+    },
+    "cream_fabric": {
+      "base_color": [0.896269, 0.775822, 0.55834, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.84
+    },
+    "sage_paint": {
+      "base_color": [0.187821, 0.300544, 0.147027, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.66
+    },
+    "mint_paint": {
+      "base_color": [0.238398, 0.423268, 0.254152, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.64
+    },
+    "forest_green": {
+      "base_color": [0.049707, 0.130136, 0.064803, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.7
+    },
+    "butter_yellow": {
+      "base_color": [0.775822, 0.502886, 0.109462, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.7
+    },
+    "terracotta": {
+      "base_color": [0.48515, 0.130136, 0.072272, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.74
+    },
+    "coral_accent": {
+      "base_color": [0.73791, 0.138432, 0.181164, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.66
+    },
+    "raspberry": {
+      "base_color": [0.48515, 0.064803, 0.124772, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.68
+    },
+    "dusty_rose": {
+      "base_color": [0.57758, 0.187821, 0.226966, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.76
+    },
+    "powder_blue": {
+      "base_color": [0.274677, 0.47932, 0.456411, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.68
+    },
+    "lavender": {
+      "base_color": [0.396755, 0.318547, 0.462077, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.72
+    },
+    "soft_white": {
+      "base_color": [0.896269, 0.775822, 0.55834, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.58
+    },
+    "charcoal": {
+      "base_color": [0.051269, 0.043735, 0.039546, 1.0],
+      "metallic": 0.02,
+      "roughness": 0.62
+    },
+    "glass": {
+      "base_color": [0.274677, 0.47932, 0.456411, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.18
+    },
+    "warm_metal": {
+      "base_color": [0.48515, 0.130136, 0.072272, 1.0],
+      "metallic": 0.62,
+      "roughness": 0.38
+    },
+    "warm_light": {
+      "base_color": [1.0, 0.64448, 0.201556, 1.0],
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "emission_color": [1.0, 0.64448, 0.201556, 1.0],
+      "emission_strength": 1.6
+    }
+  },
+  "tokens": {
+    "sage_background": {
+      "hex": "#879A84",
+      "srgb": [0.529412, 0.603922, 0.517647],
+      "linearRgba": [0.242281, 0.323143, 0.23074, 1.0],
+      "roles": ["viewer-background", "room-background"]
+    },
+    "warm_cream": {
+      "hex": "#D9CC91",
+      "srgb": [0.85098, 0.8, 0.568627],
+      "linearRgba": [0.693872, 0.603827, 0.283149, 1.0],
+      "roles": ["wall", "paint", "ceramic"]
+    },
+    "linen_ivory": {
+      "hex": "#F3E4C5",
+      "srgb": [0.952941, 0.894118, 0.772549],
+      "linearRgba": [0.896269, 0.775822, 0.55834, 1.0],
+      "roles": ["fabric", "bedding", "ceramic", "soft-white"]
+    },
+    "peach_wood": {
+      "hex": "#E3AD82",
+      "srgb": [0.890196, 0.678431, 0.509804],
+      "linearRgba": [0.768151, 0.417885, 0.223228, 1.0],
+      "roles": ["light-wood", "trim"]
+    },
+    "honey_wood": {
+      "hex": "#D49A6A",
+      "srgb": [0.831373, 0.603922, 0.415686],
+      "linearRgba": [0.658375, 0.323143, 0.144128, 1.0],
+      "roles": ["primary-wood", "floor"]
+    },
+    "walnut_wood": {
+      "hex": "#825945",
+      "srgb": [0.509804, 0.34902, 0.270588],
+      "linearRgba": [0.223228, 0.099899, 0.059511, 1.0],
+      "roles": ["dark-wood", "wood-grain", "frame"]
+    },
+    "deep_wood": {
+      "hex": "#5D4034",
+      "srgb": [0.364706, 0.25098, 0.203922],
+      "linearRgba": [0.109462, 0.051269, 0.03434, 1.0],
+      "roles": ["deep-accent", "wood-shadow"]
+    },
+    "blush_pink": {
+      "hex": "#EE9296",
+      "srgb": [0.933333, 0.572549, 0.588235],
+      "linearRgba": [0.854993, 0.287441, 0.304987, 1.0],
+      "roles": ["primary-fabric", "bedroom", "living-room"]
+    },
+    "coral_pink": {
+      "hex": "#DF6876",
+      "srgb": [0.87451, 0.407843, 0.462745],
+      "linearRgba": [0.73791, 0.138432, 0.181164, 1.0],
+      "roles": ["accent", "small-detail"]
+    },
+    "raspberry": {
+      "hex": "#B94863",
+      "srgb": [0.72549, 0.282353, 0.388235],
+      "linearRgba": [0.48515, 0.064803, 0.124772, 1.0],
+      "roles": ["deep-accent", "book-spine"]
+    },
+    "dusty_rose": {
+      "hex": "#C87883",
+      "srgb": [0.784314, 0.470588, 0.513725],
+      "linearRgba": [0.57758, 0.187821, 0.226966, 1.0],
+      "roles": ["secondary-fabric", "bedding"]
+    },
+    "sage_green": {
+      "hex": "#78956B",
+      "srgb": [0.470588, 0.584314, 0.419608],
+      "linearRgba": [0.187821, 0.300544, 0.147027, 1.0],
+      "roles": ["primary-paint", "plant"]
+    },
+    "forest_green": {
+      "hex": "#3F6548",
+      "srgb": [0.247059, 0.396078, 0.282353],
+      "linearRgba": [0.049707, 0.130136, 0.064803, 1.0],
+      "roles": ["plant-shadow", "study-accent"]
+    },
+    "mint_green": {
+      "hex": "#86AE8A",
+      "srgb": [0.52549, 0.682353, 0.541176],
+      "linearRgba": [0.238398, 0.423268, 0.254152, 1.0],
+      "roles": ["secondary-paint", "bathroom"]
+    },
+    "butter_yellow": {
+      "hex": "#E4BC5D",
+      "srgb": [0.894118, 0.737255, 0.364706],
+      "linearRgba": [0.775822, 0.502886, 0.109462, 1.0],
+      "roles": ["sunny-accent", "kitchen"]
+    },
+    "terracotta": {
+      "hex": "#B9654C",
+      "srgb": [0.72549, 0.396078, 0.298039],
+      "linearRgba": [0.48515, 0.130136, 0.072272, 1.0],
+      "roles": ["pottery", "warm-metal-base"]
+    },
+    "powder_blue": {
+      "hex": "#8FB8B4",
+      "srgb": [0.560784, 0.721569, 0.705882],
+      "linearRgba": [0.274677, 0.47932, 0.456411, 1.0],
+      "roles": ["cool-balance", "glass-proxy", "bathroom"]
+    },
+    "lavender": {
+      "hex": "#A999B5",
+      "srgb": [0.662745, 0.6, 0.709804],
+      "linearRgba": [0.396755, 0.318547, 0.462077, 1.0],
+      "roles": ["bedroom-accent", "soft-decor"]
+    },
+    "warm_charcoal": {
+      "hex": "#403B38",
+      "srgb": [0.25098, 0.231373, 0.219608],
+      "linearRgba": [0.051269, 0.043735, 0.039546, 1.0],
+      "roles": ["screen", "rubber", "darkest-value"]
+    },
+    "warm_light": {
+      "hex": "#FFD27C",
+      "srgb": [1.0, 0.823529, 0.486275],
+      "linearRgba": [1.0, 0.64448, 0.201556, 1.0],
+      "roles": ["emission", "lamp-glow"]
+    }
+  },
+  "roomSets": {
+    "living_room": ["warm_wood", "cream_fabric", "blush_fabric", "sage_paint", "butter_yellow"],
+    "study": ["warm_wood", "dark_wood", "forest_green", "powder_blue", "raspberry"],
+    "bedroom": ["soft_white", "blush_fabric", "dusty_rose", "mint_paint", "lavender"],
+    "kitchen_dining": ["soft_white", "sage_paint", "butter_yellow", "terracotta", "charcoal"],
+    "bath_laundry": ["soft_white", "powder_blue", "mint_paint", "warm_wood", "terracotta"]
+  },
+  "modelingDefaults": {
+    "units": "meters",
+    "upAxis": "Z",
+    "frontAxis": "-Y",
+    "origin": "ground_center",
+    "boundsToleranceMeters": 0.003,
+    "boundsRelativeTolerance": 0.025,
+    "visualRatio": {
+      "baseNeutralOrWood": 0.7,
+      "secondaryColor": 0.2,
+      "accentColor": 0.1
+    },
+    "proportions": {
+      "structuralThicknessScaleMin": 1.1,
+      "structuralThicknessScaleMax": 1.25,
+      "controlScaleMin": 1.25,
+      "controlScaleMax": 1.6,
+      "decorativeAsymmetryFractionMin": 0.02,
+      "decorativeAsymmetryFractionMax": 0.08
+    },
+    "bevel": {
+      "widthToThinDimensionRatio": 0.025,
+      "segments": 3,
+      "heroSegments": 4,
+      "tiersMeters": {
+        "small": [0.0015, 0.003],
+        "handheld": [0.003, 0.006],
+        "furniture": [0.008, 0.018],
+        "structural": [0.012, 0.025]
+      }
+    },
+    "primitiveSegments": {
+      "cylinderDefault": 32,
+      "cylinderHero": 48,
+      "smallControlMin": 16,
+      "sphereDefault": [24, 12],
+      "sphereHero": [32, 16],
+      "torusDefault": [32, 8]
+    },
+    "geometry": {
+      "minimumVisibleDetailMeters": 0.004,
+      "minimumFurniturePartMeters": 0.008,
+      "overlapMinMeters": 0.0005,
+      "overlapMaxMeters": 0.002,
+      "materialsPreferred": [2, 4],
+      "materialsMaximum": 6,
+      "meshesMaximum": 64,
+      "verticesMaximum": 20000,
+      "trianglesMaximum": 30000
+    },
+    "woodGrain": {
+      "linesPerPointOneMeter": [2, 4],
+      "lineWidthMeters": [0.004, 0.012],
+      "valueContrastFraction": [0.05, 0.09],
+      "roughnessVariationMaximum": 0.04,
+      "bumpHeightMeters": [0.0001, 0.00025]
+    },
+    "fabric": {
+      "roughnessRange": [0.76, 0.88],
+      "cushionOverlapFraction": [0.03, 0.06],
+      "seamWidthMeters": [0.003, 0.008],
+      "buttonsMaximumPerSurface": 3
+    }
+  },
+  "renderDefaults": {
+    "viewTransform": "AgX",
+    "look": "Medium High Contrast",
+    "exposure": 0.3,
+    "gamma": 1.0,
+    "world": {
+      "token": "sage_background",
+      "strength": 0.35
+    },
+    "camera": {
+      "type": "ORTHO",
+      "azimuthDegrees": 45.0,
+      "elevationDegrees": 32.0,
+      "targetHeightFraction": 0.45,
+      "orthoScaleMultiplier": 1.35,
+      "perspectiveFallbackFocalLengthMm": 70.0
+    },
+    "lights": {
+      "key": {
+        "type": "AREA",
+        "temperatureKelvin": 3600,
+        "powerWatts": 600,
+        "sizeBoundsMultiplier": 2.5,
+        "positionBoundsMultipliers": [3.0, -4.0, 5.0]
+      },
+      "fill": {
+        "type": "AREA",
+        "temperatureKelvin": 5200,
+        "powerWatts": 220,
+        "sizeBoundsMultiplier": 3.0,
+        "positionBoundsMultipliers": [-4.0, -1.0, 3.0]
+      },
+      "rim": {
+        "type": "AREA",
+        "temperatureKelvin": 4300,
+        "powerWatts": 300,
+        "sizeBoundsMultiplier": 2.0,
+        "positionBoundsMultipliers": [1.0, 4.0, 4.0]
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-microwave",
+  "name": "Microwave Oven",
+  "description": "Microwave Oven (微波炉) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:58.024440+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-microwave.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-microwave.glb",
+    "blend": null,
+    "sha256": "f5912bec22df19182125a60b45e90ace1f35a8ff34bbe9bcc42f440802c313f1",
+    "bytes": 57852
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 554,
+    "polygonCount": 582,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.25,
+        -0.20000000298023224,
+        0.0
+      ],
+      "max": [
+        0.25,
+        0.20000000298023224,
+        0.30000001192092896
+      ],
+      "size": [
+        0.5,
+        0.4000000059604645,
+        0.30000001192092896
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.5,
+      "depth": 0.4,
+      "height": 0.3
+    }
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "kitchen",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "微波炉",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "appliance",
+      "heating",
+      "countertop",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

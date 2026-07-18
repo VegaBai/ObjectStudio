@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "id": "living-room-decorative-tray",
+  "name": "Decorative Tray",
+  "description": "Decorative Tray (装饰托盘) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.42,
+    "depth": 0.28,
+    "height": 0.04
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "living-room",
+    "archetype": "plate",
+    "sourceArchetype": "plate",
+    "nameZh": "装饰托盘",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "decor",
+      "organizer",
+      "tabletop",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "plate"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "tray_base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.42,
+          0.28,
+          0.018
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.009
+      ],
+      "material": "soft_white",
+      "bevel": 0.00216,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim_left",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0196,
+          0.28,
+          0.0136
+        ]
+      },
+      "location": [
+        -0.2002,
+        0,
+        0.0332
+      ],
+      "material": "terracotta",
+      "bevel": 0.001632,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim_right",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0196,
+          0.28,
+          0.0136
+        ]
+      },
+      "location": [
+        0.2002,
+        0,
+        0.0332
+      ],
+      "material": "terracotta",
+      "bevel": 0.001632,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim_front",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.3612,
+          0.0196,
+          0.0136
+        ]
+      },
+      "location": [
+        0,
+        -0.1302,
+        0.0332
+      ],
+      "material": "terracotta",
+      "bevel": 0.001632,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim_back",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.3612,
+          0.0196,
+          0.0136
+        ]
+      },
+      "location": [
+        0,
+        0.1302,
+        0.0332
+      ],
+      "material": "terracotta",
+      "bevel": 0.001632,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

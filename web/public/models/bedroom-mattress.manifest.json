@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-mattress",
+  "name": "Mattress",
+  "description": "Mattress (床垫) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:14.175234+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-mattress.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-mattress.glb",
+    "blend": null,
+    "sha256": "db516495a5f6562f825d2740ca517d869e51d94379e8b6e2f207020c0925e4f7",
+    "bytes": 15436
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.7599999904632568,
+        -0.9750000238418579,
+        0.0
+      ],
+      "max": [
+        0.7599999904632568,
+        0.9750000238418579,
+        0.23999999463558197
+      ],
+      "size": [
+        1.5199999809265137,
+        1.9500000476837158,
+        0.23999999463558197
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.52,
+      "depth": 1.95,
+      "height": 0.24
+    }
+  },
+  "metadata": {
+    "category": "bedding",
+    "room": "bedroom",
+    "archetype": "textile",
+    "sourceArchetype": "textile",
+    "nameZh": "床垫",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 1,
+    "tags": [
+      "bedding",
+      "soft",
+      "sleep",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "textile"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

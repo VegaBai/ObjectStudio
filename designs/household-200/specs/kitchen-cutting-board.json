@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-cutting-board",
+  "name": "Cutting Board",
+  "description": "Cutting Board (砧板) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.42,
+    "depth": 0.28,
+    "height": 0.025
+  },
+  "metadata": {
+    "category": "food-prep",
+    "room": "kitchen",
+    "archetype": "tool",
+    "sourceArchetype": "tool",
+    "nameZh": "砧板",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "low",
+    "priority": 2,
+    "tags": [
+      "food-prep",
+      "wood",
+      "countertop",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "board",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.42,
+          0.28,
+          0.025
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0125
+      ],
+      "material": "light_wood",
+      "bevel": 0.003,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle_hole",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0588,
+          0.028,
+          0.002
+        ]
+      },
+      "location": [
+        0.1428,
+        0.0952,
+        0.024
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-drying-rack",
+  "name": "Folding Drying Rack",
+  "description": "Folding Drying Rack (晾衣架) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:43.298283+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-drying-rack.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-drying-rack.glb",
+    "blend": null,
+    "sha256": "b841fd1c5c6ad289032d0377407711e944e85b4e40c0e1cdf6b10bc214a4b257",
+    "bytes": 71980
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.6499999761581421,
+        -0.28999999165534973,
+        0.0
+      ],
+      "max": [
+        0.6499999761581421,
+        0.28999999165534973,
+        1.100000023841858
+      ],
+      "size": [
+        1.2999999523162842,
+        0.5799999833106995,
+        1.100000023841858
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.3,
+      "depth": 0.58,
+      "height": 1.1
+    }
+  },
+  "metadata": {
+    "category": "clothing-care",
+    "room": "laundry",
+    "archetype": "hanger",
+    "sourceArchetype": "hanger",
+    "nameZh": "晾衣架",
+    "styleVariant": "brushed-metal",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "laundry",
+      "drying",
+      "folding",
+      "household-200",
+      "cute-cozy",
+      "hanger"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

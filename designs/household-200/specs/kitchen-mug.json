@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-mug",
+  "name": "Ceramic Mug",
+  "description": "Ceramic Mug (马克杯) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.13,
+    "depth": 0.1,
+    "height": 0.11
+  },
+  "metadata": {
+    "category": "drinkware",
+    "room": "kitchen",
+    "archetype": "cup",
+    "sourceArchetype": "cup",
+    "nameZh": "马克杯",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "drinkware",
+      "ceramic",
+      "handle",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "cup"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "mug_body",
+      "primitive": "cone",
+      "dimensions": {
+        "radius1": 0.041,
+        "radius2": 0.0475,
+        "depth": 0.0968
+      },
+      "location": [
+        -0.015,
+        0,
+        0.0484
+      ],
+      "material": "soft_white",
+      "segments": 40,
+      "bevel": 0.00285,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "mug_rim",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.04615,
+        "minor_radius": 0.00385
+      },
+      "location": [
+        -0.015,
+        0,
+        0.10615
+      ],
+      "material": "blush_fabric",
+      "segments": 40,
+      "minor_segments": 12,
+      "smooth": true
+    },
+    {
+      "name": "mug_inside",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.036,
+        "depth": 0.00495
+      },
+      "location": [
+        -0.015,
+        0,
+        0.1001
+      ],
+      "material": "cream_fabric",
+      "segments": 40,
+      "bevel": 0.000396,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "handle_outer",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0096,
+          0.028,
+          0.0572
+        ]
+      },
+      "location": [
+        0.0602,
+        0,
+        0.055
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.001152,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle_top",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0392,
+          0.028,
+          0.0096
+        ]
+      },
+      "location": [
+        0.0406,
+        0,
+        0.0803
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.001152,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle_bottom",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0392,
+          0.028,
+          0.0096
+        ]
+      },
+      "location": [
+        0.0406,
+        0,
+        0.0297
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.001152,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

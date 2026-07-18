@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "id": "laundry-washer",
+  "name": "Washing Machine",
+  "description": "Washing Machine (洗衣机) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.62,
+    "depth": 0.64,
+    "height": 0.86
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "laundry",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "洗衣机",
+    "styleVariant": "compact-modern",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "appliance",
+      "laundry",
+      "washing",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.62,
+          0.64,
+          0.86
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.43
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.04,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "control_panel",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.5332,
+          0.01664,
+          0.1376
+        ]
+      },
+      "location": [
+        0,
+        -0.31168,
+        0.7052
+      ],
+      "material": "sage_paint",
+      "bevel": 0.001997,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "door_rim",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.3844,
+          0.0288,
+          0.4128
+        ]
+      },
+      "location": [
+        0,
+        -0.3056,
+        0.3956
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "door_glass",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.2976,
+          0.031104,
+          0.3096
+        ]
+      },
+      "location": [
+        0,
+        -0.304448,
+        0.3956
+      ],
+      "material": "glass",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "dial",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.0279
+      },
+      "location": [
+        0.1426,
+        -0.2921,
+        0.7052
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

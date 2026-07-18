@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "bathroom-towel-rack",
+  "name": "Towel Rack",
+  "description": "Towel Rack (毛巾架) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.62,
+    "depth": 0.1,
+    "height": 0.16
+  },
+  "metadata": {
+    "category": "fixture",
+    "room": "bathroom",
+    "archetype": "textile",
+    "sourceArchetype": "fixture",
+    "nameZh": "毛巾架",
+    "styleVariant": "brushed-metal",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "fixture",
+      "wall",
+      "towel",
+      "bathroom",
+      "household-200",
+      "cute-cozy",
+      "textile"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "textile",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.62,
+          0.1,
+          0.16
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.08
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.012,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

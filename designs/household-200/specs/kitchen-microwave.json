@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-microwave",
+  "name": "Microwave Oven",
+  "description": "Microwave Oven (微波炉) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.5,
+    "depth": 0.4,
+    "height": 0.3
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "kitchen",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "微波炉",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "appliance",
+      "heating",
+      "countertop",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.5,
+          0.4,
+          0.3
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.15
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.036,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "window",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.31,
+          0.012,
+          0.204
+        ]
+      },
+      "location": [
+        -0.05,
+        -0.194,
+        0.15
+      ],
+      "material": "glass",
+      "bevel": 0.00144,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "controls",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.09,
+          0.012,
+          0.204
+        ]
+      },
+      "location": [
+        0.18,
+        -0.194,
+        0.15
+      ],
+      "material": "sage_paint",
+      "bevel": 0.00144,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "dial",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.0165
+      },
+      "location": [
+        0.18,
+        -0.1835,
+        0.084
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

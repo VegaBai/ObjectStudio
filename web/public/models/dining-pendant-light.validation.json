@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:13:30.761070+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/084-dining-pendant-light/models/dining-pendant-light.glb",
+  "sourceSpec": "designs/household-200/specs/dining-pendant-light.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 56160,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1383,
+    "polygonCount": 1284,
+    "materialCount": 4,
+    "materials": [
+      "butter_yellow",
+      "sage_paint",
+      "warm_light",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.23999999463558197,
+        -0.23999999463558197,
+        0.0
+      ],
+      "max": [
+        0.23999999463558197,
+        0.23999999463558197,
+        0.42000001668930054
+      ],
+      "size": [
+        0.47999998927116394,
+        0.47999998927116394,
+        0.42000001668930054
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.48,
+      "actual": 0.47999998927116394,
+      "tolerance": 0.0144
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.48,
+      "actual": 0.47999998927116394,
+      "tolerance": 0.0144
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.42000001668930054,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

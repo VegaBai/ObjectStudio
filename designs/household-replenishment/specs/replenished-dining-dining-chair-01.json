@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "id": "replenished-dining-dining-chair-01",
+  "name": "Dining Chair Replenishment 01",
+  "description": "Dining Chair Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.4,
+    "depth": 0.42,
+    "height": 0.82
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "dining",
+    "archetype": "chair",
+    "sourceArchetype": "chair",
+    "nameZh": "餐椅 补充款 01",
+    "styleVariant": "warm-natural-wood-variant-01",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "seating",
+      "dining",
+      "dining-chair",
+      "replenishment",
+      "blender-5.2",
+      "cute-cozy",
+      "chair",
+      "household-replenishment"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex Object Studio replenishment pipeline",
+    "design_notes": "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+    "collectionId": "household-replenishment"
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "metallic": 0.0,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ]
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "metallic": 0.0,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ]
+    }
+  },
+  "parts": [
+    {
+      "name": "seat",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.4,
+          0.42,
+          0.0984
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.369
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.011808,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.036,
+          0.036,
+          0.3198
+        ]
+      },
+      "location": [
+        -0.152,
+        -0.1512,
+        0.1599
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00432,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.036,
+          0.036,
+          0.3198
+        ]
+      },
+      "location": [
+        -0.152,
+        0.1512,
+        0.1599
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00432,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.036,
+          0.036,
+          0.3198
+        ]
+      },
+      "location": [
+        0.152,
+        -0.1512,
+        0.1599
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00432,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.036,
+          0.036,
+          0.3198
+        ]
+      },
+      "location": [
+        0.152,
+        0.1512,
+        0.1599
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00432,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "back",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.36,
+          0.0672,
+          0.4018
+        ]
+      },
+      "location": [
+        0,
+        0.1764,
+        0.6191
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.008064,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

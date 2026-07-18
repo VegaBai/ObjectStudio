@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T23:50:45.777507+00:00",
+  "input": "work/collection-stage/20260717T235039105Z/001-replenished-bathroom-bathtub-01/models/replenished-bathroom-bathtub-01.glb",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-bathroom-bathtub-01.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 110976,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 9,
+    "meshCount": 8,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 8,
+    "vertexCount": 2919,
+    "polygonCount": 2036,
+    "materialCount": 4,
+    "materials": [
+      "charcoal",
+      "cream_fabric",
+      "glass",
+      "soft_white"
+    ],
+    "bounds": {
+      "min": [
+        -0.5099999904632568,
+        -0.2900000214576721,
+        0.0
+      ],
+      "max": [
+        0.5099999904632568,
+        0.2900000214576721,
+        0.5
+      ],
+      "size": [
+        1.0199999809265137,
+        0.5800000429153442,
+        0.5
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.02,
+      "actual": 1.0199999809265137,
+      "tolerance": 0.0306
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.58,
+      "actual": 0.5800000429153442,
+      "tolerance": 0.0174
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.5,
+      "actual": 0.5,
+      "tolerance": 0.015
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

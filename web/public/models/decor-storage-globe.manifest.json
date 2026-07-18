@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-globe",
+  "name": "Desktop Globe",
+  "description": "Desktop Globe (桌面地球仪) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:17:00.908492+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-globe.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-globe.glb",
+    "blend": null,
+    "sha256": "2d89cdca7acdee236081d8d542f4e7e7c4c77863d6015a45dd2bf3ca0be5f299",
+    "bytes": 30076
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 362,
+    "polygonCount": 386,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.14999999105930328,
+        -0.1499999761581421,
+        0.0
+      ],
+      "max": [
+        0.15000003576278687,
+        0.15000002086162567,
+        0.41999998688697815
+      ],
+      "size": [
+        0.30000002682209015,
+        0.29999999701976776,
+        0.41999998688697815
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.3,
+      "depth": 0.3,
+      "height": 0.42
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "decor-object",
+    "sourceArchetype": "decor-object",
+    "nameZh": "桌面地球仪",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 4,
+    "tags": [
+      "decor",
+      "education",
+      "tabletop",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "decor-object"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

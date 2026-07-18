@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "dining-dinner-plate",
+  "name": "Dinner Plate",
+  "description": "Dinner Plate (正餐盘) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:34.823318+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/dining-dinner-plate.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "dining-dinner-plate.glb",
+    "blend": null,
+    "sha256": "fb05c95fb693fdf24d131dff33e48ed989edbb27d8e736948471f01b749c79e7",
+    "bytes": 73096
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1344,
+    "polygonCount": 1252,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.14000000059604645,
+        -0.14000000059604645,
+        0.0
+      ],
+      "max": [
+        0.14000000059604645,
+        0.14000000059604645,
+        0.02800000086426735
+      ],
+      "size": [
+        0.2800000011920929,
+        0.2800000011920929,
+        0.02800000086426735
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.28,
+      "depth": 0.28,
+      "height": 0.028
+    }
+  },
+  "metadata": {
+    "category": "tableware",
+    "room": "dining",
+    "archetype": "plate",
+    "sourceArchetype": "plate",
+    "nameZh": "正餐盘",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "tableware",
+      "ceramic",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "plate"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

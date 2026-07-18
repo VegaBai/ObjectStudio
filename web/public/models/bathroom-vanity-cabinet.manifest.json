@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "bathroom-vanity-cabinet",
+  "name": "Bathroom Vanity Cabinet",
+  "description": "Bathroom Vanity Cabinet (浴室柜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:04.787988+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bathroom-vanity-cabinet.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bathroom-vanity-cabinet.glb",
+    "blend": null,
+    "sha256": "311d237b165d1ee7910e2babb73ae32a8b9fb388c2a2d76068dda177a81f9b10",
+    "bytes": 71020
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.44999998807907104,
+        -0.25,
+        0.0
+      ],
+      "max": [
+        0.44999998807907104,
+        0.25,
+        0.8199999928474426
+      ],
+      "size": [
+        0.8999999761581421,
+        0.5,
+        0.8199999928474426
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.9,
+      "depth": 0.5,
+      "height": 0.82
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "bathroom",
+    "archetype": "cabinet",
+    "sourceArchetype": "cabinet",
+    "nameZh": "浴室柜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "bathroom",
+      "storage",
+      "household-200",
+      "cute-cozy",
+      "cabinet"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

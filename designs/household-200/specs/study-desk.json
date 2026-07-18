@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "study-desk",
+  "name": "Writing Desk",
+  "description": "Writing Desk (书桌) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 1.25,
+    "depth": 0.62,
+    "height": 0.75
+  },
+  "metadata": {
+    "category": "work-surface",
+    "room": "study",
+    "archetype": "table",
+    "sourceArchetype": "desk",
+    "nameZh": "书桌",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "work",
+      "wood",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "top",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          1.25,
+          0.62,
+          0.075
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.7125
+      ],
+      "material": "light_wood",
+      "bevel": 0.009,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0496,
+          0.0496,
+          0.675
+        ]
+      },
+      "location": [
+        -0.5125,
+        -0.2418,
+        0.3375
+      ],
+      "material": "warm_wood",
+      "bevel": 0.005952,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0496,
+          0.0496,
+          0.675
+        ]
+      },
+      "location": [
+        -0.5125,
+        0.2418,
+        0.3375
+      ],
+      "material": "warm_wood",
+      "bevel": 0.005952,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0496,
+          0.0496,
+          0.675
+        ]
+      },
+      "location": [
+        0.5125,
+        -0.2418,
+        0.3375
+      ],
+      "material": "warm_wood",
+      "bevel": 0.005952,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0496,
+          0.0496,
+          0.675
+        ]
+      },
+      "location": [
+        0.5125,
+        0.2418,
+        0.3375
+      ],
+      "material": "warm_wood",
+      "bevel": 0.005952,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "apron",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          1.025,
+          0.0744,
+          0.075
+        ]
+      },
+      "location": [
+        0,
+        0.217,
+        0.6375
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.008928,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

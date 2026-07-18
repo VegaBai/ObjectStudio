@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "bathroom-wall-mirror",
+  "name": "Bathroom Wall Mirror",
+  "description": "Bathroom Wall Mirror (浴室镜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:12.225796+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bathroom-wall-mirror.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bathroom-wall-mirror.glb",
+    "blend": null,
+    "sha256": "caeb8ac83249e854c8acc43a2deda36f13c1c8e719494b10b9dd1e18560e1e20",
+    "bytes": 28652
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 192,
+    "polygonCount": 196,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.36000001430511475,
+        -0.019999999552965164,
+        0.0
+      ],
+      "max": [
+        0.36000001430511475,
+        0.019999999552965164,
+        0.8199999928474426
+      ],
+      "size": [
+        0.7200000286102295,
+        0.03999999910593033,
+        0.8199999928474426
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.72,
+      "depth": 0.04,
+      "height": 0.82
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "bathroom",
+    "archetype": "mirror",
+    "sourceArchetype": "mirror",
+    "nameZh": "浴室镜",
+    "styleVariant": "compact-modern",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "mirror",
+      "wall",
+      "bathroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

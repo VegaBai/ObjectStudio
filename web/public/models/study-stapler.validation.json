@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:54.826043+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/031-study-stapler/models/study-stapler.glb",
+  "sourceSpec": "designs/household-200/specs/study-stapler.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 56540,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1475,
+    "polygonCount": 1092,
+    "materialCount": 4,
+    "materials": [
+      "butter_yellow",
+      "charcoal",
+      "glass",
+      "terracotta"
+    ],
+    "bounds": {
+      "min": [
+        -0.019999999552965164,
+        -0.07000000029802322,
+        0.0
+      ],
+      "max": [
+        0.019999999552965164,
+        0.07000000029802322,
+        0.06000000238418579
+      ],
+      "size": [
+        0.03999999910593033,
+        0.14000000059604645,
+        0.06000000238418579
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.04,
+      "actual": 0.03999999910593033,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.14,
+      "actual": 0.14000000059604645,
+      "tolerance": 0.004200000000000001
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.06,
+      "actual": 0.06000000238418579,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

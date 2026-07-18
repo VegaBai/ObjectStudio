@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-decorative-tray",
+  "name": "Decorative Tray",
+  "description": "Decorative Tray (装饰托盘) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:31.424083+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-decorative-tray.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-decorative-tray.glb",
+    "blend": null,
+    "sha256": "663fac0b48c72d763dda53d2685e07e663bce054863d3f20db820b045ffeea76",
+    "bytes": 69204
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 480,
+    "polygonCount": 490,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.21000000834465027,
+        -0.14000000059604645,
+        0.0
+      ],
+      "max": [
+        0.21000000834465027,
+        0.14000000059604645,
+        0.03999999910593033
+      ],
+      "size": [
+        0.42000001668930054,
+        0.2800000011920929,
+        0.03999999910593033
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.42,
+      "depth": 0.28,
+      "height": 0.04
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "living-room",
+    "archetype": "plate",
+    "sourceArchetype": "plate",
+    "nameZh": "装饰托盘",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "decor",
+      "organizer",
+      "tabletop",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "plate"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

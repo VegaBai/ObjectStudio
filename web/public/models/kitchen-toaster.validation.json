@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:13:00.804418+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/068-kitchen-toaster/models/kitchen-toaster.glb",
+  "sourceSpec": "designs/household-200/specs/kitchen-toaster.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 56224,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1475,
+    "polygonCount": 1092,
+    "materialCount": 2,
+    "materials": [
+      "butter_yellow",
+      "charcoal"
+    ],
+    "bounds": {
+      "min": [
+        -0.15000000596046448,
+        -0.09000000357627869,
+        0.0
+      ],
+      "max": [
+        0.15000000596046448,
+        0.09000000357627869,
+        0.20000000298023224
+      ],
+      "size": [
+        0.30000001192092896,
+        0.18000000715255737,
+        0.20000000298023224
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.3,
+      "actual": 0.30000001192092896,
+      "tolerance": 0.009
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.18,
+      "actual": 0.18000000715255737,
+      "tolerance": 0.005399999999999999
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.2,
+      "actual": 0.20000000298023224,
+      "tolerance": 0.006
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

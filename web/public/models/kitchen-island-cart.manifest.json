@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-island-cart",
+  "name": "Kitchen Island Cart",
+  "description": "Kitchen Island Cart (厨房岛台车) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:57.955242+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-island-cart.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-island-cart.glb",
+    "blend": null,
+    "sha256": "938ced68b4a8a9cf529d81ed21cd59e69092487019189300861deacde83647cf",
+    "bytes": 82444
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.5249999761581421,
+        -0.28999999165534973,
+        0.0
+      ],
+      "max": [
+        0.5249999761581421,
+        0.28999999165534973,
+        0.9000000357627869
+      ],
+      "size": [
+        1.0499999523162842,
+        0.5799999833106995,
+        0.9000000357627869
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.05,
+      "depth": 0.58,
+      "height": 0.9
+    }
+  },
+  "metadata": {
+    "category": "work-surface",
+    "room": "kitchen",
+    "archetype": "table",
+    "sourceArchetype": "table",
+    "nameZh": "厨房岛台车",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "furniture",
+      "prep",
+      "mobile",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

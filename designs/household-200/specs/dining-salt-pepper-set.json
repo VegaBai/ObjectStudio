@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "id": "dining-salt-pepper-set",
+  "name": "Salt and Pepper Set",
+  "description": "Salt and Pepper Set (盐胡椒瓶组) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.12,
+    "depth": 0.06,
+    "height": 0.12
+  },
+  "metadata": {
+    "category": "tableware",
+    "room": "dining",
+    "archetype": "bottle",
+    "sourceArchetype": "bottle",
+    "nameZh": "盐胡椒瓶组",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "seasoning",
+      "pair",
+      "tabletop",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "bottle"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "salt_body",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.03,
+        "depth": 0.0984
+      },
+      "location": [
+        -0.03,
+        0,
+        0.0492
+      ],
+      "material": "soft_white",
+      "segments": 32,
+      "bevel": 0.0024,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "salt_cap",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0246,
+        "depth": 0.0216
+      },
+      "location": [
+        -0.03,
+        0,
+        0.1092
+      ],
+      "material": "charcoal",
+      "segments": 32,
+      "bevel": 0.001728,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "pepper_body",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.03,
+        "depth": 0.0984
+      },
+      "location": [
+        0.03,
+        0,
+        0.0492
+      ],
+      "material": "terracotta",
+      "segments": 32,
+      "bevel": 0.0024,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "pepper_cap",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0246,
+        "depth": 0.0216
+      },
+      "location": [
+        0.03,
+        0,
+        0.1092
+      ],
+      "material": "charcoal",
+      "segments": 32,
+      "bevel": 0.001728,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

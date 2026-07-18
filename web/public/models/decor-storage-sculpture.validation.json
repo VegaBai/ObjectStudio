@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:49.431694+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/192-decor-storage-sculpture/models/decor-storage-sculpture.glb",
+  "sourceSpec": "designs/household-200/specs/decor-storage-sculpture.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 30092,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 3,
+    "meshCount": 2,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 707,
+    "polygonCount": 716,
+    "materialCount": 2,
+    "materials": [
+      "terracotta",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.08999998867511749,
+        -0.06999998539686203,
+        0.0
+      ],
+      "max": [
+        0.09000001847743988,
+        0.07000000774860382,
+        0.30000001192092896
+      ],
+      "size": [
+        0.18000000715255737,
+        0.13999999314546585,
+        0.30000001192092896
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.18,
+      "actual": 0.18000000715255737,
+      "tolerance": 0.005399999999999999
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.14,
+      "actual": 0.13999999314546585,
+      "tolerance": 0.004200000000000001
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.3,
+      "actual": 0.30000001192092896,
+      "tolerance": 0.009
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "id": "entryway-console-table",
+  "name": "Entry Console Table",
+  "description": "Entry Console Table (玄关桌) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 1.05,
+    "depth": 0.35,
+    "height": 0.82
+  },
+  "metadata": {
+    "category": "surface",
+    "room": "entryway",
+    "archetype": "table",
+    "sourceArchetype": "table",
+    "nameZh": "玄关桌",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "entryway",
+      "surface",
+      "household-200",
+      "cute-cozy",
+      "table"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "top",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          1.05,
+          0.35,
+          0.082
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.779
+      ],
+      "material": "light_wood",
+      "bevel": 0.00984,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.028,
+          0.028,
+          0.738
+        ]
+      },
+      "location": [
+        -0.4305,
+        -0.1365,
+        0.369
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00336,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_0_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.028,
+          0.028,
+          0.738
+        ]
+      },
+      "location": [
+        -0.4305,
+        0.1365,
+        0.369
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00336,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.028,
+          0.028,
+          0.738
+        ]
+      },
+      "location": [
+        0.4305,
+        -0.1365,
+        0.369
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00336,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_1_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.028,
+          0.028,
+          0.738
+        ]
+      },
+      "location": [
+        0.4305,
+        0.1365,
+        0.369
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00336,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "apron",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.861,
+          0.042,
+          0.082
+        ]
+      },
+      "location": [
+        0,
+        0.1225,
+        0.697
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.00504,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

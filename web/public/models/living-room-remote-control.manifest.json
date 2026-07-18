@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-remote-control",
+  "name": "Remote Control",
+  "description": "Remote Control (遥控器) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:24.107548+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-remote-control.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-remote-control.glb",
+    "blend": null,
+    "sha256": "f72f4d562d990411a4bdc8972837495992a1a47b05f5a8ca1e244d6500e766c0",
+    "bytes": 73604
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1160,
+    "polygonCount": 1250,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.02500000037252903,
+        -0.09000000357627869,
+        0.0
+      ],
+      "max": [
+        0.02500000037252903,
+        0.09000000357627869,
+        0.02500000037252903
+      ],
+      "size": [
+        0.05000000074505806,
+        0.18000000715255737,
+        0.02500000037252903
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.05,
+      "depth": 0.18,
+      "height": 0.025
+    }
+  },
+  "metadata": {
+    "category": "electronics",
+    "room": "living-room",
+    "archetype": "electronics",
+    "sourceArchetype": "electronics",
+    "nameZh": "遥控器",
+    "styleVariant": "compact-modern",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "electronics",
+      "handheld",
+      "small-prop",
+      "living-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

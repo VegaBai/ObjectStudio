@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-indoor-plant",
+  "name": "Indoor Floor Plant",
+  "description": "Indoor Floor Plant (大型绿植) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:24.116770+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-indoor-plant.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-indoor-plant.glb",
+    "blend": null,
+    "sha256": "db7144159a3d0d4cfb4a5971799ac91010c85299bced7e0ce4207d9264760a10",
+    "bytes": 98300
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 1586,
+    "polygonCount": 1680,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.28999996185302734,
+        -0.28999996185302734,
+        0.0
+      ],
+      "max": [
+        0.2900000214576721,
+        0.2900000214576721,
+        1.149999976158142
+      ],
+      "size": [
+        0.5799999833106995,
+        0.5799999833106995,
+        1.149999976158142
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.58,
+      "depth": 0.58,
+      "height": 1.15
+    }
+  },
+  "metadata": {
+    "category": "greenery",
+    "room": "living-room",
+    "archetype": "plant",
+    "sourceArchetype": "plant",
+    "nameZh": "大型绿植",
+    "styleVariant": "organic-greenery",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "plant",
+      "foliage",
+      "floor",
+      "living-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

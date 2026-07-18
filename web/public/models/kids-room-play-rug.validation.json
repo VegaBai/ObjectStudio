@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:03.809225+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/166-kids-room-play-rug/models/kids-room-play-rug.glb",
+  "sourceSpec": "designs/household-200/specs/kids-room-play-rug.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 15416,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 2,
+    "meshCount": 1,
+    "materialCount": 1
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 384,
+    "polygonCount": 188,
+    "materialCount": 1,
+    "materials": [
+      "blush_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.800000011920929,
+        -0.625,
+        0.0
+      ],
+      "max": [
+        0.800000011920929,
+        0.625,
+        0.02500000037252903
+      ],
+      "size": [
+        1.600000023841858,
+        1.25,
+        0.02500000037252903
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.6,
+      "actual": 1.600000023841858,
+      "tolerance": 0.048
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 1.25,
+      "actual": 1.25,
+      "tolerance": 0.0375
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.025,
+      "actual": 0.02500000037252903,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

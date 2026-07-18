@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-wall-mirror",
+  "name": "Entryway Wall Mirror",
+  "description": "Entryway Wall Mirror (玄关镜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:27.230750+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-wall-mirror.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-wall-mirror.glb",
+    "blend": null,
+    "sha256": "1d83d623907cf39784ae99c8d12ce8acad49fcdf5e8fbb8f5df0569412477ffa",
+    "bytes": 29916
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 192,
+    "polygonCount": 196,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.3100000023841858,
+        -0.019999999552965164,
+        0.0
+      ],
+      "max": [
+        0.3100000023841858,
+        0.019999999552965164,
+        0.8999999761581421
+      ],
+      "size": [
+        0.6200000047683716,
+        0.03999999910593033,
+        0.8999999761581421
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.62,
+      "depth": 0.04,
+      "height": 0.9
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "entryway",
+    "archetype": "mirror",
+    "sourceArchetype": "mirror",
+    "nameZh": "玄关镜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "mirror",
+      "wall",
+      "entryway",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

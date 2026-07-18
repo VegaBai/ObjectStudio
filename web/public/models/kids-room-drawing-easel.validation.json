@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:18.505366+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/173-kids-room-drawing-easel/models/kids-room-drawing-easel.glb",
+  "sourceSpec": "designs/household-200/specs/kids-room-drawing-easel.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 28692,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 3,
+    "meshCount": 2,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 768,
+    "polygonCount": 376,
+    "materialCount": 2,
+    "materials": [
+      "blush_fabric",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.28999999165534973,
+        -0.27000001072883606,
+        0.0
+      ],
+      "max": [
+        0.28999999165534973,
+        0.27000001072883606,
+        1.0499999523162842
+      ],
+      "size": [
+        0.5799999833106995,
+        0.5400000214576721,
+        1.0499999523162842
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.58,
+      "actual": 0.5799999833106995,
+      "tolerance": 0.0174
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.54,
+      "actual": 0.5400000214576721,
+      "tolerance": 0.0162
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.05,
+      "actual": 1.0499999523162842,
+      "tolerance": 0.0315
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

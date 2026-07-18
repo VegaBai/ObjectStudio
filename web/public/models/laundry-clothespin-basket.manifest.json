@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-clothespin-basket",
+  "name": "Clothespin Basket",
+  "description": "Clothespin Basket (衣夹篮) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:56.394559+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-clothespin-basket.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-clothespin-basket.glb",
+    "blend": null,
+    "sha256": "7962e773d43089f5ca11ec6fc7fb82a6f611c5aaa9aa7e22184c17a4c3606800",
+    "bytes": 41960
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.11999999731779099,
+        -0.09000000357627869,
+        0.0
+      ],
+      "max": [
+        0.11999999731779099,
+        0.09000000357627869,
+        0.15000000596046448
+      ],
+      "size": [
+        0.23999999463558197,
+        0.18000000715255737,
+        0.15000000596046448
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.24,
+      "depth": 0.18,
+      "height": 0.15
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "laundry",
+    "archetype": "container",
+    "sourceArchetype": "basket",
+    "nameZh": "衣夹篮",
+    "styleVariant": "woven-cozy",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "basket",
+      "clothespins",
+      "small-prop",
+      "laundry",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

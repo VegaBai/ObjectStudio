@@ -1,0 +1,180 @@
+{
+    "schemaVersion":  1,
+    "runId":  "20260717T235039105Z",
+    "inventory":  "designs/household-replenishment/inventory.json",
+    "startedAt":  "2026-07-17T23:50:39.1053779Z",
+    "completedAt":  "2026-07-17T23:50:53.1241065Z",
+    "durationSeconds":  14.019,
+    "parallelism":  4,
+    "resume":  false,
+    "allowMissingSpecs":  false,
+    "filters":  {
+                    "ids":  null,
+                    "rooms":  null
+                },
+    "inventoryCount":  7,
+    "selectedCount":  7,
+    "counts":  {
+                   "total":  7,
+                   "success":  7,
+                   "skipped":  0,
+                   "missing":  0,
+                   "failed":  0
+               },
+    "items":  [
+                  {
+                      "index":  0,
+                      "id":  "replenished-bathroom-bathtub-01",
+                      "name":  "Bathtub Replenishment 01",
+                      "room":  [
+                                   "bathroom"
+                               ],
+                      "specPath":  "designs/household-replenishment/specs/replenished-bathroom-bathtub-01.json",
+                      "status":  "success",
+                      "startedAt":  "2026-07-17T23:50:39.4235500Z",
+                      "completedAt":  "2026-07-17T23:50:45.9916743Z",
+                      "durationSeconds":  6.568,
+                      "exitCode":  0,
+                      "logPath":  "work/collection-logs/001-replenished-bathroom-bathtub-01.log",
+                      "artifacts":  [
+                                        "web/public/models/replenished-bathroom-bathtub-01-blueprint.svg",
+                                        "web/public/models/replenished-bathroom-bathtub-01.glb",
+                                        "web/public/models/replenished-bathroom-bathtub-01.manifest.json",
+                                        "web/public/models/replenished-bathroom-bathtub-01.validation.json"
+                                    ],
+                      "error":  ""
+                  },
+                  {
+                      "index":  1,
+                      "id":  "replenished-bathroom-toilet-01",
+                      "name":  "Toilet Replenishment 01",
+                      "room":  [
+                                   "bathroom"
+                               ],
+                      "specPath":  "designs/household-replenishment/specs/replenished-bathroom-toilet-01.json",
+                      "status":  "success",
+                      "startedAt":  "2026-07-17T23:50:39.4794461Z",
+                      "completedAt":  "2026-07-17T23:50:46.0258165Z",
+                      "durationSeconds":  6.546,
+                      "exitCode":  0,
+                      "logPath":  "work/collection-logs/002-replenished-bathroom-toilet-01.log",
+                      "artifacts":  [
+                                        "web/public/models/replenished-bathroom-toilet-01-blueprint.svg",
+                                        "web/public/models/replenished-bathroom-toilet-01.glb",
+                                        "web/public/models/replenished-bathroom-toilet-01.manifest.json",
+                                        "web/public/models/replenished-bathroom-toilet-01.validation.json"
+                                    ],
+                      "error":  ""
+                  },
+                  {
+                      "index":  2,
+                      "id":  "replenished-dining-dining-chair-01",
+                      "name":  "Dining Chair Replenishment 01",
+                      "room":  [
+                                   "dining"
+                               ],
+                      "specPath":  "designs/household-replenishment/specs/replenished-dining-dining-chair-01.json",
+                      "status":  "success",
+                      "startedAt":  "2026-07-17T23:50:39.5482788Z",
+                      "completedAt":  "2026-07-17T23:50:46.1156794Z",
+                      "durationSeconds":  6.567,
+                      "exitCode":  0,
+                      "logPath":  "work/collection-logs/003-replenished-dining-dining-chair-01.log",
+                      "artifacts":  [
+                                        "web/public/models/replenished-dining-dining-chair-01-blueprint.svg",
+                                        "web/public/models/replenished-dining-dining-chair-01.glb",
+                                        "web/public/models/replenished-dining-dining-chair-01.manifest.json",
+                                        "web/public/models/replenished-dining-dining-chair-01.validation.json"
+                                    ],
+                      "error":  ""
+                  },
+                  {
+                      "index":  3,
+                      "id":  "replenished-decor-storage-floating-shelf-01",
+                      "name":  "Floating Shelf Replenishment 01",
+                      "room":  [
+                                   "decor-storage"
+                               ],
+                      "specPath":  "designs/household-replenishment/specs/replenished-decor-storage-floating-shelf-01.json",
+                      "status":  "success",
+                      "startedAt":  "2026-07-17T23:50:39.5937199Z",
+                      "completedAt":  "2026-07-17T23:50:46.2289204Z",
+                      "durationSeconds":  6.635,
+                      "exitCode":  0,
+                      "logPath":  "work/collection-logs/004-replenished-decor-storage-floating-shelf-01.log",
+                      "artifacts":  [
+                                        "web/public/models/replenished-decor-storage-floating-shelf-01-blueprint.svg",
+                                        "web/public/models/replenished-decor-storage-floating-shelf-01.glb",
+                                        "web/public/models/replenished-decor-storage-floating-shelf-01.manifest.json",
+                                        "web/public/models/replenished-decor-storage-floating-shelf-01.validation.json"
+                                    ],
+                      "error":  ""
+                  },
+                  {
+                      "index":  4,
+                      "id":  "replenished-bathroom-vanity-cabinet-01",
+                      "name":  "Bathroom Vanity Cabinet Replenishment 01",
+                      "room":  [
+                                   "bathroom"
+                               ],
+                      "specPath":  "designs/household-replenishment/specs/replenished-bathroom-vanity-cabinet-01.json",
+                      "status":  "success",
+                      "startedAt":  "2026-07-17T23:50:46.2823039Z",
+                      "completedAt":  "2026-07-17T23:50:52.8503661Z",
+                      "durationSeconds":  6.568,
+                      "exitCode":  0,
+                      "logPath":  "work/collection-logs/005-replenished-bathroom-vanity-cabinet-01.log",
+                      "artifacts":  [
+                                        "web/public/models/replenished-bathroom-vanity-cabinet-01-blueprint.svg",
+                                        "web/public/models/replenished-bathroom-vanity-cabinet-01.glb",
+                                        "web/public/models/replenished-bathroom-vanity-cabinet-01.manifest.json",
+                                        "web/public/models/replenished-bathroom-vanity-cabinet-01.validation.json"
+                                    ],
+                      "error":  ""
+                  },
+                  {
+                      "index":  5,
+                      "id":  "replenished-bathroom-sink-basin-01",
+                      "name":  "Wash Basin Replenishment 01",
+                      "room":  [
+                                   "bathroom"
+                               ],
+                      "specPath":  "designs/household-replenishment/specs/replenished-bathroom-sink-basin-01.json",
+                      "status":  "success",
+                      "startedAt":  "2026-07-17T23:50:46.4080652Z",
+                      "completedAt":  "2026-07-17T23:50:52.9563908Z",
+                      "durationSeconds":  6.548,
+                      "exitCode":  0,
+                      "logPath":  "work/collection-logs/006-replenished-bathroom-sink-basin-01.log",
+                      "artifacts":  [
+                                        "web/public/models/replenished-bathroom-sink-basin-01-blueprint.svg",
+                                        "web/public/models/replenished-bathroom-sink-basin-01.glb",
+                                        "web/public/models/replenished-bathroom-sink-basin-01.manifest.json",
+                                        "web/public/models/replenished-bathroom-sink-basin-01.validation.json"
+                                    ],
+                      "error":  ""
+                  },
+                  {
+                      "index":  6,
+                      "id":  "replenished-bedroom-wardrobe-01",
+                      "name":  "Bedroom Wardrobe Replenishment 01",
+                      "room":  [
+                                   "bedroom"
+                               ],
+                      "specPath":  "designs/household-replenishment/specs/replenished-bedroom-wardrobe-01.json",
+                      "status":  "success",
+                      "startedAt":  "2026-07-17T23:50:46.5056558Z",
+                      "completedAt":  "2026-07-17T23:50:53.0943248Z",
+                      "durationSeconds":  6.589,
+                      "exitCode":  0,
+                      "logPath":  "work/collection-logs/007-replenished-bedroom-wardrobe-01.log",
+                      "artifacts":  [
+                                        "web/public/models/replenished-bedroom-wardrobe-01-blueprint.svg",
+                                        "web/public/models/replenished-bedroom-wardrobe-01.glb",
+                                        "web/public/models/replenished-bedroom-wardrobe-01.manifest.json",
+                                        "web/public/models/replenished-bedroom-wardrobe-01.validation.json"
+                                    ],
+                      "error":  ""
+                  }
+              ]
+}

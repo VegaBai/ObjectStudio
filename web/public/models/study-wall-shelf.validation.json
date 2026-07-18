@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:01.911025+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/035-study-wall-shelf/models/study-wall-shelf.glb",
+  "sourceSpec": "designs/household-200/specs/study-wall-shelf.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 96644,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 8,
+    "meshCount": 7,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 2688,
+    "polygonCount": 1316,
+    "materialCount": 3,
+    "materials": [
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.44999998807907104,
+        -0.10999999940395355,
+        0.0
+      ],
+      "max": [
+        0.44999998807907104,
+        0.10999999940395355,
+        0.08000000566244125
+      ],
+      "size": [
+        0.8999999761581421,
+        0.2199999988079071,
+        0.08000000566244125
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.9,
+      "actual": 0.8999999761581421,
+      "tolerance": 0.027
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.22,
+      "actual": 0.2199999988079071,
+      "tolerance": 0.0066
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.08,
+      "actual": 0.08000000566244125,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

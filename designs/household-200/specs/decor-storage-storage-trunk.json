@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "decor-storage-storage-trunk",
+  "name": "Storage Trunk",
+  "description": "Storage Trunk (收纳箱凳) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.9,
+    "depth": 0.48,
+    "height": 0.48
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "decor-storage",
+    "archetype": "container",
+    "sourceArchetype": "box",
+    "nameZh": "收纳箱凳",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "storage",
+      "furniture",
+      "lidded",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.9,
+          0.48,
+          0.48
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.24
+      ],
+      "material": "light_wood",
+      "bevel": 0.04,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.846,
+          0.4512,
+          0.0576
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.4512
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.006912,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "label",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.414,
+          0.012,
+          0.1056
+        ]
+      },
+      "location": [
+        0,
+        -0.234,
+        0.2304
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00144,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:42.021902+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/154-entryway-shoe-pair/models/entryway-shoe-pair.glb",
+  "sourceSpec": "designs/household-200/specs/entryway-shoe-pair.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 30180,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 3,
+    "meshCount": 2,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 646,
+    "polygonCount": 1056,
+    "materialCount": 2,
+    "materials": [
+      "blush_fabric",
+      "sage_paint"
+    ],
+    "bounds": {
+      "min": [
+        -0.1499999761581421,
+        -0.2099999636411667,
+        0.0
+      ],
+      "max": [
+        0.15000000596046448,
+        0.21000002324581146,
+        0.11999999731779099
+      ],
+      "size": [
+        0.29999998211860657,
+        0.41999998688697815,
+        0.11999999731779099
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.3,
+      "actual": 0.29999998211860657,
+      "tolerance": 0.009
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.41999998688697815,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.12,
+      "actual": 0.11999999731779099,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

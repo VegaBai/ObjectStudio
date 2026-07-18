@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-tote-bag",
+  "name": "Canvas Tote Bag",
+  "description": "Canvas Tote Bag (手提袋) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:39.874009+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-tote-bag.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-tote-bag.glb",
+    "blend": null,
+    "sha256": "759144d821c45a0c231c8467557fa98de7b924905b9d906e28c151e8da19212d",
+    "bytes": 69296
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 480,
+    "polygonCount": 490,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.20000000298023224,
+        -0.04000000283122063,
+        0.0
+      ],
+      "max": [
+        0.20000000298023224,
+        0.03999999910593033,
+        0.41999998688697815
+      ],
+      "size": [
+        0.4000000059604645,
+        0.08000000193715096,
+        0.41999998688697815
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.4,
+      "depth": 0.08,
+      "height": 0.42
+    }
+  },
+  "metadata": {
+    "category": "personal",
+    "room": "entryway",
+    "archetype": "bag",
+    "sourceArchetype": "bag",
+    "nameZh": "手提袋",
+    "styleVariant": "woven-cozy",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "bag",
+      "canvas",
+      "personal",
+      "entryway",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

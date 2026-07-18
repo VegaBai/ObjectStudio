@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:37.789966+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/054-bedroom-jewelry-box/models/bedroom-jewelry-box.glb",
+  "sourceSpec": "designs/household-200/specs/bedroom-jewelry-box.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 41940,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 4,
+    "meshCount": 3,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1152,
+    "polygonCount": 564,
+    "materialCount": 3,
+    "materials": [
+      "blush_fabric",
+      "cream_fabric",
+      "light_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.12999999523162842,
+        -0.09000000357627869,
+        0.0
+      ],
+      "max": [
+        0.12999999523162842,
+        0.09000000357627869,
+        0.12000000476837158
+      ],
+      "size": [
+        0.25999999046325684,
+        0.18000000715255737,
+        0.12000000476837158
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.26,
+      "actual": 0.25999999046325684,
+      "tolerance": 0.0078
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.18,
+      "actual": 0.18000000715255737,
+      "tolerance": 0.005399999999999999
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.12,
+      "actual": 0.12000000476837158,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

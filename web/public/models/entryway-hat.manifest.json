@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-hat",
+  "name": "Soft Hat",
+  "description": "Soft Hat (软帽) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:41.599960+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-hat.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-hat.glb",
+    "blend": null,
+    "sha256": "ba53a73534cf8b1d26e8d4a22c5ae331c02cd2c16138ea69ec4eb15e66521a56",
+    "bytes": 15424
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.17000000178813934,
+        -0.15000000596046448,
+        0.0
+      ],
+      "max": [
+        0.17000000178813934,
+        0.15000000596046448,
+        0.1599999964237213
+      ],
+      "size": [
+        0.3400000035762787,
+        0.30000001192092896,
+        0.1599999964237213
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.34,
+      "depth": 0.3,
+      "height": 0.16
+    }
+  },
+  "metadata": {
+    "category": "clothing",
+    "room": "entryway",
+    "archetype": "textile",
+    "sourceArchetype": "textile",
+    "nameZh": "软帽",
+    "styleVariant": "woven-cozy",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "clothing",
+      "wearable",
+      "soft",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "textile"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

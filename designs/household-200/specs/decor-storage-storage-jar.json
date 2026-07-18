@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "id": "decor-storage-storage-jar",
+  "name": "Lidded Storage Jar",
+  "description": "Lidded Storage Jar (带盖储物罐) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.16,
+    "depth": 0.16,
+    "height": 0.24
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "decor-storage",
+    "archetype": "bottle",
+    "sourceArchetype": "bottle",
+    "nameZh": "带盖储物罐",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "storage",
+      "ceramic",
+      "lidded",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "bottle"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.08,
+        "depth": 0.0192
+      },
+      "location": [
+        0,
+        0,
+        0.0096
+      ],
+      "material": "sage_paint",
+      "segments": 40,
+      "bevel": 0.001536,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "body",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1472,
+          0.1472,
+          0.1632
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.096
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "neck",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0272,
+        "depth": 0.0624
+      },
+      "location": [
+        0,
+        0,
+        0.1896
+      ],
+      "material": "soft_white",
+      "segments": 36,
+      "bevel": 0.002176,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "lip",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.0232,
+        "minor_radius": 0.0072
+      },
+      "location": [
+        0,
+        0,
+        0.2328
+      ],
+      "material": "sage_paint",
+      "segments": 36,
+      "minor_segments": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

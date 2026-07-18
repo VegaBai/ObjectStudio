@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:16.050184+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/042-bedroom-mattress/models/bedroom-mattress.glb",
+  "sourceSpec": "designs/household-200/specs/bedroom-mattress.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 15436,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 2,
+    "meshCount": 1,
+    "materialCount": 1
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 384,
+    "polygonCount": 188,
+    "materialCount": 1,
+    "materials": [
+      "blush_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.7599999904632568,
+        -0.9750000238418579,
+        0.0
+      ],
+      "max": [
+        0.7599999904632568,
+        0.9750000238418579,
+        0.23999999463558197
+      ],
+      "size": [
+        1.5199999809265137,
+        1.9500000476837158,
+        0.23999999463558197
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.52,
+      "actual": 1.5199999809265137,
+      "tolerance": 0.0456
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 1.95,
+      "actual": 1.9500000476837158,
+      "tolerance": 0.058499999999999996
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.24,
+      "actual": 0.23999999463558197,
+      "tolerance": 0.0072
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

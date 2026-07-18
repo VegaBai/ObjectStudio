@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:52.399604+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/061-kitchen-refrigerator/models/kitchen-refrigerator.glb",
+  "sourceSpec": "designs/household-200/specs/kitchen-refrigerator.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 69572,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1920,
+    "polygonCount": 940,
+    "materialCount": 4,
+    "materials": [
+      "blush_fabric",
+      "cream_fabric",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.38999998569488525,
+        -0.36000001430511475,
+        0.0
+      ],
+      "max": [
+        0.38999998569488525,
+        0.36000001430511475,
+        1.8200000524520874
+      ],
+      "size": [
+        0.7799999713897705,
+        0.7200000286102295,
+        1.8200000524520874
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.78,
+      "actual": 0.7799999713897705,
+      "tolerance": 0.0234
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.72,
+      "actual": 0.7200000286102295,
+      "tolerance": 0.021599999999999998
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.82,
+      "actual": 1.8200000524520874,
+      "tolerance": 0.0546
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "bathroom-soap-dispenser",
+  "name": "Soap Dispenser",
+  "description": "Soap Dispenser (洗手液瓶) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.08,
+    "depth": 0.08,
+    "height": 0.2
+  },
+  "metadata": {
+    "category": "toiletry",
+    "room": "bathroom",
+    "archetype": "bottle",
+    "sourceArchetype": "bottle",
+    "nameZh": "洗手液瓶",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "toiletry",
+      "pump",
+      "countertop",
+      "bathroom",
+      "household-200",
+      "cute-cozy",
+      "bottle"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.04,
+        "depth": 0.016
+      },
+      "location": [
+        0,
+        0,
+        0.008
+      ],
+      "material": "blush_fabric",
+      "segments": 40,
+      "bevel": 0.00128,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "body",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0736,
+          0.0736,
+          0.136
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.08
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "neck",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0136,
+        "depth": 0.052
+      },
+      "location": [
+        0,
+        0,
+        0.158
+      ],
+      "material": "soft_white",
+      "segments": 36,
+      "bevel": 0.001088,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "lip",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.0116,
+        "minor_radius": 0.0036
+      },
+      "location": [
+        0,
+        0,
+        0.1964
+      ],
+      "material": "sage_paint",
+      "segments": 36,
+      "minor_segments": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "living-room-wall-clock",
+  "name": "Living Room Wall Clock",
+  "description": "Living Room Wall Clock (客厅挂钟) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.34,
+    "depth": 0.06,
+    "height": 0.34
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "living-room",
+    "archetype": "clock",
+    "sourceArchetype": "clock",
+    "nameZh": "客厅挂钟",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "decor",
+      "wall",
+      "timepiece",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "clock"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "case",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.34,
+          0.06,
+          0.34
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.17
+      ],
+      "material": "warm_wood",
+      "bevel": 0.0072,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "face",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2788,
+          0.0036,
+          0.2448
+        ]
+      },
+      "location": [
+        0,
+        -0.0282,
+        0.187
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.000432,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "hour_hand",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0204,
+          0.00252,
+          0.0748
+        ]
+      },
+      "location": [
+        0,
+        -0.02874,
+        0.1972
+      ],
+      "material": "charcoal",
+      "bevel": 0.0004,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "minute_hand",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0952,
+          0.00252,
+          0.0153
+        ]
+      },
+      "location": [
+        0.034,
+        -0.02874,
+        0.1972
+      ],
+      "material": "charcoal",
+      "bevel": 0.0004,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

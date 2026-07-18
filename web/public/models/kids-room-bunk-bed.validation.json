@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:56.423546+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/161-kids-room-bunk-bed/models/kids-room-bunk-bed.glb",
+  "sourceSpec": "designs/household-200/specs/kids-room-bunk-bed.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 71064,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 5
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1859,
+    "polygonCount": 1280,
+    "materialCount": 5,
+    "materials": [
+      "blush_fabric",
+      "cream_fabric",
+      "sage_paint",
+      "soft_white",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.5249999761581421,
+        -1.0099999904632568,
+        0.0
+      ],
+      "max": [
+        0.5249999761581421,
+        1.0099999904632568,
+        1.7200000286102295
+      ],
+      "size": [
+        1.0499999523162842,
+        2.0199999809265137,
+        1.7200000286102295
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.05,
+      "actual": 1.0499999523162842,
+      "tolerance": 0.0315
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 2.02,
+      "actual": 2.0199999809265137,
+      "tolerance": 0.0606
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.72,
+      "actual": 1.7200000286102295,
+      "tolerance": 0.0516
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "replenished-dining-dining-chair-01",
+  "name": "Dining Chair Replenishment 01",
+  "description": "Dining Chair Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T23:50:43.575361+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-dining-dining-chair-01.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "replenished-dining-dining-chair-01.glb",
+    "blend": null,
+    "sha256": "19d309d94359708760a00942c324628eaa9dfb53ceb089cb4bd7a0519632b3f3",
+    "bytes": 81180
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 576,
+    "polygonCount": 588,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.20000000298023224,
+        -0.20999999344348907,
+        0.0
+      ],
+      "max": [
+        0.20000000298023224,
+        0.21000000834465027,
+        0.8199999928474426
+      ],
+      "size": [
+        0.4000000059604645,
+        0.42000000178813934,
+        0.8199999928474426
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.4,
+      "depth": 0.42,
+      "height": 0.82
+    }
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "dining",
+    "archetype": "chair",
+    "sourceArchetype": "chair",
+    "nameZh": "餐椅 补充款 01",
+    "styleVariant": "warm-natural-wood-variant-01",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "seating",
+      "dining",
+      "dining-chair",
+      "replenishment",
+      "blender-5.2",
+      "cute-cozy",
+      "chair",
+      "household-replenishment"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex Object Studio replenishment pipeline",
+    "design_notes": "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+    "collectionId": "household-replenishment"
+  }
+}

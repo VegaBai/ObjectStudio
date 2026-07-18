@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-jewelry-box",
+  "name": "Jewelry Box",
+  "description": "Jewelry Box (首饰盒) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:35.771712+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-jewelry-box.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-jewelry-box.glb",
+    "blend": null,
+    "sha256": "9fb688fe5338da8e56906a84b9f6a4d8f0189fe69ed8a2d772fde94fac91c144",
+    "bytes": 41940
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.12999999523162842,
+        -0.09000000357627869,
+        0.0
+      ],
+      "max": [
+        0.12999999523162842,
+        0.09000000357627869,
+        0.12000000476837158
+      ],
+      "size": [
+        0.25999999046325684,
+        0.18000000715255737,
+        0.12000000476837158
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.26,
+      "depth": 0.18,
+      "height": 0.12
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "bedroom",
+    "archetype": "container",
+    "sourceArchetype": "box",
+    "nameZh": "首饰盒",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "storage",
+      "personal",
+      "tabletop",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

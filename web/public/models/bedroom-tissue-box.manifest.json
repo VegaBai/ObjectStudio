@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-tissue-box",
+  "name": "Tissue Box",
+  "description": "Tissue Box (纸巾盒) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:35.884731+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-tissue-box.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-tissue-box.glb",
+    "blend": null,
+    "sha256": "f1af0f5de4f6e5f0add665e30f9a333ef68708ed6ca25088cc515cda3ef7509c",
+    "bytes": 41924
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.11999999731779099,
+        -0.0650000050663948,
+        0.0
+      ],
+      "max": [
+        0.11999999731779099,
+        0.06499999761581421,
+        0.10000000149011612
+      ],
+      "size": [
+        0.23999999463558197,
+        0.13000000268220901,
+        0.10000000149011612
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.24,
+      "depth": 0.13,
+      "height": 0.1
+    }
+  },
+  "metadata": {
+    "category": "utility",
+    "room": "bedroom",
+    "archetype": "container",
+    "sourceArchetype": "box",
+    "nameZh": "纸巾盒",
+    "styleVariant": "woven-cozy",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "utility",
+      "paper",
+      "small-prop",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

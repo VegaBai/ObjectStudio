@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "laundry-broom",
+  "name": "Broom",
+  "description": "Broom (扫帚) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.28,
+    "depth": 0.08,
+    "height": 1.35
+  },
+  "metadata": {
+    "category": "cleaning",
+    "room": "laundry",
+    "archetype": "cleaning-tool",
+    "sourceArchetype": "cleaning-tool",
+    "nameZh": "扫帚",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "cleaning",
+      "floor",
+      "tool",
+      "laundry",
+      "household-200",
+      "cute-cozy",
+      "cleaning-tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "head",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.28,
+          0.08,
+          0.216
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.108
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.0096,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.004,
+        "depth": 1.134
+      },
+      "location": [
+        0,
+        0,
+        0.783
+      ],
+      "material": "warm_wood",
+      "segments": 20,
+      "bevel": 0.00032,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "grip",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0672,
+          0.016,
+          0.162
+        ]
+      },
+      "location": [
+        0,
+        0,
+        1.269
+      ],
+      "material": "sage_paint",
+      "bevel": 0.00192,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

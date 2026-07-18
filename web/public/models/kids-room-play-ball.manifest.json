@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-play-ball",
+  "name": "Play Ball",
+  "description": "Play Ball (软皮球) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:24.010471+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-play-ball.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-play-ball.glb",
+    "blend": null,
+    "sha256": "51ecd2d7dd61969bfff516c741fa57a3ec22d75a54efcd0b6092acf75736e8bd",
+    "bytes": 15516
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 266,
+    "polygonCount": 288,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.1199999749660492,
+        -0.1199999749660492,
+        0.0
+      ],
+      "max": [
+        0.12000001966953278,
+        0.12000001221895218,
+        0.23999999463558197
+      ],
+      "size": [
+        0.23999999463558197,
+        0.23999998718500137,
+        0.23999999463558197
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.24,
+      "depth": 0.24,
+      "height": 0.24
+    }
+  },
+  "metadata": {
+    "category": "toy",
+    "room": "kids-room",
+    "archetype": "toy",
+    "sourceArchetype": "toy",
+    "nameZh": "软皮球",
+    "styleVariant": "playful-color-block",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "toy",
+      "ball",
+      "play",
+      "kids-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

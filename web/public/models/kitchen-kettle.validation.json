@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:13:07.107890+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/069-kitchen-kettle/models/kitchen-kettle.glb",
+  "sourceSpec": "designs/household-200/specs/kitchen-kettle.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 84064,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 7,
+    "meshCount": 6,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 2199,
+    "polygonCount": 1724,
+    "materialCount": 4,
+    "materials": [
+      "charcoal",
+      "cream_fabric",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.10999999940395355,
+        -0.09000000357627869,
+        0.0
+      ],
+      "max": [
+        0.10999999940395355,
+        0.09000000357627869,
+        0.25999999046325684
+      ],
+      "size": [
+        0.2199999988079071,
+        0.18000000715255737,
+        0.25999999046325684
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.22,
+      "actual": 0.2199999988079071,
+      "tolerance": 0.0066
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.18,
+      "actual": 0.18000000715255737,
+      "tolerance": 0.005399999999999999
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.26,
+      "actual": 0.25999999046325684,
+      "tolerance": 0.0078
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

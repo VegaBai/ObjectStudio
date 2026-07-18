@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "id": "dining-fork",
+  "name": "Dining Fork",
+  "description": "Dining Fork (餐叉) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.025,
+    "depth": 0.2,
+    "height": 0.015
+  },
+  "metadata": {
+    "category": "cutlery",
+    "room": "dining",
+    "archetype": "tool",
+    "sourceArchetype": "tool",
+    "nameZh": "餐叉",
+    "styleVariant": "brushed-metal",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "cutlery",
+      "metal",
+      "table-setting",
+      "dining",
+      "household-200",
+      "cute-cozy",
+      "tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    }
+  },
+  "parts": [
+    {
+      "name": "handle",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0075,
+          0.13,
+          0.0108
+        ]
+      },
+      "location": [
+        0,
+        0.035,
+        0.0054
+      ],
+      "material": "charcoal",
+      "bevel": 0.0009,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "head",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.025,
+          0.032,
+          0.015
+        ]
+      },
+      "location": [
+        0,
+        -0.046,
+        0.0075
+      ],
+      "material": "charcoal",
+      "bevel": 0.0018,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "tine_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.004,
+          0.038,
+          0.0108
+        ]
+      },
+      "location": [
+        -0.0105,
+        -0.081,
+        0.0054
+      ],
+      "material": "charcoal",
+      "bevel": 0.00048,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "tine_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.004,
+          0.038,
+          0.0108
+        ]
+      },
+      "location": [
+        -0.0035,
+        -0.081,
+        0.0054
+      ],
+      "material": "charcoal",
+      "bevel": 0.00048,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "tine_2",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.004,
+          0.038,
+          0.0108
+        ]
+      },
+      "location": [
+        0.0035,
+        -0.081,
+        0.0054
+      ],
+      "material": "charcoal",
+      "bevel": 0.00048,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "tine_3",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.004,
+          0.038,
+          0.0108
+        ]
+      },
+      "location": [
+        0.0105,
+        -0.081,
+        0.0054
+      ],
+      "material": "charcoal",
+      "bevel": 0.00048,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

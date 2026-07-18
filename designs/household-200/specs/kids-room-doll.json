@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "id": "kids-room-doll",
+  "name": "Cloth Doll",
+  "description": "Cloth Doll (布娃娃) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.2,
+    "depth": 0.12,
+    "height": 0.42
+  },
+  "metadata": {
+    "category": "toy",
+    "room": "kids-room",
+    "archetype": "toy",
+    "sourceArchetype": "toy",
+    "nameZh": "布娃娃",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 3,
+    "tags": [
+      "toy",
+      "doll",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "head",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.116,
+          0.12,
+          0.126
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.357
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "hair",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.124,
+          0.0744,
+          0.0924
+        ]
+      },
+      "location": [
+        0,
+        0.0192,
+        0.3696
+      ],
+      "material": "warm_wood",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "dress",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.12,
+          0.0816,
+          0.1806
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.2016
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.009792,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "arm_left",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.04,
+          0.0552,
+          0.168
+        ]
+      },
+      "location": [
+        -0.08,
+        0,
+        0.2184
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "arm_right",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.04,
+          0.0552,
+          0.168
+        ]
+      },
+      "location": [
+        0.08,
+        0,
+        0.2184
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "leg_left",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.032,
+          0.0408,
+          0.126
+        ]
+      },
+      "location": [
+        -0.036,
+        0,
+        0.063
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00384,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "leg_right",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.032,
+          0.0408,
+          0.126
+        ]
+      },
+      "location": [
+        0.036,
+        0,
+        0.063
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00384,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "eye_left",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0084,
+          0.0042,
+          0.0084
+        ]
+      },
+      "location": [
+        -0.02,
+        -0.0579,
+        0.3654
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "eye_right",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0084,
+          0.0042,
+          0.0084
+        ]
+      },
+      "location": [
+        0.02,
+        -0.0579,
+        0.3654
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

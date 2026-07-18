@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:21.392497+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/110-bathroom-bath-mat/models/bathroom-bath-mat.glb",
+  "sourceSpec": "designs/household-200/specs/bathroom-bath-mat.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 15424,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 2,
+    "meshCount": 1,
+    "materialCount": 1
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 384,
+    "polygonCount": 188,
+    "materialCount": 1,
+    "materials": [
+      "blush_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.36000001430511475,
+        -0.23999999463558197,
+        0.0
+      ],
+      "max": [
+        0.36000001430511475,
+        0.23999999463558197,
+        0.02500000037252903
+      ],
+      "size": [
+        0.7200000286102295,
+        0.47999998927116394,
+        0.02500000037252903
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.72,
+      "actual": 0.7200000286102295,
+      "tolerance": 0.021599999999999998
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.48,
+      "actual": 0.47999998927116394,
+      "tolerance": 0.0144
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.025,
+      "actual": 0.02500000037252903,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

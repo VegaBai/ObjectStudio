@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "dining-placemat",
+  "name": "Placemat",
+  "description": "Placemat (餐垫) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:34.748638+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/dining-placemat.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "dining-placemat.glb",
+    "blend": null,
+    "sha256": "189c9b581d7eec321f97fc62dd45690d9f8e9a73d21105acd98f89ba6a8f569d",
+    "bytes": 15416
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.22499999403953552,
+        -0.1599999964237213,
+        0.0
+      ],
+      "max": [
+        0.22499999403953552,
+        0.1599999964237213,
+        0.006000000052154064
+      ],
+      "size": [
+        0.44999998807907104,
+        0.3199999928474426,
+        0.006000000052154064
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.45,
+      "depth": 0.32,
+      "height": 0.006
+    }
+  },
+  "metadata": {
+    "category": "textile",
+    "room": "dining",
+    "archetype": "textile",
+    "sourceArchetype": "textile",
+    "nameZh": "餐垫",
+    "styleVariant": "woven-cozy",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "textile",
+      "table-setting",
+      "flat",
+      "dining",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

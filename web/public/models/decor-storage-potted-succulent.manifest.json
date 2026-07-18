@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-potted-succulent",
+  "name": "Potted Succulent",
+  "description": "Potted Succulent (多肉盆栽) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:45.899447+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-potted-succulent.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-potted-succulent.glb",
+    "blend": null,
+    "sha256": "68f2dd52b82b8cf55b1c2307771b1849c91098e91a706b13cb39af6c99ad0473",
+    "bytes": 98340
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 1586,
+    "polygonCount": 1680,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.08999999612569809,
+        -0.08999999612569809,
+        0.0
+      ],
+      "max": [
+        0.09000000357627869,
+        0.09000000357627869,
+        0.2199999988079071
+      ],
+      "size": [
+        0.17999999970197678,
+        0.17999999970197678,
+        0.2199999988079071
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.18,
+      "depth": 0.18,
+      "height": 0.22
+    }
+  },
+  "metadata": {
+    "category": "greenery",
+    "room": "decor-storage",
+    "archetype": "plant",
+    "sourceArchetype": "plant",
+    "nameZh": "多肉盆栽",
+    "styleVariant": "organic-greenery",
+    "complexity": "high",
+    "priority": 3,
+    "tags": [
+      "plant",
+      "small",
+      "tabletop",
+      "decor-storage",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

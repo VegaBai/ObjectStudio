@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "id": "replenished-decor-storage-floating-shelf-01",
+  "name": "Floating Shelf Replenishment 01",
+  "description": "Floating Shelf Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.7,
+    "depth": 0.16,
+    "height": 0.08
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "decor-storage",
+    "archetype": "shelf",
+    "sourceArchetype": "shelf",
+    "nameZh": "悬浮搁板 补充款 01",
+    "styleVariant": "warm-natural-wood-variant-01",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "wall",
+      "display",
+      "storage",
+      "storage-shelf",
+      "replenishment",
+      "blender-5.2",
+      "decor-storage",
+      "cute-cozy",
+      "shelf",
+      "household-replenishment"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex Object Studio replenishment pipeline",
+    "design_notes": "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+    "collectionId": "household-replenishment"
+  },
+  "materials": {
+    "light_wood": {
+      "roughness": 0.48,
+      "metallic": 0.0,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ]
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "metallic": 0.0,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ]
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "metallic": 0.0,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ]
+    }
+  },
+  "parts": [
+    {
+      "name": "left_side",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0056,
+          0.16,
+          0.08
+        ]
+      },
+      "location": [
+        -0.3472,
+        0,
+        0.04
+      ],
+      "material": "sage_paint",
+      "bevel": 0.000672,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "right_side",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0056,
+          0.16,
+          0.08
+        ]
+      },
+      "location": [
+        0.3472,
+        0,
+        0.04
+      ],
+      "material": "sage_paint",
+      "bevel": 0.000672,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "back",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.6888,
+          0.0128,
+          0.08
+        ]
+      },
+      "location": [
+        0,
+        0.0736,
+        0.04
+      ],
+      "material": "light_wood",
+      "bevel": 0.001536,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "shelf_0",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.6888,
+          0.16,
+          0.0056
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0028
+      ],
+      "material": "warm_wood",
+      "bevel": 0.000672,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "shelf_1",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.6888,
+          0.16,
+          0.0056
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0272
+      ],
+      "material": "warm_wood",
+      "bevel": 0.000672,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "shelf_2",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.6888,
+          0.16,
+          0.0056
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0528
+      ],
+      "material": "warm_wood",
+      "bevel": 0.000672,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "shelf_3",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.6888,
+          0.16,
+          0.0056
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0772
+      ],
+      "material": "warm_wood",
+      "bevel": 0.000672,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

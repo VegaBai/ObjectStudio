@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "bedroom-jewelry-box",
+  "name": "Jewelry Box",
+  "description": "Jewelry Box (首饰盒) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.26,
+    "depth": 0.18,
+    "height": 0.12
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "bedroom",
+    "archetype": "container",
+    "sourceArchetype": "box",
+    "nameZh": "首饰盒",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "storage",
+      "personal",
+      "tabletop",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.26,
+          0.18,
+          0.12
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.06
+      ],
+      "material": "light_wood",
+      "bevel": 0.0144,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2444,
+          0.1692,
+          0.0144
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1128
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.001728,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "label",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.1196,
+          0.0045,
+          0.0264
+        ]
+      },
+      "location": [
+        0,
+        -0.08775,
+        0.0576
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00054,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

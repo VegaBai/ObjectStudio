@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:47.919006+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/191-decor-storage-candle-lantern/models/decor-storage-candle-lantern.glb",
+  "sourceSpec": "designs/household-200/specs/decor-storage-candle-lantern.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 56192,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1383,
+    "polygonCount": 1284,
+    "materialCount": 4,
+    "materials": [
+      "butter_yellow",
+      "sage_paint",
+      "warm_light",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.10999999940395355,
+        -0.10999999940395355,
+        0.0
+      ],
+      "max": [
+        0.10999999940395355,
+        0.10999999940395355,
+        0.3799999952316284
+      ],
+      "size": [
+        0.2199999988079071,
+        0.2199999988079071,
+        0.3799999952316284
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.22,
+      "actual": 0.2199999988079071,
+      "tolerance": 0.0066
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.22,
+      "actual": 0.2199999988079071,
+      "tolerance": 0.0066
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.38,
+      "actual": 0.3799999952316284,
+      "tolerance": 0.0114
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

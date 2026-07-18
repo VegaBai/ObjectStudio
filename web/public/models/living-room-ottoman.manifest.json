@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-ottoman",
+  "name": "Upholstered Ottoman",
+  "description": "Upholstered Ottoman (脚凳) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:31.717198+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-ottoman.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-ottoman.glb",
+    "blend": null,
+    "sha256": "55784dabd9a89833907d57336149c119a5880e5ec1b14154c59d0d219a3111bb",
+    "bytes": 67952
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 480,
+    "polygonCount": 490,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.28999999165534973,
+        -0.23999999463558197,
+        0.0
+      ],
+      "max": [
+        0.28999999165534973,
+        0.23999999463558197,
+        0.42000001668930054
+      ],
+      "size": [
+        0.5799999833106995,
+        0.47999998927116394,
+        0.42000001668930054
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.58,
+      "depth": 0.48,
+      "height": 0.42
+    }
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "living-room",
+    "archetype": "stool",
+    "sourceArchetype": "stool",
+    "nameZh": "脚凳",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "furniture",
+      "upholstered",
+      "footrest",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "stool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

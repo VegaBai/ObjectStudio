@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:16.307659+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/043-bedroom-nightstand/models/bedroom-nightstand.glb",
+  "sourceSpec": "designs/household-200/specs/bedroom-nightstand.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 98456,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 8,
+    "meshCount": 7,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 2505,
+    "polygonCount": 2336,
+    "materialCount": 4,
+    "materials": [
+      "butter_yellow",
+      "cream_fabric",
+      "light_wood",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.23999999463558197,
+        -0.20999999344348907,
+        0.0
+      ],
+      "max": [
+        0.23999999463558197,
+        0.20999999344348907,
+        0.550000011920929
+      ],
+      "size": [
+        0.47999998927116394,
+        0.41999998688697815,
+        0.550000011920929
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.48,
+      "actual": 0.47999998927116394,
+      "tolerance": 0.0144
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.41999998688697815,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.55,
+      "actual": 0.550000011920929,
+      "tolerance": 0.0165
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

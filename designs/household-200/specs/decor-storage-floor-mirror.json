@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "decor-storage-floor-mirror",
+  "name": "Decorative Floor Mirror",
+  "description": "Decorative Floor Mirror (落地镜) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.68,
+    "depth": 0.08,
+    "height": 1.72
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "mirror",
+    "sourceArchetype": "mirror",
+    "nameZh": "落地镜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "mirror",
+      "floor",
+      "decor",
+      "decor-storage",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "frame",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.68,
+          0.08,
+          1.72
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.86
+      ],
+      "material": "warm_wood",
+      "bevel": 0.0096,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "inset",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.5304,
+          0.0096,
+          1.3416
+        ]
+      },
+      "location": [
+        0,
+        -0.0352,
+        0.86
+      ],
+      "material": "glass",
+      "bevel": 0.001152,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

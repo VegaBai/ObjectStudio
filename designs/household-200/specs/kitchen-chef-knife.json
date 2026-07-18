@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-chef-knife",
+  "name": "Chef Knife",
+  "description": "Chef Knife (厨师刀) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.05,
+    "depth": 0.34,
+    "height": 0.025
+  },
+  "metadata": {
+    "category": "food-prep",
+    "room": "kitchen",
+    "archetype": "tool",
+    "sourceArchetype": "tool",
+    "nameZh": "厨师刀",
+    "styleVariant": "brushed-metal",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "food-prep",
+      "cutting",
+      "tool",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "glass": {
+      "roughness": 0.18,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "blade",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.05,
+          0.2108,
+          0.025
+        ]
+      },
+      "location": [
+        0,
+        -0.0646,
+        0.0125
+      ],
+      "material": "glass",
+      "bevel": 0.003,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "handle",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.036,
+          0.1428,
+          0.0215
+        ]
+      },
+      "location": [
+        0,
+        0.0986,
+        0.01075
+      ],
+      "material": "warm_wood",
+      "bevel": 0.00258,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rivet",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.00325
+      },
+      "location": [
+        0,
+        0.0986,
+        0.018
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

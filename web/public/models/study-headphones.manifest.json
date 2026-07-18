@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "study-headphones",
+  "name": "Over-ear Headphones",
+  "description": "Over-ear Headphones (头戴耳机) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:07.075378+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-headphones.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-headphones.glb",
+    "blend": null,
+    "sha256": "424eac6d63a47a8b6ce2d540a086989f62e718f2c5675bc76b1d92a58b92ff53",
+    "bytes": 70672
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.0949999988079071,
+        -0.03999999165534973,
+        0.0
+      ],
+      "max": [
+        0.0950000062584877,
+        0.04000000283122063,
+        0.21000000834465027
+      ],
+      "size": [
+        0.1900000050663948,
+        0.07999999448657036,
+        0.21000000834465027
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.19,
+      "depth": 0.08,
+      "height": 0.21
+    }
+  },
+  "metadata": {
+    "category": "electronics",
+    "room": "study",
+    "archetype": "electronics",
+    "sourceArchetype": "electronics",
+    "nameZh": "头戴耳机",
+    "styleVariant": "compact-modern",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "electronics",
+      "audio",
+      "wearable",
+      "study",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

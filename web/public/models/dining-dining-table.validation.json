@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:13:29.378537+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/081-dining-dining-table/models/dining-dining-table.glb",
+  "sourceSpec": "designs/household-200/specs/dining-dining-table.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 81136,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 7,
+    "meshCount": 6,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 2304,
+    "polygonCount": 1128,
+    "materialCount": 3,
+    "materials": [
+      "butter_yellow",
+      "light_wood",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.800000011920929,
+        -0.4399999976158142,
+        0.0
+      ],
+      "max": [
+        0.800000011920929,
+        0.4399999976158142,
+        0.7599999904632568
+      ],
+      "size": [
+        1.600000023841858,
+        0.8799999952316284,
+        0.7599999904632568
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.6,
+      "actual": 1.600000023841858,
+      "tolerance": 0.048
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.88,
+      "actual": 0.8799999952316284,
+      "tolerance": 0.0264
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.76,
+      "actual": 0.7599999904632568,
+      "tolerance": 0.0228
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

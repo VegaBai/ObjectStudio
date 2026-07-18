@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-area-rug",
+  "name": "Area Rug",
+  "description": "Area Rug (客厅地毯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:16.620646+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-area-rug.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-area-rug.glb",
+    "blend": null,
+    "sha256": "74bfe2ef835bbac35472b4fcfdb7693ff09b751f7dc768a2b5a6c2820c4e50ad",
+    "bytes": 15440
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -1.100000023841858,
+        -0.800000011920929,
+        0.0
+      ],
+      "max": [
+        1.100000023841858,
+        0.800000011920929,
+        0.019999999552965164
+      ],
+      "size": [
+        2.200000047683716,
+        1.600000023841858,
+        0.019999999552965164
+      ]
+    },
+    "expectedDimensions": {
+      "width": 2.2,
+      "depth": 1.6,
+      "height": 0.02
+    }
+  },
+  "metadata": {
+    "category": "textile",
+    "room": "living-room",
+    "archetype": "textile",
+    "sourceArchetype": "rug",
+    "nameZh": "客厅地毯",
+    "styleVariant": "woven-cozy",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "textile",
+      "floor",
+      "cozy",
+      "living-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "study-corkboard",
+  "name": "Cork Notice Board",
+  "description": "Cork Notice Board (软木留言板) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:07.348405+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-corkboard.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-corkboard.glb",
+    "blend": null,
+    "sha256": "a16a39dfba28c56a4a5aa5a64099328916c6ea4f85786bedfd35b41822fb5bb7",
+    "bytes": 29880
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 192,
+    "polygonCount": 196,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.3499999940395355,
+        -0.019999999552965164,
+        0.0
+      ],
+      "max": [
+        0.3499999940395355,
+        0.019999999552965164,
+        0.5
+      ],
+      "size": [
+        0.699999988079071,
+        0.03999999910593033,
+        0.5
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.7,
+      "depth": 0.04,
+      "height": 0.5
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "study",
+    "archetype": "frame",
+    "sourceArchetype": "frame",
+    "nameZh": "软木留言板",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "wall",
+      "notes",
+      "organizer",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "frame"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

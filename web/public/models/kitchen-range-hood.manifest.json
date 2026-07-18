@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-range-hood",
+  "name": "Range Hood",
+  "description": "Range Hood (抽油烟机) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:50.555178+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-range-hood.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-range-hood.glb",
+    "blend": null,
+    "sha256": "8192d4d04c1ddd7d5803d943b45ac6d4c08e0ab88a754d42ac357d307c47a31e",
+    "bytes": 58004
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 554,
+    "polygonCount": 582,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.38999998569488525,
+        -0.25,
+        0.0
+      ],
+      "max": [
+        0.38999998569488525,
+        0.25,
+        0.3500000238418579
+      ],
+      "size": [
+        0.7799999713897705,
+        0.5,
+        0.3500000238418579
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.78,
+      "depth": 0.5,
+      "height": 0.35
+    }
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "kitchen",
+    "archetype": "fixture",
+    "sourceArchetype": "fixture",
+    "nameZh": "抽油烟机",
+    "styleVariant": "brushed-metal",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "appliance",
+      "ventilation",
+      "wall",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "fixture"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

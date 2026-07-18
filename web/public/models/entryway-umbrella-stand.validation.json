@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:27.337804+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/145-entryway-umbrella-stand/models/entryway-umbrella-stand.glb",
+  "sourceSpec": "designs/household-200/specs/entryway-umbrella-stand.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 43208,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 4,
+    "meshCount": 3,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 1152,
+    "polygonCount": 564,
+    "materialCount": 3,
+    "materials": [
+      "butter_yellow",
+      "cream_fabric",
+      "light_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.12999999523162842,
+        -0.1300000101327896,
+        0.0
+      ],
+      "max": [
+        0.12999999523162842,
+        0.12999999523162842,
+        0.5199999809265137
+      ],
+      "size": [
+        0.25999999046325684,
+        0.26000000536441803,
+        0.5199999809265137
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.26,
+      "actual": 0.25999999046325684,
+      "tolerance": 0.0078
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.26,
+      "actual": 0.26000000536441803,
+      "tolerance": 0.0078
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.52,
+      "actual": 0.5199999809265137,
+      "tolerance": 0.0156
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

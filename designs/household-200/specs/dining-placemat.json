@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "dining-placemat",
+  "name": "Placemat",
+  "description": "Placemat (餐垫) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.45,
+    "depth": 0.32,
+    "height": 0.006
+  },
+  "metadata": {
+    "category": "textile",
+    "room": "dining",
+    "archetype": "textile",
+    "sourceArchetype": "textile",
+    "nameZh": "餐垫",
+    "styleVariant": "woven-cozy",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "textile",
+      "table-setting",
+      "flat",
+      "dining",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "textile",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.45,
+          0.32,
+          0.006
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.003
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.00072,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

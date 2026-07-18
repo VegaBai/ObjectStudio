@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-bed-frame",
+  "name": "Double Bed Frame",
+  "description": "Double Bed Frame (双人床架) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:14.161297+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-bed-frame.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-bed-frame.glb",
+    "blend": null,
+    "sha256": "848a019b7ccf94fd9c75abb07c251bf507f788c1266b7cf1b85cef17c4d70ae8",
+    "bytes": 71048
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 650,
+    "polygonCount": 680,
+    "materialCount": 5,
+    "bounds": {
+      "min": [
+        -0.800000011920929,
+        -1.024999976158142,
+        0.0
+      ],
+      "max": [
+        0.800000011920929,
+        1.024999976158142,
+        0.949999988079071
+      ],
+      "size": [
+        1.600000023841858,
+        2.049999952316284,
+        0.949999988079071
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.6,
+      "depth": 2.05,
+      "height": 0.95
+    }
+  },
+  "metadata": {
+    "category": "sleeping",
+    "room": "bedroom",
+    "archetype": "bed",
+    "sourceArchetype": "bed",
+    "nameZh": "双人床架",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "sleep",
+      "wood",
+      "bedroom",
+      "household-200",
+      "cute-cozy",
+      "bed"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

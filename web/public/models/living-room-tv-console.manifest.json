@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-tv-console",
+  "name": "TV Console",
+  "description": "TV Console (电视柜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:09.176862+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/living-room-tv-console.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "living-room-tv-console.glb",
+    "blend": null,
+    "sha256": "87fcc6bdc6c12ad810ebf9947b85603fddc05f2f2f4d2fdeaa06404c02ad055d",
+    "bytes": 71056
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.7099999785423279,
+        -0.21000000834465027,
+        0.0
+      ],
+      "max": [
+        0.7099999785423279,
+        0.20999999344348907,
+        0.550000011920929
+      ],
+      "size": [
+        1.4199999570846558,
+        0.42000000178813934,
+        0.550000011920929
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.42,
+      "depth": 0.42,
+      "height": 0.55
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "living-room",
+    "archetype": "cabinet",
+    "sourceArchetype": "cabinet",
+    "nameZh": "电视柜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "storage",
+      "media",
+      "living-room",
+      "household-200",
+      "cute-cozy",
+      "cabinet"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

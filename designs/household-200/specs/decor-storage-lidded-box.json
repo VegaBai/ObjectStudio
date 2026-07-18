@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "decor-storage-lidded-box",
+  "name": "Lidded Storage Box",
+  "description": "Lidded Storage Box (带盖收纳盒) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.42,
+    "depth": 0.32,
+    "height": 0.24
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "decor-storage",
+    "archetype": "container",
+    "sourceArchetype": "box",
+    "nameZh": "带盖收纳盒",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "box",
+      "lidded",
+      "storage",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "light_wood": {
+      "roughness": 0.48,
+      "base_color": [
+        0.768151,
+        0.417885,
+        0.223228,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.42,
+          0.32,
+          0.24
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.12
+      ],
+      "material": "light_wood",
+      "bevel": 0.0288,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "rim",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.3948,
+          0.3008,
+          0.0288
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.2256
+      ],
+      "material": "butter_yellow",
+      "bevel": 0.003456,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "label",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.1932,
+          0.008,
+          0.0528
+        ]
+      },
+      "location": [
+        0,
+        -0.156,
+        0.1152
+      ],
+      "material": "cream_fabric",
+      "bevel": 0.00096,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

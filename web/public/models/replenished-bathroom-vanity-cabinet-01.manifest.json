@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "replenished-bathroom-vanity-cabinet-01",
+  "name": "Bathroom Vanity Cabinet Replenishment 01",
+  "description": "Bathroom Vanity Cabinet Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T23:50:50.485300+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-bathroom-vanity-cabinet-01.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "replenished-bathroom-vanity-cabinet-01.glb",
+    "blend": null,
+    "sha256": "8333d694da1629112f78d6a1d9ea469109791733b04d0f2a5786ca9202f0cf5a",
+    "bytes": 71224
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.23000000417232513,
+        -0.1600000113248825,
+        0.0
+      ],
+      "max": [
+        0.23000000417232513,
+        0.1599999964237213,
+        0.75
+      ],
+      "size": [
+        0.46000000834465027,
+        0.3200000077486038,
+        0.75
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.46,
+      "depth": 0.32,
+      "height": 0.75
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "bathroom",
+    "archetype": "cabinet",
+    "sourceArchetype": "cabinet",
+    "nameZh": "浴室柜 补充款 01",
+    "styleVariant": "warm-natural-wood-variant-01",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "bathroom",
+      "storage",
+      "vanity-cabinet",
+      "replenishment",
+      "blender-5.2",
+      "cute-cozy",
+      "cabinet",
+      "household-replenishment"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex Object Studio replenishment pipeline",
+    "design_notes": "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+    "collectionId": "household-replenishment"
+  }
+}

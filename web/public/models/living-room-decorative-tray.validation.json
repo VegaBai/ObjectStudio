@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:33.369859+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/019-living-room-decorative-tray/models/living-room-decorative-tray.glb",
+  "sourceSpec": "designs/household-200/specs/living-room-decorative-tray.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 69204,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1920,
+    "polygonCount": 940,
+    "materialCount": 2,
+    "materials": [
+      "soft_white",
+      "terracotta"
+    ],
+    "bounds": {
+      "min": [
+        -0.21000000834465027,
+        -0.14000000059604645,
+        0.0
+      ],
+      "max": [
+        0.21000000834465027,
+        0.14000000059604645,
+        0.03999999910593033
+      ],
+      "size": [
+        0.42000001668930054,
+        0.2800000011920929,
+        0.03999999910593033
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.42000001668930054,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.28,
+      "actual": 0.2800000011920929,
+      "tolerance": 0.008400000000000001
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.04,
+      "actual": 0.03999999910593033,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

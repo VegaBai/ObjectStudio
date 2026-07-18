@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:11.290158+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/005-living-room-television/models/living-room-television.glb",
+  "sourceSpec": "designs/household-200/specs/living-room-television.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 57520,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1536,
+    "polygonCount": 752,
+    "materialCount": 3,
+    "materials": [
+      "charcoal",
+      "glass",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.5600000023841858,
+        -0.03999999910593033,
+        0.0
+      ],
+      "max": [
+        0.5600000023841858,
+        0.03999999910593033,
+        0.6599999666213989
+      ],
+      "size": [
+        1.1200000047683716,
+        0.07999999821186066,
+        0.6599999666213989
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.12,
+      "actual": 1.1200000047683716,
+      "tolerance": 0.033600000000000005
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.08,
+      "actual": 0.07999999821186066,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.66,
+      "actual": 0.6599999666213989,
+      "tolerance": 0.0198
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

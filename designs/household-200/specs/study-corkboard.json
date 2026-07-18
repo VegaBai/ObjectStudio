@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "study-corkboard",
+  "name": "Cork Notice Board",
+  "description": "Cork Notice Board (软木留言板) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.7,
+    "depth": 0.04,
+    "height": 0.5
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "study",
+    "archetype": "frame",
+    "sourceArchetype": "frame",
+    "nameZh": "软木留言板",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "wall",
+      "notes",
+      "organizer",
+      "study",
+      "household-200",
+      "cute-cozy",
+      "frame"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "frame",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.7,
+          0.04,
+          0.5
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.25
+      ],
+      "material": "warm_wood",
+      "bevel": 0.0048,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "inset",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.546,
+          0.0048,
+          0.39
+        ]
+      },
+      "location": [
+        0,
+        -0.0176,
+        0.25
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.000576,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

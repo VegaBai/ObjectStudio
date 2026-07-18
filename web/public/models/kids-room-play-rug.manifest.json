@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-play-rug",
+  "name": "Play Rug",
+  "description": "Play Rug (游戏地毯) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:01.923532+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-play-rug.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-play-rug.glb",
+    "blend": null,
+    "sha256": "71720d86b3bb47446d5eac6c6393120cb0db599ccab931f4f23ad37b0f0826f0",
+    "bytes": 15416
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.800000011920929,
+        -0.625,
+        0.0
+      ],
+      "max": [
+        0.800000011920929,
+        0.625,
+        0.02500000037252903
+      ],
+      "size": [
+        1.600000023841858,
+        1.25,
+        0.02500000037252903
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.6,
+      "depth": 1.25,
+      "height": 0.025
+    }
+  },
+  "metadata": {
+    "category": "textile",
+    "room": "kids-room",
+    "archetype": "textile",
+    "sourceArchetype": "rug",
+    "nameZh": "游戏地毯",
+    "styleVariant": "playful-color-block",
+    "complexity": "medium",
+    "priority": 2,
+    "tags": [
+      "textile",
+      "floor",
+      "play",
+      "kids-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

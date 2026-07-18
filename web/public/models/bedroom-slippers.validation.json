@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:44.936518+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/057-bedroom-slippers/models/bedroom-slippers.glb",
+  "sourceSpec": "designs/household-200/specs/bedroom-slippers.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 30180,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 3,
+    "meshCount": 2,
+    "materialCount": 2
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 646,
+    "polygonCount": 1056,
+    "materialCount": 2,
+    "materials": [
+      "butter_yellow",
+      "sage_paint"
+    ],
+    "bounds": {
+      "min": [
+        -0.13999998569488525,
+        -0.10999998450279236,
+        0.0
+      ],
+      "max": [
+        0.14000001549720764,
+        0.11000001430511475,
+        0.07999999821186066
+      ],
+      "size": [
+        0.2800000011920929,
+        0.2199999988079071,
+        0.07999999821186066
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.28,
+      "actual": 0.2800000011920929,
+      "tolerance": 0.008400000000000001
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.22,
+      "actual": 0.2199999988079071,
+      "tolerance": 0.0066
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.08,
+      "actual": 0.07999999821186066,
+      "tolerance": 0.004
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

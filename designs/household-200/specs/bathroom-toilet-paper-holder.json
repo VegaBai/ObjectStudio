@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "id": "bathroom-toilet-paper-holder",
+  "name": "Toilet Paper Holder",
+  "description": "Toilet Paper Holder (厕纸架) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.18,
+    "depth": 0.12,
+    "height": 0.14
+  },
+  "metadata": {
+    "category": "fixture",
+    "room": "bathroom",
+    "archetype": "fixture",
+    "sourceArchetype": "fixture",
+    "nameZh": "厕纸架",
+    "styleVariant": "brushed-metal",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "fixture",
+      "wall",
+      "paper",
+      "bathroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "backplate",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.18,
+          0.0312,
+          0.0308
+        ]
+      },
+      "location": [
+        0,
+        0.0444,
+        0.0154
+      ],
+      "material": "warm_wood",
+      "bevel": 0.003696,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "paper_roll",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1296,
+          0.12,
+          0.0952
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0728
+      ],
+      "material": "soft_white",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "roll_core",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.0396,
+          0.0096,
+          0.0308
+        ]
+      },
+      "location": [
+        0,
+        -0.0552,
+        0.0728
+      ],
+      "material": "charcoal",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "top_bar",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.1476,
+          0.0192,
+          0.0252
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1274
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.002304,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

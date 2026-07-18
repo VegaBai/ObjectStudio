@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:12:23.380157+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/047-bedroom-sleeping-pillow/models/bedroom-sleeping-pillow.glb",
+  "sourceSpec": "designs/household-200/specs/bedroom-sleeping-pillow.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 15564,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 2,
+    "meshCount": 1,
+    "materialCount": 1
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 323,
+    "polygonCount": 528,
+    "materialCount": 1,
+    "materials": [
+      "blush_fabric"
+    ],
+    "bounds": {
+      "min": [
+        -0.3399999439716339,
+        -0.2099999636411667,
+        0.0
+      ],
+      "max": [
+        0.34000006318092346,
+        0.21000002324581146,
+        0.18000000715255737
+      ],
+      "size": [
+        0.6800000071525574,
+        0.41999998688697815,
+        0.18000000715255737
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.68,
+      "actual": 0.6800000071525574,
+      "tolerance": 0.0204
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.41999998688697815,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.18,
+      "actual": 0.18000000715255737,
+      "tolerance": 0.005399999999999999
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

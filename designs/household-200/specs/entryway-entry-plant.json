@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "id": "entryway-entry-plant",
+  "name": "Entryway Potted Plant",
+  "description": "Entryway Potted Plant (玄关盆栽) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.38,
+    "depth": 0.38,
+    "height": 0.72
+  },
+  "metadata": {
+    "category": "greenery",
+    "room": "entryway",
+    "archetype": "plant",
+    "sourceArchetype": "plant",
+    "nameZh": "玄关盆栽",
+    "styleVariant": "organic-greenery",
+    "complexity": "high",
+    "priority": 3,
+    "tags": [
+      "plant",
+      "decor",
+      "entryway",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "pot",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.1824,
+          0.1824,
+          0.2448
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1224
+      ],
+      "material": "terracotta",
+      "bevel": 0.021888,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "stem",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0228,
+        "depth": 0.3024
+      },
+      "location": [
+        0,
+        0,
+        0.3528
+      ],
+      "material": "sage_paint",
+      "segments": 20,
+      "bevel": 0.001824,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "top_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1292,
+          0.1292,
+          0.4176
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.5112
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "left_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1216,
+          0.1596,
+          0.3024
+        ]
+      },
+      "location": [
+        -0.1292,
+        0,
+        0.4608
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "right_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1216,
+          0.1596,
+          0.3024
+        ]
+      },
+      "location": [
+        0.1292,
+        0,
+        0.4608
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "front_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1596,
+          0.1216,
+          0.2736
+        ]
+      },
+      "location": [
+        0,
+        -0.1292,
+        0.4032
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "back_leaf",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1596,
+          0.1216,
+          0.2736
+        ]
+      },
+      "location": [
+        0,
+        0.1292,
+        0.4248
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

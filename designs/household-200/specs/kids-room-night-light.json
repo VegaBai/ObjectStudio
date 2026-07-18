@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "id": "kids-room-night-light",
+  "name": "Kids Night Light",
+  "description": "Kids Night Light (儿童夜灯) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.2,
+    "depth": 0.2,
+    "height": 0.24
+  },
+  "metadata": {
+    "category": "lighting",
+    "room": "kids-room",
+    "archetype": "lamp",
+    "sourceArchetype": "lamp",
+    "nameZh": "儿童夜灯",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "lighting",
+      "bedside",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "lamp"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_light": {
+      "emission_color": [
+        1.0,
+        0.64448,
+        0.201556,
+        1.0
+      ],
+      "roughness": 0.42,
+      "emission_strength": 1.6,
+      "base_color": [
+        1.0,
+        0.64448,
+        0.201556,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2,
+          0.2,
+          0.0192
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0096
+      ],
+      "material": "warm_wood",
+      "bevel": 0.002304,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "stem",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.016,
+        "depth": 0.1392
+      },
+      "location": [
+        0,
+        0,
+        0.0888
+      ],
+      "material": "sage_paint",
+      "segments": 24,
+      "bevel": 0.00128,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "shade",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2,
+          0.2,
+          0.0816
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1992
+      ],
+      "material": "warm_light",
+      "bevel": 0.009792,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "switch",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.008
+      },
+      "location": [
+        0,
+        -0.036,
+        0.01248
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

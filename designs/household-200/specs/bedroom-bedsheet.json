@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "bedroom-bedsheet",
+  "name": "Folded Bedsheet",
+  "description": "Folded Bedsheet (床单) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.52,
+    "depth": 0.38,
+    "height": 0.08
+  },
+  "metadata": {
+    "category": "bedding",
+    "room": "bedroom",
+    "archetype": "textile",
+    "sourceArchetype": "textile",
+    "nameZh": "床单",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "bedding",
+      "folded",
+      "textile",
+      "bedroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "textile",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.52,
+          0.38,
+          0.08
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.04
+      ],
+      "material": "blush_fabric",
+      "bevel": 0.0096,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

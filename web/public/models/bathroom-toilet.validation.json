@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:07.040706+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/103-bathroom-toilet/models/bathroom-toilet.glb",
+  "sourceSpec": "designs/household-200/specs/bathroom-toilet.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 85356,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 7,
+    "meshCount": 6,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 2121,
+    "polygonCount": 2148,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "glass",
+      "sage_paint",
+      "soft_white"
+    ],
+    "bounds": {
+      "min": [
+        -0.19999997317790985,
+        -0.3399999439716339,
+        0.0
+      ],
+      "max": [
+        0.20000004768371582,
+        0.3400000035762787,
+        0.7599999904632568
+      ],
+      "size": [
+        0.40000002086162567,
+        0.6799999475479126,
+        0.7599999904632568
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.4,
+      "actual": 0.40000002086162567,
+      "tolerance": 0.012
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.68,
+      "actual": 0.6799999475479126,
+      "tolerance": 0.0204
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.76,
+      "actual": 0.7599999904632568,
+      "tolerance": 0.0228
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

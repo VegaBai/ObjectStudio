@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "study-mouse",
+  "name": "Computer Mouse",
+  "description": "Computer Mouse (鼠标) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:11:46.040325+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/study-mouse.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "study-mouse.glb",
+    "blend": null,
+    "sha256": "db324a4cba6d872ea184d58f2d75648b5f56141e8f8ed1f5536b404082fb29c3",
+    "bytes": 40872
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 522,
+    "polygonCount": 528,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.034999992698431015,
+        -0.0599999874830246,
+        0.0
+      ],
+      "max": [
+        0.03500000387430191,
+        0.06000000610947609,
+        0.04000000283122063
+      ],
+      "size": [
+        0.06999999657273293,
+        0.11999999359250069,
+        0.04000000283122063
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.07,
+      "depth": 0.12,
+      "height": 0.04
+    }
+  },
+  "metadata": {
+    "category": "electronics",
+    "room": "study",
+    "archetype": "electronics",
+    "sourceArchetype": "electronics",
+    "nameZh": "鼠标",
+    "styleVariant": "compact-modern",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "electronics",
+      "computer",
+      "input",
+      "study",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

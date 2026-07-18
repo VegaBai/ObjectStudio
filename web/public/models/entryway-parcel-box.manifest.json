@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "entryway-parcel-box",
+  "name": "Parcel Box",
+  "description": "Parcel Box (快递纸箱) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:47.423865+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/entryway-parcel-box.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "entryway-parcel-box.glb",
+    "blend": null,
+    "sha256": "43c22edc9ecc91e52e8e3be8061e085b805a5b1a52cd20a5d47712fc94e209c0",
+    "bytes": 41916
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.20999999344348907,
+        -0.1599999964237213,
+        0.0
+      ],
+      "max": [
+        0.20999999344348907,
+        0.1599999964237213,
+        0.2800000011920929
+      ],
+      "size": [
+        0.41999998688697815,
+        0.3199999928474426,
+        0.2800000011920929
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.42,
+      "depth": 0.32,
+      "height": 0.28
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "entryway",
+    "archetype": "container",
+    "sourceArchetype": "box",
+    "nameZh": "快递纸箱",
+    "styleVariant": "kraft-paper",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "box",
+      "delivery",
+      "entryway",
+      "household-200",
+      "cute-cozy",
+      "container"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

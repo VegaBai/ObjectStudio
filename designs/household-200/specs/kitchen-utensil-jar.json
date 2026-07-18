@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "kitchen-utensil-jar",
+  "name": "Utensil Jar",
+  "description": "Utensil Jar (厨具筒) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.14,
+    "depth": 0.14,
+    "height": 0.2
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "kitchen",
+    "archetype": "cup",
+    "sourceArchetype": "cup",
+    "nameZh": "厨具筒",
+    "styleVariant": "clean-ceramic",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "organizer",
+      "utensils",
+      "countertop",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "cup"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "cup_body",
+      "primitive": "cone",
+      "dimensions": {
+        "radius1": 0.0546,
+        "radius2": 0.0665,
+        "depth": 0.176
+      },
+      "location": [
+        0,
+        0,
+        0.088
+      ],
+      "material": "soft_white",
+      "segments": 40,
+      "bevel": 0.00399,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "cup_rim",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.0637,
+        "minor_radius": 0.0063
+      },
+      "location": [
+        0,
+        0,
+        0.1937
+      ],
+      "material": "butter_yellow",
+      "segments": 40,
+      "minor_segments": 12,
+      "smooth": true
+    },
+    {
+      "name": "cup_inside",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0504,
+        "depth": 0.009
+      },
+      "location": [
+        0,
+        0,
+        0.182
+      ],
+      "material": "cream_fabric",
+      "segments": 40,
+      "bevel": 0.00072,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

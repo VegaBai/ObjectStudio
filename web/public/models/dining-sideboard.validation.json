@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:13:29.542593+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/083-dining-sideboard/models/dining-sideboard.glb",
+  "sourceSpec": "designs/household-200/specs/dining-sideboard.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 71032,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1798,
+    "polygonCount": 1620,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.675000011920929,
+        -0.22499999403953552,
+        0.0
+      ],
+      "max": [
+        0.675000011920929,
+        0.22499999403953552,
+        0.8399999737739563
+      ],
+      "size": [
+        1.350000023841858,
+        0.44999998807907104,
+        0.8399999737739563
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 1.35,
+      "actual": 1.350000023841858,
+      "tolerance": 0.0405
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.45,
+      "actual": 0.44999998807907104,
+      "tolerance": 0.0135
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.84,
+      "actual": 0.8399999737739563,
+      "tolerance": 0.025199999999999997
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

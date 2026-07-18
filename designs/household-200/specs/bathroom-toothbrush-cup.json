@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "bathroom-toothbrush-cup",
+  "name": "Toothbrush Cup",
+  "description": "Toothbrush Cup (牙刷杯) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.09,
+    "depth": 0.09,
+    "height": 0.12
+  },
+  "metadata": {
+    "category": "toiletry",
+    "room": "bathroom",
+    "archetype": "cup",
+    "sourceArchetype": "cup",
+    "nameZh": "牙刷杯",
+    "styleVariant": "clean-ceramic",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "toiletry",
+      "organizer",
+      "countertop",
+      "bathroom",
+      "household-200",
+      "cute-cozy",
+      "cup"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "cup_body",
+      "primitive": "cone",
+      "dimensions": {
+        "radius1": 0.0351,
+        "radius2": 0.04275,
+        "depth": 0.1056
+      },
+      "location": [
+        0,
+        0,
+        0.0528
+      ],
+      "material": "soft_white",
+      "segments": 40,
+      "bevel": 0.002565,
+      "bevel_segments": 3,
+      "smooth": true
+    },
+    {
+      "name": "cup_rim",
+      "primitive": "torus",
+      "dimensions": {
+        "major_radius": 0.04095,
+        "minor_radius": 0.00405
+      },
+      "location": [
+        0,
+        0,
+        0.11595
+      ],
+      "material": "sage_paint",
+      "segments": 40,
+      "minor_segments": 12,
+      "smooth": true
+    },
+    {
+      "name": "cup_inside",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0324,
+        "depth": 0.0054
+      },
+      "location": [
+        0,
+        0,
+        0.1092
+      ],
+      "material": "cream_fabric",
+      "segments": 40,
+      "bevel": 0.000432,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

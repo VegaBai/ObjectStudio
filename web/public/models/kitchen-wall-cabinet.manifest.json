@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-wall-cabinet",
+  "name": "Kitchen Wall Cabinet",
+  "description": "Kitchen Wall Cabinet (厨房吊柜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:57.848231+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-wall-cabinet.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-wall-cabinet.glb",
+    "blend": null,
+    "sha256": "da4dbf5f2ade6bb8bc99e91e7b0532c2627a0f3b88d3e84fe6273b698a554772",
+    "bytes": 71032
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.44999998807907104,
+        -0.17000000178813934,
+        0.0
+      ],
+      "max": [
+        0.44999998807907104,
+        0.17000000178813934,
+        0.7200000286102295
+      ],
+      "size": [
+        0.8999999761581421,
+        0.3400000035762787,
+        0.7200000286102295
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.9,
+      "depth": 0.34,
+      "height": 0.72
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "kitchen",
+    "archetype": "cabinet",
+    "sourceArchetype": "cabinet",
+    "nameZh": "厨房吊柜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "cabinet",
+      "wall",
+      "storage",
+      "kitchen",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

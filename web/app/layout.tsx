@@ -1,36 +1,55 @@
 import type { Metadata } from "next";
+import { headers } from "next/headers";
 import "./globals.css";
 
-export const metadata: Metadata = {
-  title: {
-    default: "Object Studio — 三维生活场景编辑器",
-    template: "%s · Object Studio",
-  },
-  description:
-    "导入 Blender 生成的 GLB 小物模型，在浏览器中布置、编辑并导出完整三维场景。",
-  icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
-  },
-  openGraph: {
-    title: "Object Studio — 三维生活场景编辑器",
-    description: "从 Blender 模型库到可编辑的 Three.js 场景。",
-    images: [
-      {
-        url: "/og.png",
-        width: 1200,
-        height: 630,
-        alt: "Object Studio 编辑器",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Object Studio — 三维生活场景编辑器",
-    description: "从 Blender 模型库到可编辑的 Three.js 场景。",
-    images: ["/og.png"],
-  },
-};
+const FALLBACK_ORIGIN = "https://object-studio-3d.vegabeyond.chatgpt.site";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const requestHeaders = await headers();
+  const host = (requestHeaders.get("x-forwarded-host") ?? requestHeaders.get("host") ?? "")
+    .split(",")[0]
+    .trim();
+  const forwardedProtocol = requestHeaders.get("x-forwarded-proto")?.split(",")[0].trim();
+  const protocol = forwardedProtocol || (host.startsWith("localhost") ? "http" : "https");
+  let origin = FALLBACK_ORIGIN;
+  try {
+    if (host) origin = new URL(`${protocol}://${host}`).origin;
+  } catch {
+    origin = FALLBACK_ORIGIN;
+  }
+  const socialImage = new URL("/og.png", `${origin}/`).toString();
+
+  return {
+    title: {
+      default: "Object Studio — 按真实户型规划三维家具",
+      template: "%s · Object Studio",
+    },
+    description:
+      "把米制户型图转成可编辑的三维房屋，自动识别房间、避开门窗布置家具，并按房间或全屋重新生成方案。",
+    icons: {
+      icon: "/favicon.svg",
+      shortcut: "/favicon.svg",
+    },
+    openGraph: {
+      title: "Object Studio — 从户型图到可换版的三维家具方案",
+      description: "真实比例与门窗、Blender 5.2 家具、约束式自动布置，以及 Three.js 玩偶屋剖切预览。",
+      images: [
+        {
+          url: socialImage,
+          width: 1728,
+          height: 910,
+          alt: "Object Studio 将米制户型图转换为温馨三维房屋并自动布置家具",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Object Studio — 从户型图到三维家具方案",
+      description: "自动识别房间、避开门窗合理布置，并按单个房间或全屋换一版。",
+      images: [socialImage],
+    },
+  };
+}
 
 export default function RootLayout({
   children,

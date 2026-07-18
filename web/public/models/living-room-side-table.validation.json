@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:11:03.971388+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/004-living-room-side-table/models/living-room-side-table.glb",
+  "sourceSpec": "designs/household-200/specs/living-room-side-table.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 81188,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 7,
+    "meshCount": 6,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 2304,
+    "polygonCount": 1128,
+    "materialCount": 3,
+    "materials": [
+      "light_wood",
+      "terracotta",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.2199999988079071,
+        -0.2199999988079071,
+        0.0
+      ],
+      "max": [
+        0.2199999988079071,
+        0.2199999988079071,
+        0.5199999809265137
+      ],
+      "size": [
+        0.4399999976158142,
+        0.4399999976158142,
+        0.5199999809265137
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.44,
+      "actual": 0.4399999976158142,
+      "tolerance": 0.0132
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.44,
+      "actual": 0.4399999976158142,
+      "tolerance": 0.0132
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.52,
+      "actual": 0.5199999809265137,
+      "tolerance": 0.0156
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T23:50:45.816133+00:00",
+  "input": "work/collection-stage/20260717T235039105Z/002-replenished-bathroom-toilet-01/models/replenished-bathroom-toilet-01.glb",
+  "sourceSpec": "designs/household-replenishment/specs/replenished-bathroom-toilet-01.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 85576,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 7,
+    "meshCount": 6,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 6,
+    "vertexCount": 2121,
+    "polygonCount": 2148,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "glass",
+      "sage_paint",
+      "soft_white"
+    ],
+    "bounds": {
+      "min": [
+        -0.16999997198581696,
+        -0.25999996066093445,
+        0.0
+      ],
+      "max": [
+        0.17000003159046173,
+        0.2600000202655792,
+        0.7000000476837158
+      ],
+      "size": [
+        0.3400000035762787,
+        0.5199999809265137,
+        0.7000000476837158
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.34,
+      "actual": 0.3400000035762787,
+      "tolerance": 0.0102
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.52,
+      "actual": 0.5199999809265137,
+      "tolerance": 0.0156
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.7,
+      "actual": 0.7000000476837158,
+      "tolerance": 0.020999999999999998
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

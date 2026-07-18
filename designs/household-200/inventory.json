@@ -1,0 +1,4480 @@
+{
+  "schemaVersion": 1,
+  "id": "household-200",
+  "name": "室内生活小物 200 件模型清单",
+  "targetCount": 200,
+  "rooms": [
+    {
+      "id": "living-room",
+      "nameZh": "客厅",
+      "nameEn": "Living Room",
+      "targetCount": 20,
+      "itemCount": 20
+    },
+    {
+      "id": "study",
+      "nameZh": "书房",
+      "nameEn": "Study",
+      "targetCount": 20,
+      "itemCount": 20
+    },
+    {
+      "id": "bedroom",
+      "nameZh": "卧室",
+      "nameEn": "Bedroom",
+      "targetCount": 20,
+      "itemCount": 20
+    },
+    {
+      "id": "kitchen",
+      "nameZh": "厨房",
+      "nameEn": "Kitchen",
+      "targetCount": 20,
+      "itemCount": 20
+    },
+    {
+      "id": "dining",
+      "nameZh": "餐厅",
+      "nameEn": "Dining Room",
+      "targetCount": 20,
+      "itemCount": 20
+    },
+    {
+      "id": "bathroom",
+      "nameZh": "浴室",
+      "nameEn": "Bathroom",
+      "targetCount": 20,
+      "itemCount": 20
+    },
+    {
+      "id": "laundry",
+      "nameZh": "洗衣房",
+      "nameEn": "Laundry",
+      "targetCount": 20,
+      "itemCount": 20
+    },
+    {
+      "id": "entryway",
+      "nameZh": "玄关",
+      "nameEn": "Entryway",
+      "targetCount": 20,
+      "itemCount": 20
+    },
+    {
+      "id": "kids-room",
+      "nameZh": "儿童房",
+      "nameEn": "Kids Room",
+      "targetCount": 20,
+      "itemCount": 20
+    },
+    {
+      "id": "decor-storage",
+      "nameZh": "装饰与收纳",
+      "nameEn": "Decor and Storage",
+      "targetCount": 20,
+      "itemCount": 20
+    }
+  ],
+  "items": [
+    {
+      "id": "living-room-sofa",
+      "nameZh": "双人沙发",
+      "nameEn": "Loveseat Sofa",
+      "room": "living-room",
+      "category": "seating",
+      "archetype": "sofa",
+      "dimensions": {
+        "width": 1.65,
+        "depth": 0.82,
+        "height": 0.82
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/living-room-sofa.json",
+      "tags": [
+        "furniture",
+        "upholstered",
+        "cozy"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "living-room-armchair",
+      "nameZh": "休闲扶手椅",
+      "nameEn": "Lounge Armchair",
+      "room": "living-room",
+      "category": "seating",
+      "archetype": "chair",
+      "dimensions": {
+        "width": 0.78,
+        "depth": 0.78,
+        "height": 0.84
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/living-room-armchair.json",
+      "tags": [
+        "furniture",
+        "upholstered",
+        "reading"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "living-room-coffee-table",
+      "nameZh": "茶几",
+      "nameEn": "Coffee Table",
+      "room": "living-room",
+      "category": "surface",
+      "archetype": "table",
+      "dimensions": {
+        "width": 0.95,
+        "depth": 0.55,
+        "height": 0.4
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-coffee-table.json",
+      "tags": [
+        "furniture",
+        "wood",
+        "centerpiece"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "living-room-side-table",
+      "nameZh": "边几",
+      "nameEn": "Side Table",
+      "room": "living-room",
+      "category": "surface",
+      "archetype": "table",
+      "dimensions": {
+        "width": 0.44,
+        "depth": 0.44,
+        "height": 0.52
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-side-table.json",
+      "tags": [
+        "furniture",
+        "wood",
+        "compact"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "living-room-television",
+      "nameZh": "平板电视",
+      "nameEn": "Flat-screen Television",
+      "room": "living-room",
+      "category": "media",
+      "archetype": "screen",
+      "dimensions": {
+        "width": 1.12,
+        "depth": 0.08,
+        "height": 0.66
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-television.json",
+      "tags": [
+        "electronics",
+        "media",
+        "display"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "living-room-tv-console",
+      "nameZh": "电视柜",
+      "nameEn": "TV Console",
+      "room": "living-room",
+      "category": "storage",
+      "archetype": "cabinet",
+      "dimensions": {
+        "width": 1.42,
+        "depth": 0.42,
+        "height": 0.55
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/living-room-tv-console.json",
+      "tags": [
+        "furniture",
+        "storage",
+        "media"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "living-room-floor-lamp",
+      "nameZh": "落地灯",
+      "nameEn": "Floor Lamp",
+      "room": "living-room",
+      "category": "lighting",
+      "archetype": "lamp",
+      "dimensions": {
+        "width": 0.34,
+        "depth": 0.34,
+        "height": 1.58
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-floor-lamp.json",
+      "tags": [
+        "lighting",
+        "tall",
+        "ambient"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "living-room-table-lamp",
+      "nameZh": "台灯",
+      "nameEn": "Table Lamp",
+      "room": "living-room",
+      "category": "lighting",
+      "archetype": "lamp",
+      "dimensions": {
+        "width": 0.26,
+        "depth": 0.26,
+        "height": 0.46
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-table-lamp.json",
+      "tags": [
+        "lighting",
+        "small-prop",
+        "ambient"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "living-room-area-rug",
+      "nameZh": "客厅地毯",
+      "nameEn": "Area Rug",
+      "room": "living-room",
+      "category": "textile",
+      "archetype": "rug",
+      "dimensions": {
+        "width": 2.2,
+        "depth": 1.6,
+        "height": 0.02
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-area-rug.json",
+      "tags": [
+        "textile",
+        "floor",
+        "cozy"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "living-room-throw-pillow",
+      "nameZh": "抱枕",
+      "nameEn": "Throw Pillow",
+      "room": "living-room",
+      "category": "textile",
+      "archetype": "cushion",
+      "dimensions": {
+        "width": 0.45,
+        "depth": 0.16,
+        "height": 0.45
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-throw-pillow.json",
+      "tags": [
+        "textile",
+        "soft",
+        "decor"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "living-room-throw-blanket",
+      "nameZh": "盖毯",
+      "nameEn": "Folded Throw Blanket",
+      "room": "living-room",
+      "category": "textile",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 0.64,
+        "depth": 0.42,
+        "height": 0.12
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-throw-blanket.json",
+      "tags": [
+        "textile",
+        "folded",
+        "cozy"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "living-room-curtain-pair",
+      "nameZh": "窗帘一对",
+      "nameEn": "Curtain Pair",
+      "room": "living-room",
+      "category": "textile",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 1.8,
+        "depth": 0.1,
+        "height": 2.2
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/living-room-curtain-pair.json",
+      "tags": [
+        "textile",
+        "window",
+        "drapery"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "living-room-wall-clock",
+      "nameZh": "客厅挂钟",
+      "nameEn": "Living Room Wall Clock",
+      "room": "living-room",
+      "category": "decor",
+      "archetype": "clock",
+      "dimensions": {
+        "width": 0.34,
+        "depth": 0.06,
+        "height": 0.34
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-wall-clock.json",
+      "tags": [
+        "decor",
+        "wall",
+        "timepiece"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "living-room-remote-control",
+      "nameZh": "遥控器",
+      "nameEn": "Remote Control",
+      "room": "living-room",
+      "category": "electronics",
+      "archetype": "electronics",
+      "dimensions": {
+        "width": 0.05,
+        "depth": 0.18,
+        "height": 0.025
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/living-room-remote-control.json",
+      "tags": [
+        "electronics",
+        "handheld",
+        "small-prop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "living-room-speaker",
+      "nameZh": "无线音箱",
+      "nameEn": "Wireless Speaker",
+      "room": "living-room",
+      "category": "electronics",
+      "archetype": "electronics",
+      "dimensions": {
+        "width": 0.18,
+        "depth": 0.16,
+        "height": 0.28
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-speaker.json",
+      "tags": [
+        "electronics",
+        "audio",
+        "small-appliance"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "living-room-indoor-plant",
+      "nameZh": "大型绿植",
+      "nameEn": "Indoor Floor Plant",
+      "room": "living-room",
+      "category": "greenery",
+      "archetype": "plant",
+      "dimensions": {
+        "width": 0.58,
+        "depth": 0.58,
+        "height": 1.15
+      },
+      "styleVariant": "organic-greenery",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/living-room-indoor-plant.json",
+      "tags": [
+        "plant",
+        "foliage",
+        "floor"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "living-room-plant-pot",
+      "nameZh": "陶制花盆",
+      "nameEn": "Ceramic Plant Pot",
+      "room": "living-room",
+      "category": "greenery",
+      "archetype": "vase",
+      "dimensions": {
+        "width": 0.3,
+        "depth": 0.3,
+        "height": 0.27
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-plant-pot.json",
+      "tags": [
+        "ceramic",
+        "container",
+        "plant"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "living-room-magazine-stack",
+      "nameZh": "杂志叠",
+      "nameEn": "Magazine Stack",
+      "room": "living-room",
+      "category": "reading",
+      "archetype": "book",
+      "dimensions": {
+        "width": 0.24,
+        "depth": 0.31,
+        "height": 0.09
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/living-room-magazine-stack.json",
+      "tags": [
+        "paper",
+        "reading",
+        "small-prop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "living-room-decorative-tray",
+      "nameZh": "装饰托盘",
+      "nameEn": "Decorative Tray",
+      "room": "living-room",
+      "category": "decor",
+      "archetype": "plate",
+      "dimensions": {
+        "width": 0.42,
+        "depth": 0.28,
+        "height": 0.04
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/living-room-decorative-tray.json",
+      "tags": [
+        "decor",
+        "organizer",
+        "tabletop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "living-room-ottoman",
+      "nameZh": "脚凳",
+      "nameEn": "Upholstered Ottoman",
+      "room": "living-room",
+      "category": "seating",
+      "archetype": "stool",
+      "dimensions": {
+        "width": 0.58,
+        "depth": 0.48,
+        "height": 0.42
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/living-room-ottoman.json",
+      "tags": [
+        "furniture",
+        "upholstered",
+        "footrest"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "study-desk",
+      "nameZh": "书桌",
+      "nameEn": "Writing Desk",
+      "room": "study",
+      "category": "work-surface",
+      "archetype": "desk",
+      "dimensions": {
+        "width": 1.25,
+        "depth": 0.62,
+        "height": 0.75
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/study-desk.json",
+      "tags": [
+        "furniture",
+        "work",
+        "wood"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "study-office-chair",
+      "nameZh": "办公椅",
+      "nameEn": "Office Chair",
+      "room": "study",
+      "category": "seating",
+      "archetype": "chair",
+      "dimensions": {
+        "width": 0.64,
+        "depth": 0.64,
+        "height": 1.05
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/study-office-chair.json",
+      "tags": [
+        "furniture",
+        "ergonomic",
+        "work"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "study-bookcase",
+      "nameZh": "书柜",
+      "nameEn": "Bookcase",
+      "room": "study",
+      "category": "storage",
+      "archetype": "shelf",
+      "dimensions": {
+        "width": 0.9,
+        "depth": 0.32,
+        "height": 1.8
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/study-bookcase.json",
+      "tags": [
+        "furniture",
+        "books",
+        "vertical"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "study-desk-lamp",
+      "nameZh": "书桌灯",
+      "nameEn": "Desk Lamp",
+      "room": "study",
+      "category": "lighting",
+      "archetype": "lamp",
+      "dimensions": {
+        "width": 0.22,
+        "depth": 0.32,
+        "height": 0.48
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/study-desk-lamp.json",
+      "tags": [
+        "lighting",
+        "task",
+        "adjustable"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "study-laptop",
+      "nameZh": "笔记本电脑",
+      "nameEn": "Laptop Computer",
+      "room": "study",
+      "category": "electronics",
+      "archetype": "screen",
+      "dimensions": {
+        "width": 0.34,
+        "depth": 0.24,
+        "height": 0.02
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/study-laptop.json",
+      "tags": [
+        "electronics",
+        "computer",
+        "portable"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "study-monitor",
+      "nameZh": "显示器",
+      "nameEn": "Desktop Monitor",
+      "room": "study",
+      "category": "electronics",
+      "archetype": "screen",
+      "dimensions": {
+        "width": 0.62,
+        "depth": 0.2,
+        "height": 0.48
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/study-monitor.json",
+      "tags": [
+        "electronics",
+        "computer",
+        "display"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "study-keyboard",
+      "nameZh": "键盘",
+      "nameEn": "Computer Keyboard",
+      "room": "study",
+      "category": "electronics",
+      "archetype": "electronics",
+      "dimensions": {
+        "width": 0.44,
+        "depth": 0.14,
+        "height": 0.025
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/study-keyboard.json",
+      "tags": [
+        "electronics",
+        "computer",
+        "input"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "study-mouse",
+      "nameZh": "鼠标",
+      "nameEn": "Computer Mouse",
+      "room": "study",
+      "category": "electronics",
+      "archetype": "electronics",
+      "dimensions": {
+        "width": 0.07,
+        "depth": 0.12,
+        "height": 0.04
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/study-mouse.json",
+      "tags": [
+        "electronics",
+        "computer",
+        "input"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "study-notebook",
+      "nameZh": "笔记本",
+      "nameEn": "Paper Notebook",
+      "room": "study",
+      "category": "stationery",
+      "archetype": "book",
+      "dimensions": {
+        "width": 0.16,
+        "depth": 0.22,
+        "height": 0.018
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/study-notebook.json",
+      "tags": [
+        "paper",
+        "writing",
+        "stationery"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "study-pen-cup",
+      "nameZh": "笔筒",
+      "nameEn": "Pen Cup",
+      "room": "study",
+      "category": "stationery",
+      "archetype": "cup",
+      "dimensions": {
+        "width": 0.09,
+        "depth": 0.09,
+        "height": 0.12
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/study-pen-cup.json",
+      "tags": [
+        "stationery",
+        "organizer",
+        "small-prop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "study-stapler",
+      "nameZh": "订书机",
+      "nameEn": "Desk Stapler",
+      "room": "study",
+      "category": "stationery",
+      "archetype": "tool",
+      "dimensions": {
+        "width": 0.04,
+        "depth": 0.14,
+        "height": 0.06
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/study-stapler.json",
+      "tags": [
+        "stationery",
+        "desk",
+        "tool"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "study-printer",
+      "nameZh": "打印机",
+      "nameEn": "Desktop Printer",
+      "room": "study",
+      "category": "electronics",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.45,
+        "depth": 0.38,
+        "height": 0.22
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/study-printer.json",
+      "tags": [
+        "electronics",
+        "office",
+        "appliance"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "study-filing-cabinet",
+      "nameZh": "文件柜",
+      "nameEn": "Filing Cabinet",
+      "room": "study",
+      "category": "storage",
+      "archetype": "drawer-unit",
+      "dimensions": {
+        "width": 0.46,
+        "depth": 0.56,
+        "height": 0.7
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/study-filing-cabinet.json",
+      "tags": [
+        "furniture",
+        "files",
+        "storage"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "study-wastebasket",
+      "nameZh": "书房废纸篓",
+      "nameEn": "Study Wastebasket",
+      "room": "study",
+      "category": "storage",
+      "archetype": "basket",
+      "dimensions": {
+        "width": 0.28,
+        "depth": 0.28,
+        "height": 0.34
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/study-wastebasket.json",
+      "tags": [
+        "basket",
+        "paper",
+        "floor"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "study-wall-shelf",
+      "nameZh": "书房壁架",
+      "nameEn": "Study Wall Shelf",
+      "room": "study",
+      "category": "storage",
+      "archetype": "shelf",
+      "dimensions": {
+        "width": 0.9,
+        "depth": 0.22,
+        "height": 0.08
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/study-wall-shelf.json",
+      "tags": [
+        "wall",
+        "storage",
+        "books"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "study-desk-organizer",
+      "nameZh": "桌面收纳盒",
+      "nameEn": "Desk Organizer",
+      "room": "study",
+      "category": "stationery",
+      "archetype": "box",
+      "dimensions": {
+        "width": 0.28,
+        "depth": 0.18,
+        "height": 0.1
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/study-desk-organizer.json",
+      "tags": [
+        "organizer",
+        "desk",
+        "stationery"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "study-headphones",
+      "nameZh": "头戴耳机",
+      "nameEn": "Over-ear Headphones",
+      "room": "study",
+      "category": "electronics",
+      "archetype": "electronics",
+      "dimensions": {
+        "width": 0.19,
+        "depth": 0.08,
+        "height": 0.21
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/study-headphones.json",
+      "tags": [
+        "electronics",
+        "audio",
+        "wearable"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "study-router",
+      "nameZh": "无线路由器",
+      "nameEn": "Wireless Router",
+      "room": "study",
+      "category": "electronics",
+      "archetype": "electronics",
+      "dimensions": {
+        "width": 0.2,
+        "depth": 0.15,
+        "height": 0.05
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/study-router.json",
+      "tags": [
+        "electronics",
+        "network",
+        "small-appliance"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "study-corkboard",
+      "nameZh": "软木留言板",
+      "nameEn": "Cork Notice Board",
+      "room": "study",
+      "category": "decor",
+      "archetype": "frame",
+      "dimensions": {
+        "width": 0.7,
+        "depth": 0.04,
+        "height": 0.5
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/study-corkboard.json",
+      "tags": [
+        "wall",
+        "notes",
+        "organizer"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "study-book-stack",
+      "nameZh": "书籍叠",
+      "nameEn": "Book Stack",
+      "room": "study",
+      "category": "reading",
+      "archetype": "book",
+      "dimensions": {
+        "width": 0.24,
+        "depth": 0.18,
+        "height": 0.2
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/study-book-stack.json",
+      "tags": [
+        "books",
+        "reading",
+        "stacked"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "bedroom-bed-frame",
+      "nameZh": "双人床架",
+      "nameEn": "Double Bed Frame",
+      "room": "bedroom",
+      "category": "sleeping",
+      "archetype": "bed",
+      "dimensions": {
+        "width": 1.6,
+        "depth": 2.05,
+        "height": 0.95
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bedroom-bed-frame.json",
+      "tags": [
+        "furniture",
+        "sleep",
+        "wood"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "bedroom-mattress",
+      "nameZh": "床垫",
+      "nameEn": "Mattress",
+      "room": "bedroom",
+      "category": "bedding",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 1.52,
+        "depth": 1.95,
+        "height": 0.24
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bedroom-mattress.json",
+      "tags": [
+        "bedding",
+        "soft",
+        "sleep"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "bedroom-nightstand",
+      "nameZh": "床头柜",
+      "nameEn": "Nightstand",
+      "room": "bedroom",
+      "category": "storage",
+      "archetype": "drawer-unit",
+      "dimensions": {
+        "width": 0.48,
+        "depth": 0.42,
+        "height": 0.55
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bedroom-nightstand.json",
+      "tags": [
+        "furniture",
+        "bedside",
+        "storage"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "bedroom-wardrobe",
+      "nameZh": "衣柜",
+      "nameEn": "Bedroom Wardrobe",
+      "room": "bedroom",
+      "category": "storage",
+      "archetype": "wardrobe",
+      "dimensions": {
+        "width": 1.4,
+        "depth": 0.58,
+        "height": 2.05
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bedroom-wardrobe.json",
+      "tags": [
+        "furniture",
+        "clothing",
+        "storage"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "bedroom-dresser",
+      "nameZh": "斗柜",
+      "nameEn": "Bedroom Dresser",
+      "room": "bedroom",
+      "category": "storage",
+      "archetype": "drawer-unit",
+      "dimensions": {
+        "width": 1,
+        "depth": 0.48,
+        "height": 0.82
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bedroom-dresser.json",
+      "tags": [
+        "furniture",
+        "drawers",
+        "storage"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "bedroom-bedside-lamp",
+      "nameZh": "床头灯",
+      "nameEn": "Bedside Lamp",
+      "room": "bedroom",
+      "category": "lighting",
+      "archetype": "lamp",
+      "dimensions": {
+        "width": 0.24,
+        "depth": 0.24,
+        "height": 0.42
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bedroom-bedside-lamp.json",
+      "tags": [
+        "lighting",
+        "bedside",
+        "ambient"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "bedroom-sleeping-pillow",
+      "nameZh": "睡眠枕",
+      "nameEn": "Sleeping Pillow",
+      "room": "bedroom",
+      "category": "bedding",
+      "archetype": "cushion",
+      "dimensions": {
+        "width": 0.68,
+        "depth": 0.42,
+        "height": 0.18
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bedroom-sleeping-pillow.json",
+      "tags": [
+        "bedding",
+        "soft",
+        "sleep"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "bedroom-duvet",
+      "nameZh": "羽绒被",
+      "nameEn": "Folded Duvet",
+      "room": "bedroom",
+      "category": "bedding",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 1.45,
+        "depth": 0.7,
+        "height": 0.18
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bedroom-duvet.json",
+      "tags": [
+        "bedding",
+        "folded",
+        "soft"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "bedroom-bedsheet",
+      "nameZh": "床单",
+      "nameEn": "Folded Bedsheet",
+      "room": "bedroom",
+      "category": "bedding",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 0.52,
+        "depth": 0.38,
+        "height": 0.08
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bedroom-bedsheet.json",
+      "tags": [
+        "bedding",
+        "folded",
+        "textile"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bedroom-alarm-clock",
+      "nameZh": "闹钟",
+      "nameEn": "Alarm Clock",
+      "room": "bedroom",
+      "category": "decor",
+      "archetype": "clock",
+      "dimensions": {
+        "width": 0.14,
+        "depth": 0.07,
+        "height": 0.12
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bedroom-alarm-clock.json",
+      "tags": [
+        "timepiece",
+        "bedside",
+        "small-prop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bedroom-clothes-hanger",
+      "nameZh": "衣架",
+      "nameEn": "Clothes Hanger",
+      "room": "bedroom",
+      "category": "clothing-storage",
+      "archetype": "hanger",
+      "dimensions": {
+        "width": 0.43,
+        "depth": 0.025,
+        "height": 0.22
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/bedroom-clothes-hanger.json",
+      "tags": [
+        "clothing",
+        "closet",
+        "hanger"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "bedroom-laundry-hamper",
+      "nameZh": "卧室脏衣篮",
+      "nameEn": "Bedroom Laundry Hamper",
+      "room": "bedroom",
+      "category": "storage",
+      "archetype": "basket",
+      "dimensions": {
+        "width": 0.42,
+        "depth": 0.42,
+        "height": 0.58
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bedroom-laundry-hamper.json",
+      "tags": [
+        "basket",
+        "clothing",
+        "storage"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bedroom-full-length-mirror",
+      "nameZh": "穿衣镜",
+      "nameEn": "Full-length Mirror",
+      "room": "bedroom",
+      "category": "decor",
+      "archetype": "mirror",
+      "dimensions": {
+        "width": 0.56,
+        "depth": 0.05,
+        "height": 1.65
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bedroom-full-length-mirror.json",
+      "tags": [
+        "mirror",
+        "floor",
+        "dressing"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "bedroom-jewelry-box",
+      "nameZh": "首饰盒",
+      "nameEn": "Jewelry Box",
+      "room": "bedroom",
+      "category": "storage",
+      "archetype": "box",
+      "dimensions": {
+        "width": 0.26,
+        "depth": 0.18,
+        "height": 0.12
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bedroom-jewelry-box.json",
+      "tags": [
+        "storage",
+        "personal",
+        "tabletop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "bedroom-tissue-box",
+      "nameZh": "纸巾盒",
+      "nameEn": "Tissue Box",
+      "room": "bedroom",
+      "category": "utility",
+      "archetype": "box",
+      "dimensions": {
+        "width": 0.24,
+        "depth": 0.13,
+        "height": 0.1
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/bedroom-tissue-box.json",
+      "tags": [
+        "utility",
+        "paper",
+        "small-prop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "bedroom-reading-book",
+      "nameZh": "床头读物",
+      "nameEn": "Bedside Reading Book",
+      "room": "bedroom",
+      "category": "reading",
+      "archetype": "book",
+      "dimensions": {
+        "width": 0.16,
+        "depth": 0.23,
+        "height": 0.025
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/bedroom-reading-book.json",
+      "tags": [
+        "book",
+        "reading",
+        "bedside"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "bedroom-slippers",
+      "nameZh": "居家拖鞋",
+      "nameEn": "House Slippers",
+      "room": "bedroom",
+      "category": "clothing",
+      "archetype": "footwear",
+      "dimensions": {
+        "width": 0.28,
+        "depth": 0.22,
+        "height": 0.08
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bedroom-slippers.json",
+      "tags": [
+        "footwear",
+        "pair",
+        "soft"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bedroom-blackout-curtains",
+      "nameZh": "遮光窗帘",
+      "nameEn": "Blackout Curtains",
+      "room": "bedroom",
+      "category": "textile",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 1.9,
+        "depth": 0.12,
+        "height": 2.3
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bedroom-blackout-curtains.json",
+      "tags": [
+        "textile",
+        "window",
+        "privacy"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "bedroom-bedroom-bench",
+      "nameZh": "床尾凳",
+      "nameEn": "End-of-bed Bench",
+      "room": "bedroom",
+      "category": "seating",
+      "archetype": "bench",
+      "dimensions": {
+        "width": 1.1,
+        "depth": 0.4,
+        "height": 0.46
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bedroom-bedroom-bench.json",
+      "tags": [
+        "furniture",
+        "seating",
+        "bedroom"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bedroom-coat-rack",
+      "nameZh": "卧室衣帽架",
+      "nameEn": "Bedroom Coat Rack",
+      "room": "bedroom",
+      "category": "clothing-storage",
+      "archetype": "hanger",
+      "dimensions": {
+        "width": 0.48,
+        "depth": 0.48,
+        "height": 1.72
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bedroom-coat-rack.json",
+      "tags": [
+        "furniture",
+        "clothing",
+        "vertical"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kitchen-refrigerator",
+      "nameZh": "冰箱",
+      "nameEn": "Refrigerator",
+      "room": "kitchen",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.78,
+        "depth": 0.72,
+        "height": 1.82
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kitchen-refrigerator.json",
+      "tags": [
+        "appliance",
+        "cold-storage",
+        "kitchen"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "kitchen-oven-range",
+      "nameZh": "烤箱灶台",
+      "nameEn": "Oven Range",
+      "room": "kitchen",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.76,
+        "depth": 0.66,
+        "height": 0.92
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kitchen-oven-range.json",
+      "tags": [
+        "appliance",
+        "cooking",
+        "kitchen"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "kitchen-range-hood",
+      "nameZh": "抽油烟机",
+      "nameEn": "Range Hood",
+      "room": "kitchen",
+      "category": "appliance",
+      "archetype": "fixture",
+      "dimensions": {
+        "width": 0.78,
+        "depth": 0.5,
+        "height": 0.35
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kitchen-range-hood.json",
+      "tags": [
+        "appliance",
+        "ventilation",
+        "wall"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kitchen-sink-cabinet",
+      "nameZh": "水槽柜",
+      "nameEn": "Sink Base Cabinet",
+      "room": "kitchen",
+      "category": "fixture",
+      "archetype": "cabinet",
+      "dimensions": {
+        "width": 1,
+        "depth": 0.62,
+        "height": 0.9
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kitchen-sink-cabinet.json",
+      "tags": [
+        "cabinet",
+        "sink",
+        "kitchen"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "kitchen-wall-cabinet",
+      "nameZh": "厨房吊柜",
+      "nameEn": "Kitchen Wall Cabinet",
+      "room": "kitchen",
+      "category": "storage",
+      "archetype": "cabinet",
+      "dimensions": {
+        "width": 0.9,
+        "depth": 0.34,
+        "height": 0.72
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kitchen-wall-cabinet.json",
+      "tags": [
+        "cabinet",
+        "wall",
+        "storage"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "kitchen-island-cart",
+      "nameZh": "厨房岛台车",
+      "nameEn": "Kitchen Island Cart",
+      "room": "kitchen",
+      "category": "work-surface",
+      "archetype": "table",
+      "dimensions": {
+        "width": 1.05,
+        "depth": 0.58,
+        "height": 0.9
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kitchen-island-cart.json",
+      "tags": [
+        "furniture",
+        "prep",
+        "mobile"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kitchen-microwave",
+      "nameZh": "微波炉",
+      "nameEn": "Microwave Oven",
+      "room": "kitchen",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.5,
+        "depth": 0.4,
+        "height": 0.3
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-microwave.json",
+      "tags": [
+        "appliance",
+        "heating",
+        "countertop"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kitchen-toaster",
+      "nameZh": "烤面包机",
+      "nameEn": "Toaster",
+      "room": "kitchen",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.3,
+        "depth": 0.18,
+        "height": 0.2
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-toaster.json",
+      "tags": [
+        "appliance",
+        "breakfast",
+        "countertop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kitchen-kettle",
+      "nameZh": "电热水壶",
+      "nameEn": "Electric Kettle",
+      "room": "kitchen",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.22,
+        "depth": 0.18,
+        "height": 0.26
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-kettle.json",
+      "tags": [
+        "appliance",
+        "water",
+        "countertop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kitchen-blender",
+      "nameZh": "料理机",
+      "nameEn": "Countertop Blender",
+      "room": "kitchen",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.2,
+        "depth": 0.2,
+        "height": 0.43
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-blender.json",
+      "tags": [
+        "appliance",
+        "food-prep",
+        "countertop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kitchen-coffee-maker",
+      "nameZh": "咖啡机",
+      "nameEn": "Coffee Maker",
+      "room": "kitchen",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.26,
+        "depth": 0.34,
+        "height": 0.36
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kitchen-coffee-maker.json",
+      "tags": [
+        "appliance",
+        "coffee",
+        "countertop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kitchen-saucepan",
+      "nameZh": "带柄奶锅",
+      "nameEn": "Saucepan",
+      "room": "kitchen",
+      "category": "cookware",
+      "archetype": "cookware",
+      "dimensions": {
+        "width": 0.36,
+        "depth": 0.2,
+        "height": 0.14
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-saucepan.json",
+      "tags": [
+        "cookware",
+        "metal",
+        "stovetop"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kitchen-frying-pan",
+      "nameZh": "平底煎锅",
+      "nameEn": "Frying Pan",
+      "room": "kitchen",
+      "category": "cookware",
+      "archetype": "cookware",
+      "dimensions": {
+        "width": 0.48,
+        "depth": 0.28,
+        "height": 0.08
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-frying-pan.json",
+      "tags": [
+        "cookware",
+        "metal",
+        "stovetop"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kitchen-cutting-board",
+      "nameZh": "砧板",
+      "nameEn": "Cutting Board",
+      "room": "kitchen",
+      "category": "food-prep",
+      "archetype": "tool",
+      "dimensions": {
+        "width": 0.42,
+        "depth": 0.28,
+        "height": 0.025
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/kitchen-cutting-board.json",
+      "tags": [
+        "food-prep",
+        "wood",
+        "countertop"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kitchen-chef-knife",
+      "nameZh": "厨师刀",
+      "nameEn": "Chef Knife",
+      "room": "kitchen",
+      "category": "food-prep",
+      "archetype": "tool",
+      "dimensions": {
+        "width": 0.05,
+        "depth": 0.34,
+        "height": 0.025
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-chef-knife.json",
+      "tags": [
+        "food-prep",
+        "cutting",
+        "tool"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kitchen-mixing-bowl",
+      "nameZh": "搅拌碗",
+      "nameEn": "Mixing Bowl",
+      "room": "kitchen",
+      "category": "cookware",
+      "archetype": "bowl",
+      "dimensions": {
+        "width": 0.3,
+        "depth": 0.3,
+        "height": 0.15
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-mixing-bowl.json",
+      "tags": [
+        "bowl",
+        "food-prep",
+        "kitchen"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kitchen-plate-stack",
+      "nameZh": "餐盘叠",
+      "nameEn": "Plate Stack",
+      "room": "kitchen",
+      "category": "tableware",
+      "archetype": "plate",
+      "dimensions": {
+        "width": 0.27,
+        "depth": 0.27,
+        "height": 0.09
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-plate-stack.json",
+      "tags": [
+        "tableware",
+        "stacked",
+        "ceramic"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kitchen-mug",
+      "nameZh": "马克杯",
+      "nameEn": "Ceramic Mug",
+      "room": "kitchen",
+      "category": "drinkware",
+      "archetype": "cup",
+      "dimensions": {
+        "width": 0.13,
+        "depth": 0.1,
+        "height": 0.11
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-mug.json",
+      "tags": [
+        "drinkware",
+        "ceramic",
+        "handle"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kitchen-utensil-jar",
+      "nameZh": "厨具筒",
+      "nameEn": "Utensil Jar",
+      "room": "kitchen",
+      "category": "storage",
+      "archetype": "cup",
+      "dimensions": {
+        "width": 0.14,
+        "depth": 0.14,
+        "height": 0.2
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-utensil-jar.json",
+      "tags": [
+        "organizer",
+        "utensils",
+        "countertop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kitchen-trash-bin",
+      "nameZh": "厨房垃圾桶",
+      "nameEn": "Kitchen Trash Bin",
+      "room": "kitchen",
+      "category": "utility",
+      "archetype": "basket",
+      "dimensions": {
+        "width": 0.36,
+        "depth": 0.3,
+        "height": 0.62
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kitchen-trash-bin.json",
+      "tags": [
+        "waste",
+        "utility",
+        "floor"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "dining-dining-table",
+      "nameZh": "餐桌",
+      "nameEn": "Dining Table",
+      "room": "dining",
+      "category": "surface",
+      "archetype": "table",
+      "dimensions": {
+        "width": 1.6,
+        "depth": 0.88,
+        "height": 0.76
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/dining-dining-table.json",
+      "tags": [
+        "furniture",
+        "dining",
+        "wood"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "dining-dining-chair",
+      "nameZh": "餐椅",
+      "nameEn": "Dining Chair",
+      "room": "dining",
+      "category": "seating",
+      "archetype": "chair",
+      "dimensions": {
+        "width": 0.48,
+        "depth": 0.52,
+        "height": 0.88
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/dining-dining-chair.json",
+      "tags": [
+        "furniture",
+        "seating",
+        "dining"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "dining-sideboard",
+      "nameZh": "餐边柜",
+      "nameEn": "Dining Sideboard",
+      "room": "dining",
+      "category": "storage",
+      "archetype": "cabinet",
+      "dimensions": {
+        "width": 1.35,
+        "depth": 0.45,
+        "height": 0.84
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/dining-sideboard.json",
+      "tags": [
+        "furniture",
+        "storage",
+        "serving"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "dining-pendant-light",
+      "nameZh": "餐厅吊灯",
+      "nameEn": "Dining Pendant Light",
+      "room": "dining",
+      "category": "lighting",
+      "archetype": "lamp",
+      "dimensions": {
+        "width": 0.48,
+        "depth": 0.48,
+        "height": 0.42
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/dining-pendant-light.json",
+      "tags": [
+        "lighting",
+        "ceiling",
+        "dining"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "dining-placemat",
+      "nameZh": "餐垫",
+      "nameEn": "Placemat",
+      "room": "dining",
+      "category": "textile",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 0.45,
+        "depth": 0.32,
+        "height": 0.006
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/dining-placemat.json",
+      "tags": [
+        "textile",
+        "table-setting",
+        "flat"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "dining-dinner-plate",
+      "nameZh": "正餐盘",
+      "nameEn": "Dinner Plate",
+      "room": "dining",
+      "category": "tableware",
+      "archetype": "plate",
+      "dimensions": {
+        "width": 0.28,
+        "depth": 0.28,
+        "height": 0.028
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/dining-dinner-plate.json",
+      "tags": [
+        "tableware",
+        "ceramic",
+        "dining"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "dining-soup-bowl",
+      "nameZh": "汤碗",
+      "nameEn": "Soup Bowl",
+      "room": "dining",
+      "category": "tableware",
+      "archetype": "bowl",
+      "dimensions": {
+        "width": 0.18,
+        "depth": 0.18,
+        "height": 0.08
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/dining-soup-bowl.json",
+      "tags": [
+        "tableware",
+        "ceramic",
+        "dining"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "dining-wine-glass",
+      "nameZh": "高脚杯",
+      "nameEn": "Wine Glass",
+      "room": "dining",
+      "category": "drinkware",
+      "archetype": "cup",
+      "dimensions": {
+        "width": 0.09,
+        "depth": 0.09,
+        "height": 0.22
+      },
+      "styleVariant": "clear-glass",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/dining-wine-glass.json",
+      "tags": [
+        "drinkware",
+        "glass",
+        "stemmed"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "dining-water-tumbler",
+      "nameZh": "水杯",
+      "nameEn": "Water Tumbler",
+      "room": "dining",
+      "category": "drinkware",
+      "archetype": "cup",
+      "dimensions": {
+        "width": 0.085,
+        "depth": 0.085,
+        "height": 0.13
+      },
+      "styleVariant": "clear-glass",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/dining-water-tumbler.json",
+      "tags": [
+        "drinkware",
+        "glass",
+        "table-setting"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "dining-fork",
+      "nameZh": "餐叉",
+      "nameEn": "Dining Fork",
+      "room": "dining",
+      "category": "cutlery",
+      "archetype": "tool",
+      "dimensions": {
+        "width": 0.025,
+        "depth": 0.2,
+        "height": 0.015
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/dining-fork.json",
+      "tags": [
+        "cutlery",
+        "metal",
+        "table-setting"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "dining-table-knife",
+      "nameZh": "餐刀",
+      "nameEn": "Table Knife",
+      "room": "dining",
+      "category": "cutlery",
+      "archetype": "tool",
+      "dimensions": {
+        "width": 0.022,
+        "depth": 0.22,
+        "height": 0.012
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/dining-table-knife.json",
+      "tags": [
+        "cutlery",
+        "metal",
+        "table-setting"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "dining-spoon",
+      "nameZh": "餐勺",
+      "nameEn": "Dining Spoon",
+      "room": "dining",
+      "category": "cutlery",
+      "archetype": "tool",
+      "dimensions": {
+        "width": 0.04,
+        "depth": 0.2,
+        "height": 0.018
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/dining-spoon.json",
+      "tags": [
+        "cutlery",
+        "metal",
+        "table-setting"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "dining-napkin-holder",
+      "nameZh": "餐巾架",
+      "nameEn": "Napkin Holder",
+      "room": "dining",
+      "category": "tableware",
+      "archetype": "box",
+      "dimensions": {
+        "width": 0.16,
+        "depth": 0.07,
+        "height": 0.12
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/dining-napkin-holder.json",
+      "tags": [
+        "tableware",
+        "organizer",
+        "tabletop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "dining-salt-pepper-set",
+      "nameZh": "盐胡椒瓶组",
+      "nameEn": "Salt and Pepper Set",
+      "room": "dining",
+      "category": "tableware",
+      "archetype": "bottle",
+      "dimensions": {
+        "width": 0.12,
+        "depth": 0.06,
+        "height": 0.12
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/dining-salt-pepper-set.json",
+      "tags": [
+        "seasoning",
+        "pair",
+        "tabletop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "dining-serving-platter",
+      "nameZh": "上菜盘",
+      "nameEn": "Serving Platter",
+      "room": "dining",
+      "category": "tableware",
+      "archetype": "plate",
+      "dimensions": {
+        "width": 0.42,
+        "depth": 0.28,
+        "height": 0.04
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/dining-serving-platter.json",
+      "tags": [
+        "tableware",
+        "serving",
+        "ceramic"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "dining-fruit-bowl",
+      "nameZh": "果盘",
+      "nameEn": "Fruit Bowl",
+      "room": "dining",
+      "category": "decor",
+      "archetype": "bowl",
+      "dimensions": {
+        "width": 0.3,
+        "depth": 0.3,
+        "height": 0.14
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/dining-fruit-bowl.json",
+      "tags": [
+        "decor",
+        "fruit",
+        "tabletop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "dining-flower-vase",
+      "nameZh": "鲜花瓶",
+      "nameEn": "Flower Vase",
+      "room": "dining",
+      "category": "decor",
+      "archetype": "vase",
+      "dimensions": {
+        "width": 0.18,
+        "depth": 0.18,
+        "height": 0.32
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/dining-flower-vase.json",
+      "tags": [
+        "decor",
+        "flowers",
+        "tabletop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "dining-table-runner",
+      "nameZh": "桌旗",
+      "nameEn": "Table Runner",
+      "room": "dining",
+      "category": "textile",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 1.4,
+        "depth": 0.32,
+        "height": 0.008
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/dining-table-runner.json",
+      "tags": [
+        "textile",
+        "table-setting",
+        "decor"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "dining-candle-holder",
+      "nameZh": "烛台",
+      "nameEn": "Candle Holder",
+      "room": "dining",
+      "category": "decor",
+      "archetype": "fixture",
+      "dimensions": {
+        "width": 0.13,
+        "depth": 0.13,
+        "height": 0.24
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/dining-candle-holder.json",
+      "tags": [
+        "decor",
+        "candle",
+        "tabletop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "dining-high-chair",
+      "nameZh": "儿童餐椅",
+      "nameEn": "Child High Chair",
+      "room": "dining",
+      "category": "seating",
+      "archetype": "chair",
+      "dimensions": {
+        "width": 0.56,
+        "depth": 0.62,
+        "height": 0.95
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/dining-high-chair.json",
+      "tags": [
+        "furniture",
+        "child",
+        "dining"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "bathroom-vanity-cabinet",
+      "nameZh": "浴室柜",
+      "nameEn": "Bathroom Vanity Cabinet",
+      "room": "bathroom",
+      "category": "storage",
+      "archetype": "cabinet",
+      "dimensions": {
+        "width": 0.9,
+        "depth": 0.5,
+        "height": 0.82
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bathroom-vanity-cabinet.json",
+      "tags": [
+        "furniture",
+        "bathroom",
+        "storage"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "bathroom-sink-basin",
+      "nameZh": "洗手盆",
+      "nameEn": "Wash Basin",
+      "room": "bathroom",
+      "category": "sanitary",
+      "archetype": "sanitary",
+      "dimensions": {
+        "width": 0.58,
+        "depth": 0.45,
+        "height": 0.16
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bathroom-sink-basin.json",
+      "tags": [
+        "sanitary",
+        "ceramic",
+        "fixture"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "bathroom-toilet",
+      "nameZh": "坐便器",
+      "nameEn": "Toilet",
+      "room": "bathroom",
+      "category": "sanitary",
+      "archetype": "sanitary",
+      "dimensions": {
+        "width": 0.4,
+        "depth": 0.68,
+        "height": 0.76
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bathroom-toilet.json",
+      "tags": [
+        "sanitary",
+        "ceramic",
+        "bathroom"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "bathroom-bathtub",
+      "nameZh": "浴缸",
+      "nameEn": "Bathtub",
+      "room": "bathroom",
+      "category": "sanitary",
+      "archetype": "sanitary",
+      "dimensions": {
+        "width": 1.7,
+        "depth": 0.75,
+        "height": 0.58
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bathroom-bathtub.json",
+      "tags": [
+        "sanitary",
+        "bathing",
+        "bathroom"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "bathroom-shower-enclosure",
+      "nameZh": "淋浴间",
+      "nameEn": "Shower Enclosure",
+      "room": "bathroom",
+      "category": "sanitary",
+      "archetype": "fixture",
+      "dimensions": {
+        "width": 0.92,
+        "depth": 0.92,
+        "height": 2.05
+      },
+      "styleVariant": "clear-glass",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bathroom-shower-enclosure.json",
+      "tags": [
+        "shower",
+        "glass",
+        "fixture"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "bathroom-wall-mirror",
+      "nameZh": "浴室镜",
+      "nameEn": "Bathroom Wall Mirror",
+      "room": "bathroom",
+      "category": "decor",
+      "archetype": "mirror",
+      "dimensions": {
+        "width": 0.72,
+        "depth": 0.04,
+        "height": 0.82
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/bathroom-wall-mirror.json",
+      "tags": [
+        "mirror",
+        "wall",
+        "bathroom"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "bathroom-towel-rack",
+      "nameZh": "毛巾架",
+      "nameEn": "Towel Rack",
+      "room": "bathroom",
+      "category": "fixture",
+      "archetype": "fixture",
+      "dimensions": {
+        "width": 0.62,
+        "depth": 0.1,
+        "height": 0.16
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bathroom-towel-rack.json",
+      "tags": [
+        "fixture",
+        "wall",
+        "towel"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "bathroom-bath-towel",
+      "nameZh": "浴巾",
+      "nameEn": "Folded Bath Towel",
+      "room": "bathroom",
+      "category": "textile",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 0.68,
+        "depth": 0.38,
+        "height": 0.12
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bathroom-bath-towel.json",
+      "tags": [
+        "textile",
+        "folded",
+        "bathroom"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "bathroom-hand-towel",
+      "nameZh": "擦手巾",
+      "nameEn": "Hand Towel",
+      "room": "bathroom",
+      "category": "textile",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 0.35,
+        "depth": 0.06,
+        "height": 0.55
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bathroom-hand-towel.json",
+      "tags": [
+        "textile",
+        "hanging",
+        "bathroom"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bathroom-bath-mat",
+      "nameZh": "浴室脚垫",
+      "nameEn": "Bath Mat",
+      "room": "bathroom",
+      "category": "textile",
+      "archetype": "rug",
+      "dimensions": {
+        "width": 0.72,
+        "depth": 0.48,
+        "height": 0.025
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bathroom-bath-mat.json",
+      "tags": [
+        "textile",
+        "floor",
+        "bathroom"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "bathroom-soap-dispenser",
+      "nameZh": "洗手液瓶",
+      "nameEn": "Soap Dispenser",
+      "room": "bathroom",
+      "category": "toiletry",
+      "archetype": "bottle",
+      "dimensions": {
+        "width": 0.08,
+        "depth": 0.08,
+        "height": 0.2
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bathroom-soap-dispenser.json",
+      "tags": [
+        "toiletry",
+        "pump",
+        "countertop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bathroom-toothbrush-cup",
+      "nameZh": "牙刷杯",
+      "nameEn": "Toothbrush Cup",
+      "room": "bathroom",
+      "category": "toiletry",
+      "archetype": "cup",
+      "dimensions": {
+        "width": 0.09,
+        "depth": 0.09,
+        "height": 0.12
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/bathroom-toothbrush-cup.json",
+      "tags": [
+        "toiletry",
+        "organizer",
+        "countertop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bathroom-toilet-paper-holder",
+      "nameZh": "厕纸架",
+      "nameEn": "Toilet Paper Holder",
+      "room": "bathroom",
+      "category": "fixture",
+      "archetype": "fixture",
+      "dimensions": {
+        "width": 0.18,
+        "depth": 0.12,
+        "height": 0.14
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bathroom-toilet-paper-holder.json",
+      "tags": [
+        "fixture",
+        "wall",
+        "paper"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bathroom-toilet-brush",
+      "nameZh": "马桶刷",
+      "nameEn": "Toilet Brush",
+      "room": "bathroom",
+      "category": "cleaning",
+      "archetype": "cleaning-tool",
+      "dimensions": {
+        "width": 0.13,
+        "depth": 0.13,
+        "height": 0.42
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bathroom-toilet-brush.json",
+      "tags": [
+        "cleaning",
+        "bathroom",
+        "tool"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bathroom-shower-caddy",
+      "nameZh": "淋浴收纳篮",
+      "nameEn": "Shower Caddy",
+      "room": "bathroom",
+      "category": "storage",
+      "archetype": "basket",
+      "dimensions": {
+        "width": 0.28,
+        "depth": 0.14,
+        "height": 0.48
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bathroom-shower-caddy.json",
+      "tags": [
+        "storage",
+        "shower",
+        "hanging"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bathroom-shampoo-bottle",
+      "nameZh": "洗发水瓶",
+      "nameEn": "Shampoo Bottle",
+      "room": "bathroom",
+      "category": "toiletry",
+      "archetype": "bottle",
+      "dimensions": {
+        "width": 0.08,
+        "depth": 0.06,
+        "height": 0.23
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/bathroom-shampoo-bottle.json",
+      "tags": [
+        "toiletry",
+        "bottle",
+        "shower"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "bathroom-conditioner-bottle",
+      "nameZh": "护发素瓶",
+      "nameEn": "Conditioner Bottle",
+      "room": "bathroom",
+      "category": "toiletry",
+      "archetype": "bottle",
+      "dimensions": {
+        "width": 0.08,
+        "depth": 0.06,
+        "height": 0.23
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/bathroom-conditioner-bottle.json",
+      "tags": [
+        "toiletry",
+        "bottle",
+        "shower"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "bathroom-hair-dryer",
+      "nameZh": "吹风机",
+      "nameEn": "Hair Dryer",
+      "room": "bathroom",
+      "category": "appliance",
+      "archetype": "electronics",
+      "dimensions": {
+        "width": 0.24,
+        "depth": 0.1,
+        "height": 0.22
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bathroom-hair-dryer.json",
+      "tags": [
+        "appliance",
+        "grooming",
+        "handheld"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "bathroom-bathroom-scale",
+      "nameZh": "体重秤",
+      "nameEn": "Bathroom Scale",
+      "room": "bathroom",
+      "category": "appliance",
+      "archetype": "electronics",
+      "dimensions": {
+        "width": 0.32,
+        "depth": 0.32,
+        "height": 0.035
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/bathroom-bathroom-scale.json",
+      "tags": [
+        "appliance",
+        "floor",
+        "measurement"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "bathroom-waste-bin",
+      "nameZh": "浴室垃圾桶",
+      "nameEn": "Bathroom Waste Bin",
+      "room": "bathroom",
+      "category": "utility",
+      "archetype": "basket",
+      "dimensions": {
+        "width": 0.24,
+        "depth": 0.24,
+        "height": 0.3
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/bathroom-waste-bin.json",
+      "tags": [
+        "waste",
+        "bathroom",
+        "floor"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "laundry-washer",
+      "nameZh": "洗衣机",
+      "nameEn": "Washing Machine",
+      "room": "laundry",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.62,
+        "depth": 0.64,
+        "height": 0.86
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/laundry-washer.json",
+      "tags": [
+        "appliance",
+        "laundry",
+        "washing"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "laundry-dryer",
+      "nameZh": "烘干机",
+      "nameEn": "Clothes Dryer",
+      "room": "laundry",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.62,
+        "depth": 0.66,
+        "height": 0.86
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/laundry-dryer.json",
+      "tags": [
+        "appliance",
+        "laundry",
+        "drying"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "laundry-utility-sink",
+      "nameZh": "洗衣池",
+      "nameEn": "Utility Sink",
+      "room": "laundry",
+      "category": "fixture",
+      "archetype": "sanitary",
+      "dimensions": {
+        "width": 0.72,
+        "depth": 0.58,
+        "height": 0.9
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/laundry-utility-sink.json",
+      "tags": [
+        "fixture",
+        "laundry",
+        "washing"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "laundry-drying-rack",
+      "nameZh": "晾衣架",
+      "nameEn": "Folding Drying Rack",
+      "room": "laundry",
+      "category": "clothing-care",
+      "archetype": "hanger",
+      "dimensions": {
+        "width": 1.3,
+        "depth": 0.58,
+        "height": 1.1
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/laundry-drying-rack.json",
+      "tags": [
+        "laundry",
+        "drying",
+        "folding"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "laundry-ironing-board",
+      "nameZh": "熨衣板",
+      "nameEn": "Ironing Board",
+      "room": "laundry",
+      "category": "clothing-care",
+      "archetype": "table",
+      "dimensions": {
+        "width": 1.25,
+        "depth": 0.38,
+        "height": 0.9
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/laundry-ironing-board.json",
+      "tags": [
+        "laundry",
+        "ironing",
+        "folding"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "laundry-iron",
+      "nameZh": "电熨斗",
+      "nameEn": "Steam Iron",
+      "room": "laundry",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.3,
+        "depth": 0.13,
+        "height": 0.16
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/laundry-iron.json",
+      "tags": [
+        "appliance",
+        "ironing",
+        "handheld"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "laundry-detergent-bottle",
+      "nameZh": "洗衣液瓶",
+      "nameEn": "Laundry Detergent Bottle",
+      "room": "laundry",
+      "category": "cleaning",
+      "archetype": "bottle",
+      "dimensions": {
+        "width": 0.16,
+        "depth": 0.11,
+        "height": 0.3
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/laundry-detergent-bottle.json",
+      "tags": [
+        "cleaning",
+        "laundry",
+        "bottle"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "laundry-fabric-softener-bottle",
+      "nameZh": "柔顺剂瓶",
+      "nameEn": "Fabric Softener Bottle",
+      "room": "laundry",
+      "category": "cleaning",
+      "archetype": "bottle",
+      "dimensions": {
+        "width": 0.14,
+        "depth": 0.1,
+        "height": 0.29
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/laundry-fabric-softener-bottle.json",
+      "tags": [
+        "cleaning",
+        "laundry",
+        "bottle"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "laundry-laundry-basket",
+      "nameZh": "洗衣篮",
+      "nameEn": "Laundry Basket",
+      "room": "laundry",
+      "category": "storage",
+      "archetype": "basket",
+      "dimensions": {
+        "width": 0.58,
+        "depth": 0.42,
+        "height": 0.34
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/laundry-laundry-basket.json",
+      "tags": [
+        "basket",
+        "clothing",
+        "laundry"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "laundry-clothespin-basket",
+      "nameZh": "衣夹篮",
+      "nameEn": "Clothespin Basket",
+      "room": "laundry",
+      "category": "storage",
+      "archetype": "basket",
+      "dimensions": {
+        "width": 0.24,
+        "depth": 0.18,
+        "height": 0.15
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/laundry-clothespin-basket.json",
+      "tags": [
+        "basket",
+        "clothespins",
+        "small-prop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "laundry-broom",
+      "nameZh": "扫帚",
+      "nameEn": "Broom",
+      "room": "laundry",
+      "category": "cleaning",
+      "archetype": "cleaning-tool",
+      "dimensions": {
+        "width": 0.28,
+        "depth": 0.08,
+        "height": 1.35
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/laundry-broom.json",
+      "tags": [
+        "cleaning",
+        "floor",
+        "tool"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "laundry-dustpan",
+      "nameZh": "簸箕",
+      "nameEn": "Dustpan",
+      "room": "laundry",
+      "category": "cleaning",
+      "archetype": "cleaning-tool",
+      "dimensions": {
+        "width": 0.32,
+        "depth": 0.25,
+        "height": 0.08
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/laundry-dustpan.json",
+      "tags": [
+        "cleaning",
+        "floor",
+        "tool"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "laundry-mop",
+      "nameZh": "拖把",
+      "nameEn": "Floor Mop",
+      "room": "laundry",
+      "category": "cleaning",
+      "archetype": "cleaning-tool",
+      "dimensions": {
+        "width": 0.34,
+        "depth": 0.12,
+        "height": 1.4
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/laundry-mop.json",
+      "tags": [
+        "cleaning",
+        "floor",
+        "tool"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "laundry-bucket",
+      "nameZh": "清洁水桶",
+      "nameEn": "Cleaning Bucket",
+      "room": "laundry",
+      "category": "cleaning",
+      "archetype": "basket",
+      "dimensions": {
+        "width": 0.34,
+        "depth": 0.34,
+        "height": 0.31
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/laundry-bucket.json",
+      "tags": [
+        "cleaning",
+        "water",
+        "container"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "laundry-vacuum",
+      "nameZh": "吸尘器",
+      "nameEn": "Vacuum Cleaner",
+      "room": "laundry",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.3,
+        "depth": 0.42,
+        "height": 0.95
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/laundry-vacuum.json",
+      "tags": [
+        "appliance",
+        "cleaning",
+        "floor"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "laundry-spray-bottle",
+      "nameZh": "清洁喷雾瓶",
+      "nameEn": "Cleaning Spray Bottle",
+      "room": "laundry",
+      "category": "cleaning",
+      "archetype": "bottle",
+      "dimensions": {
+        "width": 0.09,
+        "depth": 0.07,
+        "height": 0.26
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/laundry-spray-bottle.json",
+      "tags": [
+        "cleaning",
+        "spray",
+        "bottle"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "laundry-cleaning-cloth",
+      "nameZh": "清洁布",
+      "nameEn": "Folded Cleaning Cloth",
+      "room": "laundry",
+      "category": "cleaning",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 0.28,
+        "depth": 0.2,
+        "height": 0.04
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/laundry-cleaning-cloth.json",
+      "tags": [
+        "cleaning",
+        "textile",
+        "folded"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "laundry-storage-shelf",
+      "nameZh": "洗衣房置物架",
+      "nameEn": "Laundry Storage Shelf",
+      "room": "laundry",
+      "category": "storage",
+      "archetype": "shelf",
+      "dimensions": {
+        "width": 0.9,
+        "depth": 0.38,
+        "height": 1.7
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/laundry-storage-shelf.json",
+      "tags": [
+        "furniture",
+        "laundry",
+        "storage"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "laundry-garment-steamer",
+      "nameZh": "挂烫机",
+      "nameEn": "Garment Steamer",
+      "room": "laundry",
+      "category": "appliance",
+      "archetype": "appliance-box",
+      "dimensions": {
+        "width": 0.32,
+        "depth": 0.28,
+        "height": 1.55
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/laundry-garment-steamer.json",
+      "tags": [
+        "appliance",
+        "clothing",
+        "steam"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "laundry-folding-stool",
+      "nameZh": "折叠凳",
+      "nameEn": "Folding Step Stool",
+      "room": "laundry",
+      "category": "utility",
+      "archetype": "stool",
+      "dimensions": {
+        "width": 0.42,
+        "depth": 0.36,
+        "height": 0.46
+      },
+      "styleVariant": "compact-modern",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/laundry-folding-stool.json",
+      "tags": [
+        "stool",
+        "folding",
+        "utility"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "entryway-console-table",
+      "nameZh": "玄关桌",
+      "nameEn": "Entry Console Table",
+      "room": "entryway",
+      "category": "surface",
+      "archetype": "table",
+      "dimensions": {
+        "width": 1.05,
+        "depth": 0.35,
+        "height": 0.82
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/entryway-console-table.json",
+      "tags": [
+        "furniture",
+        "entryway",
+        "surface"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "entryway-shoe-cabinet",
+      "nameZh": "鞋柜",
+      "nameEn": "Shoe Cabinet",
+      "room": "entryway",
+      "category": "storage",
+      "archetype": "cabinet",
+      "dimensions": {
+        "width": 1,
+        "depth": 0.35,
+        "height": 1.05
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/entryway-shoe-cabinet.json",
+      "tags": [
+        "furniture",
+        "shoes",
+        "storage"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "entryway-entry-bench",
+      "nameZh": "换鞋凳",
+      "nameEn": "Entry Bench",
+      "room": "entryway",
+      "category": "seating",
+      "archetype": "bench",
+      "dimensions": {
+        "width": 0.95,
+        "depth": 0.38,
+        "height": 0.48
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/entryway-entry-bench.json",
+      "tags": [
+        "furniture",
+        "seating",
+        "entryway"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "entryway-coat-hooks",
+      "nameZh": "墙面衣钩",
+      "nameEn": "Wall Coat Hooks",
+      "room": "entryway",
+      "category": "clothing-storage",
+      "archetype": "hanger",
+      "dimensions": {
+        "width": 0.72,
+        "depth": 0.09,
+        "height": 0.18
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/entryway-coat-hooks.json",
+      "tags": [
+        "wall",
+        "clothing",
+        "hanger"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "entryway-umbrella-stand",
+      "nameZh": "伞桶",
+      "nameEn": "Umbrella Stand",
+      "room": "entryway",
+      "category": "storage",
+      "archetype": "basket",
+      "dimensions": {
+        "width": 0.26,
+        "depth": 0.26,
+        "height": 0.52
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/entryway-umbrella-stand.json",
+      "tags": [
+        "storage",
+        "umbrella",
+        "floor"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "entryway-doormat",
+      "nameZh": "门垫",
+      "nameEn": "Doormat",
+      "room": "entryway",
+      "category": "textile",
+      "archetype": "rug",
+      "dimensions": {
+        "width": 0.75,
+        "depth": 0.45,
+        "height": 0.025
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/entryway-doormat.json",
+      "tags": [
+        "textile",
+        "floor",
+        "entryway"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "entryway-runner-rug",
+      "nameZh": "玄关长毯",
+      "nameEn": "Entry Runner Rug",
+      "room": "entryway",
+      "category": "textile",
+      "archetype": "rug",
+      "dimensions": {
+        "width": 1.8,
+        "depth": 0.65,
+        "height": 0.018
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/entryway-runner-rug.json",
+      "tags": [
+        "textile",
+        "floor",
+        "runner"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "entryway-wall-mirror",
+      "nameZh": "玄关镜",
+      "nameEn": "Entryway Wall Mirror",
+      "room": "entryway",
+      "category": "decor",
+      "archetype": "mirror",
+      "dimensions": {
+        "width": 0.62,
+        "depth": 0.04,
+        "height": 0.9
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/entryway-wall-mirror.json",
+      "tags": [
+        "mirror",
+        "wall",
+        "entryway"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "entryway-key-tray",
+      "nameZh": "钥匙托盘",
+      "nameEn": "Key Tray",
+      "room": "entryway",
+      "category": "organizer",
+      "archetype": "plate",
+      "dimensions": {
+        "width": 0.24,
+        "depth": 0.16,
+        "height": 0.035
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/entryway-key-tray.json",
+      "tags": [
+        "organizer",
+        "keys",
+        "tabletop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "entryway-keyring",
+      "nameZh": "钥匙串",
+      "nameEn": "Key Ring",
+      "room": "entryway",
+      "category": "personal",
+      "archetype": "tool",
+      "dimensions": {
+        "width": 0.06,
+        "depth": 0.03,
+        "height": 0.012
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/entryway-keyring.json",
+      "tags": [
+        "keys",
+        "metal",
+        "small-prop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "entryway-umbrella",
+      "nameZh": "长柄雨伞",
+      "nameEn": "Long Umbrella",
+      "room": "entryway",
+      "category": "personal",
+      "archetype": "tool",
+      "dimensions": {
+        "width": 0.09,
+        "depth": 0.09,
+        "height": 0.88
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/entryway-umbrella.json",
+      "tags": [
+        "umbrella",
+        "weather",
+        "entryway"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "entryway-backpack",
+      "nameZh": "双肩包",
+      "nameEn": "Backpack",
+      "room": "entryway",
+      "category": "personal",
+      "archetype": "bag",
+      "dimensions": {
+        "width": 0.34,
+        "depth": 0.2,
+        "height": 0.46
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/entryway-backpack.json",
+      "tags": [
+        "bag",
+        "personal",
+        "travel"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "entryway-tote-bag",
+      "nameZh": "手提袋",
+      "nameEn": "Canvas Tote Bag",
+      "room": "entryway",
+      "category": "personal",
+      "archetype": "bag",
+      "dimensions": {
+        "width": 0.4,
+        "depth": 0.08,
+        "height": 0.42
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/entryway-tote-bag.json",
+      "tags": [
+        "bag",
+        "canvas",
+        "personal"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "entryway-shoe-pair",
+      "nameZh": "休闲鞋一双",
+      "nameEn": "Casual Shoe Pair",
+      "room": "entryway",
+      "category": "clothing",
+      "archetype": "footwear",
+      "dimensions": {
+        "width": 0.3,
+        "depth": 0.42,
+        "height": 0.12
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/entryway-shoe-pair.json",
+      "tags": [
+        "footwear",
+        "pair",
+        "entryway"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "entryway-boot-pair",
+      "nameZh": "短靴一双",
+      "nameEn": "Ankle Boot Pair",
+      "room": "entryway",
+      "category": "clothing",
+      "archetype": "footwear",
+      "dimensions": {
+        "width": 0.32,
+        "depth": 0.46,
+        "height": 0.28
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/entryway-boot-pair.json",
+      "tags": [
+        "footwear",
+        "pair",
+        "entryway"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "entryway-hat",
+      "nameZh": "软帽",
+      "nameEn": "Soft Hat",
+      "room": "entryway",
+      "category": "clothing",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 0.34,
+        "depth": 0.3,
+        "height": 0.16
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/entryway-hat.json",
+      "tags": [
+        "clothing",
+        "wearable",
+        "soft"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "entryway-scarf",
+      "nameZh": "围巾",
+      "nameEn": "Folded Scarf",
+      "room": "entryway",
+      "category": "clothing",
+      "archetype": "textile",
+      "dimensions": {
+        "width": 0.42,
+        "depth": 0.2,
+        "height": 0.08
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/entryway-scarf.json",
+      "tags": [
+        "clothing",
+        "folded",
+        "soft"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "entryway-parcel-box",
+      "nameZh": "快递纸箱",
+      "nameEn": "Parcel Box",
+      "room": "entryway",
+      "category": "storage",
+      "archetype": "box",
+      "dimensions": {
+        "width": 0.42,
+        "depth": 0.32,
+        "height": 0.28
+      },
+      "styleVariant": "kraft-paper",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/entryway-parcel-box.json",
+      "tags": [
+        "box",
+        "delivery",
+        "entryway"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "entryway-wall-sconce",
+      "nameZh": "玄关壁灯",
+      "nameEn": "Entry Wall Sconce",
+      "room": "entryway",
+      "category": "lighting",
+      "archetype": "lamp",
+      "dimensions": {
+        "width": 0.2,
+        "depth": 0.16,
+        "height": 0.3
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/entryway-wall-sconce.json",
+      "tags": [
+        "lighting",
+        "wall",
+        "entryway"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "entryway-entry-plant",
+      "nameZh": "玄关盆栽",
+      "nameEn": "Entryway Potted Plant",
+      "room": "entryway",
+      "category": "greenery",
+      "archetype": "plant",
+      "dimensions": {
+        "width": 0.38,
+        "depth": 0.38,
+        "height": 0.72
+      },
+      "styleVariant": "organic-greenery",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/entryway-entry-plant.json",
+      "tags": [
+        "plant",
+        "decor",
+        "entryway"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kids-room-bunk-bed",
+      "nameZh": "儿童双层床",
+      "nameEn": "Kids Bunk Bed",
+      "room": "kids-room",
+      "category": "sleeping",
+      "archetype": "bed",
+      "dimensions": {
+        "width": 1.05,
+        "depth": 2.02,
+        "height": 1.72
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-bunk-bed.json",
+      "tags": [
+        "furniture",
+        "sleep",
+        "children"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "kids-room-child-bed",
+      "nameZh": "儿童单人床",
+      "nameEn": "Child Single Bed",
+      "room": "kids-room",
+      "category": "sleeping",
+      "archetype": "bed",
+      "dimensions": {
+        "width": 0.92,
+        "depth": 1.9,
+        "height": 0.76
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-child-bed.json",
+      "tags": [
+        "furniture",
+        "sleep",
+        "children"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "kids-room-toy-chest",
+      "nameZh": "玩具箱",
+      "nameEn": "Toy Chest",
+      "room": "kids-room",
+      "category": "storage",
+      "archetype": "box",
+      "dimensions": {
+        "width": 0.78,
+        "depth": 0.44,
+        "height": 0.45
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-toy-chest.json",
+      "tags": [
+        "storage",
+        "toys",
+        "children"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "kids-room-kids-desk",
+      "nameZh": "儿童书桌",
+      "nameEn": "Kids Study Desk",
+      "room": "kids-room",
+      "category": "work-surface",
+      "archetype": "desk",
+      "dimensions": {
+        "width": 0.95,
+        "depth": 0.52,
+        "height": 0.65
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-kids-desk.json",
+      "tags": [
+        "furniture",
+        "study",
+        "children"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "kids-room-kids-chair",
+      "nameZh": "儿童椅",
+      "nameEn": "Kids Chair",
+      "room": "kids-room",
+      "category": "seating",
+      "archetype": "chair",
+      "dimensions": {
+        "width": 0.38,
+        "depth": 0.4,
+        "height": 0.62
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-kids-chair.json",
+      "tags": [
+        "furniture",
+        "seating",
+        "children"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "kids-room-play-rug",
+      "nameZh": "游戏地毯",
+      "nameEn": "Play Rug",
+      "room": "kids-room",
+      "category": "textile",
+      "archetype": "rug",
+      "dimensions": {
+        "width": 1.6,
+        "depth": 1.25,
+        "height": 0.025
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kids-room-play-rug.json",
+      "tags": [
+        "textile",
+        "floor",
+        "play"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kids-room-teddy-bear",
+      "nameZh": "泰迪熊",
+      "nameEn": "Teddy Bear",
+      "room": "kids-room",
+      "category": "toy",
+      "archetype": "toy",
+      "dimensions": {
+        "width": 0.32,
+        "depth": 0.24,
+        "height": 0.46
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-teddy-bear.json",
+      "tags": [
+        "toy",
+        "plush",
+        "children"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kids-room-doll",
+      "nameZh": "布娃娃",
+      "nameEn": "Cloth Doll",
+      "room": "kids-room",
+      "category": "toy",
+      "archetype": "toy",
+      "dimensions": {
+        "width": 0.2,
+        "depth": 0.12,
+        "height": 0.42
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-doll.json",
+      "tags": [
+        "toy",
+        "doll",
+        "children"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kids-room-toy-car",
+      "nameZh": "玩具小汽车",
+      "nameEn": "Toy Car",
+      "room": "kids-room",
+      "category": "toy",
+      "archetype": "toy",
+      "dimensions": {
+        "width": 0.22,
+        "depth": 0.12,
+        "height": 0.1
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kids-room-toy-car.json",
+      "tags": [
+        "toy",
+        "vehicle",
+        "children"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kids-room-building-blocks",
+      "nameZh": "积木组合",
+      "nameEn": "Building Block Set",
+      "room": "kids-room",
+      "category": "toy",
+      "archetype": "toy",
+      "dimensions": {
+        "width": 0.42,
+        "depth": 0.32,
+        "height": 0.18
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-building-blocks.json",
+      "tags": [
+        "toy",
+        "blocks",
+        "construction"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kids-room-story-book-stack",
+      "nameZh": "故事书叠",
+      "nameEn": "Storybook Stack",
+      "room": "kids-room",
+      "category": "reading",
+      "archetype": "book",
+      "dimensions": {
+        "width": 0.24,
+        "depth": 0.2,
+        "height": 0.18
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kids-room-story-book-stack.json",
+      "tags": [
+        "books",
+        "children",
+        "reading"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kids-room-rocking-horse",
+      "nameZh": "木摇马",
+      "nameEn": "Wooden Rocking Horse",
+      "room": "kids-room",
+      "category": "toy",
+      "archetype": "toy",
+      "dimensions": {
+        "width": 0.78,
+        "depth": 0.3,
+        "height": 0.62
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-rocking-horse.json",
+      "tags": [
+        "toy",
+        "wood",
+        "ride-on"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kids-room-drawing-easel",
+      "nameZh": "画板架",
+      "nameEn": "Drawing Easel",
+      "room": "kids-room",
+      "category": "creative",
+      "archetype": "frame",
+      "dimensions": {
+        "width": 0.58,
+        "depth": 0.54,
+        "height": 1.05
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-drawing-easel.json",
+      "tags": [
+        "art",
+        "children",
+        "standing"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kids-room-crayon-cup",
+      "nameZh": "蜡笔杯",
+      "nameEn": "Crayon Cup",
+      "room": "kids-room",
+      "category": "creative",
+      "archetype": "cup",
+      "dimensions": {
+        "width": 0.1,
+        "depth": 0.1,
+        "height": 0.13
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/kids-room-crayon-cup.json",
+      "tags": [
+        "art",
+        "stationery",
+        "organizer"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "kids-room-night-light",
+      "nameZh": "儿童夜灯",
+      "nameEn": "Kids Night Light",
+      "room": "kids-room",
+      "category": "lighting",
+      "archetype": "lamp",
+      "dimensions": {
+        "width": 0.2,
+        "depth": 0.2,
+        "height": 0.24
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kids-room-night-light.json",
+      "tags": [
+        "lighting",
+        "bedside",
+        "children"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "kids-room-wall-mobile",
+      "nameZh": "墙面挂饰",
+      "nameEn": "Kids Wall Mobile",
+      "room": "kids-room",
+      "category": "decor",
+      "archetype": "toy",
+      "dimensions": {
+        "width": 0.5,
+        "depth": 0.08,
+        "height": 0.62
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-wall-mobile.json",
+      "tags": [
+        "decor",
+        "hanging",
+        "children"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "kids-room-bean-bag",
+      "nameZh": "懒人豆袋",
+      "nameEn": "Kids Bean Bag",
+      "room": "kids-room",
+      "category": "seating",
+      "archetype": "cushion",
+      "dimensions": {
+        "width": 0.72,
+        "depth": 0.72,
+        "height": 0.58
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-bean-bag.json",
+      "tags": [
+        "seating",
+        "soft",
+        "children"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "kids-room-kids-wardrobe",
+      "nameZh": "儿童衣柜",
+      "nameEn": "Kids Wardrobe",
+      "room": "kids-room",
+      "category": "storage",
+      "archetype": "wardrobe",
+      "dimensions": {
+        "width": 0.95,
+        "depth": 0.5,
+        "height": 1.55
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-kids-wardrobe.json",
+      "tags": [
+        "furniture",
+        "clothing",
+        "children"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "kids-room-play-ball",
+      "nameZh": "软皮球",
+      "nameEn": "Play Ball",
+      "room": "kids-room",
+      "category": "toy",
+      "archetype": "toy",
+      "dimensions": {
+        "width": 0.24,
+        "depth": 0.24,
+        "height": 0.24
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/kids-room-play-ball.json",
+      "tags": [
+        "toy",
+        "ball",
+        "play"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "kids-room-storage-bins",
+      "nameZh": "彩色收纳箱组",
+      "nameEn": "Color Storage Bin Set",
+      "room": "kids-room",
+      "category": "storage",
+      "archetype": "basket",
+      "dimensions": {
+        "width": 0.78,
+        "depth": 0.34,
+        "height": 0.42
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/kids-room-storage-bins.json",
+      "tags": [
+        "storage",
+        "toys",
+        "modular"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "decor-storage-display-cabinet",
+      "nameZh": "玻璃展示柜",
+      "nameEn": "Display Cabinet",
+      "room": "decor-storage",
+      "category": "storage",
+      "archetype": "cabinet",
+      "dimensions": {
+        "width": 0.9,
+        "depth": 0.42,
+        "height": 1.75
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/decor-storage-display-cabinet.json",
+      "tags": [
+        "furniture",
+        "display",
+        "storage"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "decor-storage-floating-shelf",
+      "nameZh": "悬浮搁板",
+      "nameEn": "Floating Shelf",
+      "room": "decor-storage",
+      "category": "storage",
+      "archetype": "shelf",
+      "dimensions": {
+        "width": 0.82,
+        "depth": 0.22,
+        "height": 0.08
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/decor-storage-floating-shelf.json",
+      "tags": [
+        "wall",
+        "display",
+        "storage"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "decor-storage-storage-trunk",
+      "nameZh": "收纳箱凳",
+      "nameEn": "Storage Trunk",
+      "room": "decor-storage",
+      "category": "storage",
+      "archetype": "box",
+      "dimensions": {
+        "width": 0.9,
+        "depth": 0.48,
+        "height": 0.48
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/decor-storage-storage-trunk.json",
+      "tags": [
+        "storage",
+        "furniture",
+        "lidded"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "decor-storage-woven-basket",
+      "nameZh": "藤编收纳篮",
+      "nameEn": "Woven Storage Basket",
+      "room": "decor-storage",
+      "category": "storage",
+      "archetype": "basket",
+      "dimensions": {
+        "width": 0.44,
+        "depth": 0.36,
+        "height": 0.32
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/decor-storage-woven-basket.json",
+      "tags": [
+        "basket",
+        "woven",
+        "storage"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "decor-storage-lidded-box",
+      "nameZh": "带盖收纳盒",
+      "nameEn": "Lidded Storage Box",
+      "room": "decor-storage",
+      "category": "storage",
+      "archetype": "box",
+      "dimensions": {
+        "width": 0.42,
+        "depth": 0.32,
+        "height": 0.24
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/decor-storage-lidded-box.json",
+      "tags": [
+        "box",
+        "lidded",
+        "storage"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "decor-storage-picture-frame",
+      "nameZh": "相框",
+      "nameEn": "Tabletop Picture Frame",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "frame",
+      "dimensions": {
+        "width": 0.22,
+        "depth": 0.06,
+        "height": 0.28
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/decor-storage-picture-frame.json",
+      "tags": [
+        "decor",
+        "photo",
+        "tabletop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "decor-storage-wall-art",
+      "nameZh": "墙面装饰画",
+      "nameEn": "Framed Wall Art",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "frame",
+      "dimensions": {
+        "width": 0.7,
+        "depth": 0.04,
+        "height": 0.5
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/decor-storage-wall-art.json",
+      "tags": [
+        "decor",
+        "wall",
+        "art"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "decor-storage-table-vase",
+      "nameZh": "桌面花瓶",
+      "nameEn": "Table Vase",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "vase",
+      "dimensions": {
+        "width": 0.18,
+        "depth": 0.18,
+        "height": 0.3
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/decor-storage-table-vase.json",
+      "tags": [
+        "decor",
+        "ceramic",
+        "tabletop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "decor-storage-potted-succulent",
+      "nameZh": "多肉盆栽",
+      "nameEn": "Potted Succulent",
+      "room": "decor-storage",
+      "category": "greenery",
+      "archetype": "plant",
+      "dimensions": {
+        "width": 0.18,
+        "depth": 0.18,
+        "height": 0.22
+      },
+      "styleVariant": "organic-greenery",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/decor-storage-potted-succulent.json",
+      "tags": [
+        "plant",
+        "small",
+        "tabletop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "decor-storage-candle",
+      "nameZh": "香薰蜡烛",
+      "nameEn": "Scented Candle",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "lamp",
+      "dimensions": {
+        "width": 0.09,
+        "depth": 0.09,
+        "height": 0.12
+      },
+      "styleVariant": "soft-rounded-pastel",
+      "complexity": "low",
+      "specPath": "designs/household-200/specs/decor-storage-candle.json",
+      "tags": [
+        "decor",
+        "candle",
+        "small-prop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "decor-storage-candle-lantern",
+      "nameZh": "烛灯",
+      "nameEn": "Candle Lantern",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "lamp",
+      "dimensions": {
+        "width": 0.22,
+        "depth": 0.22,
+        "height": 0.38
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/decor-storage-candle-lantern.json",
+      "tags": [
+        "decor",
+        "lantern",
+        "ambient"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "decor-storage-sculpture",
+      "nameZh": "小型摆件",
+      "nameEn": "Small Decorative Sculpture",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "decor-object",
+      "dimensions": {
+        "width": 0.18,
+        "depth": 0.14,
+        "height": 0.3
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/decor-storage-sculpture.json",
+      "tags": [
+        "decor",
+        "sculpture",
+        "tabletop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "decor-storage-decorative-bowl",
+      "nameZh": "装饰碗",
+      "nameEn": "Decorative Bowl",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "bowl",
+      "dimensions": {
+        "width": 0.26,
+        "depth": 0.26,
+        "height": 0.11
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/decor-storage-decorative-bowl.json",
+      "tags": [
+        "decor",
+        "ceramic",
+        "tabletop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "decor-storage-bookends",
+      "nameZh": "书挡一对",
+      "nameEn": "Bookend Pair",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "decor-object",
+      "dimensions": {
+        "width": 0.28,
+        "depth": 0.12,
+        "height": 0.2
+      },
+      "styleVariant": "brushed-metal",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/decor-storage-bookends.json",
+      "tags": [
+        "books",
+        "pair",
+        "shelf"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "decor-storage-photo-album",
+      "nameZh": "家庭相册",
+      "nameEn": "Family Photo Album",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "book",
+      "dimensions": {
+        "width": 0.29,
+        "depth": 0.24,
+        "height": 0.05
+      },
+      "styleVariant": "woven-cozy",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/decor-storage-photo-album.json",
+      "tags": [
+        "photo",
+        "book",
+        "keepsake"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "decor-storage-mantel-clock",
+      "nameZh": "座钟",
+      "nameEn": "Mantel Clock",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "clock",
+      "dimensions": {
+        "width": 0.28,
+        "depth": 0.1,
+        "height": 0.22
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/decor-storage-mantel-clock.json",
+      "tags": [
+        "decor",
+        "timepiece",
+        "tabletop"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "decor-storage-globe",
+      "nameZh": "桌面地球仪",
+      "nameEn": "Desktop Globe",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "decor-object",
+      "dimensions": {
+        "width": 0.3,
+        "depth": 0.3,
+        "height": 0.42
+      },
+      "styleVariant": "playful-color-block",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/decor-storage-globe.json",
+      "tags": [
+        "decor",
+        "education",
+        "tabletop"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "decor-storage-storage-jar",
+      "nameZh": "带盖储物罐",
+      "nameEn": "Lidded Storage Jar",
+      "room": "decor-storage",
+      "category": "storage",
+      "archetype": "bottle",
+      "dimensions": {
+        "width": 0.16,
+        "depth": 0.16,
+        "height": 0.24
+      },
+      "styleVariant": "clean-ceramic",
+      "complexity": "medium",
+      "specPath": "designs/household-200/specs/decor-storage-storage-jar.json",
+      "tags": [
+        "storage",
+        "ceramic",
+        "lidded"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "decor-storage-blanket-ladder",
+      "nameZh": "毯子梯架",
+      "nameEn": "Blanket Ladder",
+      "room": "decor-storage",
+      "category": "storage",
+      "archetype": "hanger",
+      "dimensions": {
+        "width": 0.55,
+        "depth": 0.12,
+        "height": 1.65
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/decor-storage-blanket-ladder.json",
+      "tags": [
+        "storage",
+        "textile",
+        "vertical"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "decor-storage-floor-mirror",
+      "nameZh": "落地镜",
+      "nameEn": "Decorative Floor Mirror",
+      "room": "decor-storage",
+      "category": "decor",
+      "archetype": "mirror",
+      "dimensions": {
+        "width": 0.68,
+        "depth": 0.08,
+        "height": 1.72
+      },
+      "styleVariant": "warm-natural-wood",
+      "complexity": "high",
+      "specPath": "designs/household-200/specs/decor-storage-floor-mirror.json",
+      "tags": [
+        "mirror",
+        "floor",
+        "decor"
+      ],
+      "priority": 2
+    }
+  ]
+}

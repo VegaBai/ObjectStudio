@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-bean-bag",
+  "name": "Kids Bean Bag",
+  "description": "Kids Bean Bag (懒人豆袋) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:23.851652+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-bean-bag.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-bean-bag.glb",
+    "blend": null,
+    "sha256": "bb14c275003516115dc8be309b8f33ecdefdfd171e85b5453bef21340b9e5997",
+    "bytes": 15560
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 266,
+    "polygonCount": 288,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.35999995470046997,
+        -0.3599999248981476,
+        0.0
+      ],
+      "max": [
+        0.3600000739097595,
+        0.36000004410743713,
+        0.5799999833106995
+      ],
+      "size": [
+        0.7200000286102295,
+        0.7199999690055847,
+        0.5799999833106995
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.72,
+      "depth": 0.72,
+      "height": 0.58
+    }
+  },
+  "metadata": {
+    "category": "seating",
+    "room": "kids-room",
+    "archetype": "cushion",
+    "sourceArchetype": "cushion",
+    "nameZh": "懒人豆袋",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "seating",
+      "soft",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "cushion"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-photo-album",
+  "name": "Family Photo Album",
+  "description": "Family Photo Album (家庭相册) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:53.413205+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-photo-album.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-photo-album.glb",
+    "blend": null,
+    "sha256": "f20571f966a7e8550cd3ce0b86682c06af2f1608419cc731c75e8032d3174f0f",
+    "bytes": 15464
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.14499999582767487,
+        -0.11999999731779099,
+        0.0
+      ],
+      "max": [
+        0.14499999582767487,
+        0.11999999731779099,
+        0.05000000074505806
+      ],
+      "size": [
+        0.28999999165534973,
+        0.23999999463558197,
+        0.05000000074505806
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.29,
+      "depth": 0.24,
+      "height": 0.05
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "decor-storage",
+    "archetype": "book",
+    "sourceArchetype": "book",
+    "nameZh": "家庭相册",
+    "styleVariant": "woven-cozy",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "photo",
+      "book",
+      "keepsake",
+      "decor-storage",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

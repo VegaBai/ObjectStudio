@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-bucket",
+  "name": "Cleaning Bucket",
+  "description": "Cleaning Bucket (清洁水桶) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:03.687136+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-bucket.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-bucket.glb",
+    "blend": null,
+    "sha256": "76c0a68b06502dbd5f8833ef80e67b8e90454fc6cf8fb04be660500fcea921b6",
+    "bytes": 41912
+  },
+  "geometry": {
+    "meshCount": 3,
+    "vertexCount": 288,
+    "polygonCount": 294,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.17000000178813934,
+        -0.17000000178813934,
+        0.0
+      ],
+      "max": [
+        0.17000000178813934,
+        0.17000000178813934,
+        0.3100000023841858
+      ],
+      "size": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3100000023841858
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.34,
+      "depth": 0.34,
+      "height": 0.31
+    }
+  },
+  "metadata": {
+    "category": "cleaning",
+    "room": "laundry",
+    "archetype": "container",
+    "sourceArchetype": "basket",
+    "nameZh": "清洁水桶",
+    "styleVariant": "playful-color-block",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "cleaning",
+      "water",
+      "container",
+      "laundry",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "bathroom-soap-dispenser",
+  "name": "Soap Dispenser",
+  "description": "Soap Dispenser (洗手液瓶) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:14:19.609079+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bathroom-soap-dispenser.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bathroom-soap-dispenser.glb",
+    "blend": null,
+    "sha256": "16c9a7cc51f1c3f571b5bfef9a51199b6d650a738525bddabbaf40409ede957a",
+    "bytes": 75888
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1306,
+    "polygonCount": 1256,
+    "materialCount": 3,
+    "bounds": {
+      "min": [
+        -0.03999999910593033,
+        -0.03999999910593033,
+        0.0
+      ],
+      "max": [
+        0.03999999910593033,
+        0.03999999910593033,
+        0.20000000298023224
+      ],
+      "size": [
+        0.07999999821186066,
+        0.07999999821186066,
+        0.20000000298023224
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.08,
+      "depth": 0.08,
+      "height": 0.2
+    }
+  },
+  "metadata": {
+    "category": "toiletry",
+    "room": "bathroom",
+    "archetype": "bottle",
+    "sourceArchetype": "bottle",
+    "nameZh": "洗手液瓶",
+    "styleVariant": "soft-rounded-pastel",
+    "complexity": "medium",
+    "priority": 3,
+    "tags": [
+      "toiletry",
+      "pump",
+      "countertop",
+      "bathroom",
+      "household-200",
+      "cute-cozy",
+      "bottle"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "bedroom-blackout-curtains",
+  "name": "Blackout Curtains",
+  "description": "Blackout Curtains (遮光窗帘) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:12:43.017055+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/bedroom-blackout-curtains.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "bedroom-blackout-curtains.glb",
+    "blend": null,
+    "sha256": "3be085cd0376516ab937597c79745706d4eb58a8eab0cf7706560b90216bbb41",
+    "bytes": 15456
+  },
+  "geometry": {
+    "meshCount": 1,
+    "vertexCount": 96,
+    "polygonCount": 98,
+    "materialCount": 1,
+    "bounds": {
+      "min": [
+        -0.949999988079071,
+        -0.05999999865889549,
+        0.0
+      ],
+      "max": [
+        0.949999988079071,
+        0.05999999865889549,
+        2.299999952316284
+      ],
+      "size": [
+        1.899999976158142,
+        0.11999999731779099,
+        2.299999952316284
+      ]
+    },
+    "expectedDimensions": {
+      "width": 1.9,
+      "depth": 0.12,
+      "height": 2.3
+    }
+  },
+  "metadata": {
+    "category": "textile",
+    "room": "bedroom",
+    "archetype": "textile",
+    "sourceArchetype": "textile",
+    "nameZh": "遮光窗帘",
+    "styleVariant": "woven-cozy",
+    "complexity": "high",
+    "priority": 2,
+    "tags": [
+      "textile",
+      "window",
+      "privacy",
+      "bedroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

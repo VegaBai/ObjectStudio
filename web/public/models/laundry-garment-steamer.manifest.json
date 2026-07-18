@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "laundry-garment-steamer",
+  "name": "Garment Steamer",
+  "description": "Garment Steamer (挂烫机) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:15:11.094781+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/laundry-garment-steamer.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "laundry-garment-steamer.glb",
+    "blend": null,
+    "sha256": "3f6218f878a0cc3f7e05a53da1f1e5e5f2a153d8c527e5c1c0cac5f0d972e9b0",
+    "bytes": 65968
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 544,
+    "polygonCount": 534,
+    "materialCount": 5,
+    "bounds": {
+      "min": [
+        -0.1599999964237213,
+        -0.14000000059604645,
+        0.0
+      ],
+      "max": [
+        0.1599999964237213,
+        0.14000000059604645,
+        1.5500000715255737
+      ],
+      "size": [
+        0.3199999928474426,
+        0.2800000011920929,
+        1.5500000715255737
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.32,
+      "depth": 0.28,
+      "height": 1.55
+    }
+  },
+  "metadata": {
+    "category": "appliance",
+    "room": "laundry",
+    "archetype": "appliance",
+    "sourceArchetype": "appliance-box",
+    "nameZh": "挂烫机",
+    "styleVariant": "compact-modern",
+    "complexity": "high",
+    "priority": 3,
+    "tags": [
+      "appliance",
+      "clothing",
+      "steam",
+      "laundry",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

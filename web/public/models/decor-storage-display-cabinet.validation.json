@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:16:33.179298+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/181-decor-storage-display-cabinet/models/decor-storage-display-cabinet.glb",
+  "sourceSpec": "designs/household-200/specs/decor-storage-display-cabinet.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 71012,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 6,
+    "meshCount": 5,
+    "materialCount": 4
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 1798,
+    "polygonCount": 1620,
+    "materialCount": 4,
+    "materials": [
+      "cream_fabric",
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.44999998807907104,
+        -0.21000000834465027,
+        0.0
+      ],
+      "max": [
+        0.44999998807907104,
+        0.20999999344348907,
+        1.75
+      ],
+      "size": [
+        0.8999999761581421,
+        0.42000000178813934,
+        1.75
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.9,
+      "actual": 0.8999999761581421,
+      "tolerance": 0.027
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.42,
+      "actual": 0.42000000178813934,
+      "tolerance": 0.012599999999999998
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.75,
+      "actual": 1.75,
+      "tolerance": 0.0525
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

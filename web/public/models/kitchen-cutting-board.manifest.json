@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kitchen-cutting-board",
+  "name": "Cutting Board",
+  "description": "Cutting Board (砧板) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:13:12.630733+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kitchen-cutting-board.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kitchen-cutting-board.glb",
+    "blend": null,
+    "sha256": "c4239f005d46f5ff873fb3c09e2f9f59e4c00d306b71bfefb045efd7868c2396",
+    "bytes": 30112
+  },
+  "geometry": {
+    "meshCount": 2,
+    "vertexCount": 362,
+    "polygonCount": 386,
+    "materialCount": 2,
+    "bounds": {
+      "min": [
+        -0.20999999344348907,
+        -0.14000000059604645,
+        0.0
+      ],
+      "max": [
+        0.20999999344348907,
+        0.14000000059604645,
+        0.02500000037252903
+      ],
+      "size": [
+        0.41999998688697815,
+        0.2800000011920929,
+        0.02500000037252903
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.42,
+      "depth": 0.28,
+      "height": 0.025
+    }
+  },
+  "metadata": {
+    "category": "food-prep",
+    "room": "kitchen",
+    "archetype": "tool",
+    "sourceArchetype": "tool",
+    "nameZh": "砧板",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "low",
+    "priority": 2,
+    "tags": [
+      "food-prep",
+      "wood",
+      "countertop",
+      "kitchen",
+      "household-200",
+      "cute-cozy",
+      "tool"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

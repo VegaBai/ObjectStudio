@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "kids-room-play-ball",
+  "name": "Play Ball",
+  "description": "Play Ball (软皮球) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.24,
+    "depth": 0.24,
+    "height": 0.24
+  },
+  "metadata": {
+    "category": "toy",
+    "room": "kids-room",
+    "archetype": "toy",
+    "sourceArchetype": "toy",
+    "nameZh": "软皮球",
+    "styleVariant": "playful-color-block",
+    "complexity": "medium",
+    "priority": 4,
+    "tags": [
+      "toy",
+      "ball",
+      "play",
+      "kids-room",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "ball",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.24,
+          0.24,
+          0.24
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.12
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "decor-storage-display-cabinet",
+  "name": "Display Cabinet",
+  "description": "Display Cabinet (玻璃展示柜) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:31.249930+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/decor-storage-display-cabinet.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "decor-storage-display-cabinet.glb",
+    "blend": null,
+    "sha256": "150352ddedb2faf2ed8e7097b23abce9e4345de60db7f900c208f967f1bae892",
+    "bytes": 71012
+  },
+  "geometry": {
+    "meshCount": 5,
+    "vertexCount": 820,
+    "polygonCount": 870,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.44999998807907104,
+        -0.21000000834465027,
+        0.0
+      ],
+      "max": [
+        0.44999998807907104,
+        0.20999999344348907,
+        1.75
+      ],
+      "size": [
+        0.8999999761581421,
+        0.42000000178813934,
+        1.75
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.9,
+      "depth": 0.42,
+      "height": 1.75
+    }
+  },
+  "metadata": {
+    "category": "storage",
+    "room": "decor-storage",
+    "archetype": "cabinet",
+    "sourceArchetype": "cabinet",
+    "nameZh": "玻璃展示柜",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "furniture",
+      "display",
+      "storage",
+      "decor-storage",
+      "household-200",
+      "cute-cozy",
+      "cabinet"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:15:12.869999+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/138-laundry-storage-shelf/models/laundry-storage-shelf.glb",
+  "sourceSpec": "designs/household-200/specs/laundry-storage-shelf.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 94128,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 8,
+    "meshCount": 7,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 2688,
+    "polygonCount": 1316,
+    "materialCount": 3,
+    "materials": [
+      "light_wood",
+      "sage_paint",
+      "warm_wood"
+    ],
+    "bounds": {
+      "min": [
+        -0.44999998807907104,
+        -0.1899999976158142,
+        0.0
+      ],
+      "max": [
+        0.44999998807907104,
+        0.1899999976158142,
+        1.7000000476837158
+      ],
+      "size": [
+        0.8999999761581421,
+        0.3799999952316284,
+        1.7000000476837158
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.9,
+      "actual": 0.8999999761581421,
+      "tolerance": 0.027
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.38,
+      "actual": 0.3799999952316284,
+      "tolerance": 0.0114
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 1.7,
+      "actual": 1.7000000476837158,
+      "tolerance": 0.051
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

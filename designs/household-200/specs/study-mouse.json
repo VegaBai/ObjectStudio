@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "id": "study-mouse",
+  "name": "Computer Mouse",
+  "description": "Computer Mouse (鼠标) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.07,
+    "depth": 0.12,
+    "height": 0.04
+  },
+  "metadata": {
+    "category": "electronics",
+    "room": "study",
+    "archetype": "electronics",
+    "sourceArchetype": "electronics",
+    "nameZh": "鼠标",
+    "styleVariant": "compact-modern",
+    "complexity": "low",
+    "priority": 3,
+    "tags": [
+      "electronics",
+      "computer",
+      "input",
+      "study",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "charcoal": {
+      "roughness": 0.62,
+      "base_color": [
+        0.051269,
+        0.043735,
+        0.039546,
+        1.0
+      ],
+      "metallic": 0.02
+    },
+    "cream_fabric": {
+      "roughness": 0.84,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "terracotta": {
+      "roughness": 0.74,
+      "base_color": [
+        0.48515,
+        0.130136,
+        0.072272,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "body",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.07,
+          0.12,
+          0.04
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.02
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "center_seam",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0028,
+          0.0576,
+          0.0016
+        ]
+      },
+      "location": [
+        0,
+        -0.0216,
+        0.0392
+      ],
+      "material": "charcoal",
+      "bevel": 0.0004,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "wheel",
+      "primitive": "cylinder",
+      "dimensions": {
+        "radius": 0.0049,
+        "depth": 0.00224
+      },
+      "location": [
+        0,
+        -0.0204,
+        0.03888
+      ],
+      "material": "terracotta",
+      "segments": 20,
+      "bevel": 0.0003,
+      "bevel_segments": 3,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

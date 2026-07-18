@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "replenished-bathroom-toilet-01",
+  "name": "Toilet Replenishment 01",
+  "description": "Toilet Replenishment 01 in the Object Studio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.34,
+    "depth": 0.52,
+    "height": 0.7
+  },
+  "metadata": {
+    "category": "sanitary",
+    "room": "bathroom",
+    "archetype": "sanitary",
+    "sourceArchetype": "sanitary",
+    "nameZh": "坐便器 补充款 01",
+    "styleVariant": "clean-ceramic-variant-01",
+    "complexity": "high",
+    "priority": 1,
+    "tags": [
+      "sanitary",
+      "ceramic",
+      "bathroom",
+      "toilet",
+      "replenishment",
+      "blender-5.2",
+      "cute-cozy",
+      "household-replenishment"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex Object Studio replenishment pipeline",
+    "design_notes": "Style-matched deterministic variant generated from the household-200 palette and controlled Blender 5.2 construction templates.",
+    "collectionId": "household-replenishment"
+  },
+  "materials": {
+    "cream_fabric": {
+      "roughness": 0.84,
+      "metallic": 0.0,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ]
+    },
+    "glass": {
+      "roughness": 0.18,
+      "metallic": 0.0,
+      "base_color": [
+        0.274677,
+        0.47932,
+        0.456411,
+        1.0
+      ]
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "metallic": 0.0,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ]
+    },
+    "soft_white": {
+      "roughness": 0.58,
+      "metallic": 0.0,
+      "base_color": [
+        0.896269,
+        0.775822,
+        0.55834,
+        1.0
+      ]
+    }
+  },
+  "parts": [
+    {
+      "name": "pedestal",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.1904,
+          0.26,
+          0.238
+        ]
+      },
+      "location": [
+        0,
+        -0.026,
+        0.119
+      ],
+      "material": "soft_white",
+      "bevel": 0.022848,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "bowl",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.34,
+          0.3536,
+          0.224
+        ]
+      },
+      "location": [
+        0,
+        -0.0832,
+        0.294
+      ],
+      "material": "soft_white",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "seat",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.3128,
+          0.3224,
+          0.126
+        ]
+      },
+      "location": [
+        0,
+        -0.0832,
+        0.385
+      ],
+      "material": "cream_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "seat_opening",
+      "primitive": "ellipsoid",
+      "dimensions": {
+        "size": [
+          0.1972,
+          0.1976,
+          0.042
+        ]
+      },
+      "location": [
+        0,
+        -0.0936,
+        0.441
+      ],
+      "material": "glass",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "tank",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2924,
+          0.1664,
+          0.448
+        ]
+      },
+      "location": [
+        0,
+        0.1768,
+        0.476
+      ],
+      "material": "soft_white",
+      "bevel": 0.019968,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "flush",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0612,
+          0.0156,
+          0.056
+        ]
+      },
+      "location": [
+        0,
+        0.2522,
+        0.637
+      ],
+      "material": "sage_paint",
+      "bevel": 0.001872,
+      "bevel_segments": 3,
+      "smooth": false
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

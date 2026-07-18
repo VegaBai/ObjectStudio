@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "id": "bedroom-clothes-hanger",
+  "name": "Clothes Hanger",
+  "description": "Clothes Hanger (衣架) in the ObjectStudio cute and cozy dollhouse style.",
+  "units": "meters",
+  "origin": "ground_center",
+  "dimensions": {
+    "width": 0.43,
+    "depth": 0.025,
+    "height": 0.22
+  },
+  "metadata": {
+    "category": "clothing-storage",
+    "room": "bedroom",
+    "archetype": "hanger",
+    "sourceArchetype": "hanger",
+    "nameZh": "衣架",
+    "styleVariant": "warm-natural-wood",
+    "complexity": "low",
+    "priority": 4,
+    "tags": [
+      "clothing",
+      "closet",
+      "hanger",
+      "bedroom",
+      "household-200",
+      "cute-cozy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  },
+  "materials": {
+    "blush_fabric": {
+      "roughness": 0.82,
+      "base_color": [
+        0.854993,
+        0.287441,
+        0.304987,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "butter_yellow": {
+      "roughness": 0.7,
+      "base_color": [
+        0.775822,
+        0.502886,
+        0.109462,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "sage_paint": {
+      "roughness": 0.66,
+      "base_color": [
+        0.187821,
+        0.300544,
+        0.147027,
+        1.0
+      ],
+      "metallic": 0.0
+    },
+    "warm_wood": {
+      "roughness": 0.5,
+      "base_color": [
+        0.658375,
+        0.323143,
+        0.144128,
+        1.0
+      ],
+      "metallic": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.2408,
+          0.025,
+          0.0264
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.0132
+      ],
+      "material": "warm_wood",
+      "bevel": 0.003,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "stem",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.0344,
+          0.003,
+          0.22
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.11
+      ],
+      "material": "warm_wood",
+      "bevel": 0.0004,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "crossbar",
+      "primitive": "box",
+      "dimensions": {
+        "size": [
+          0.43,
+          0.005,
+          0.0198
+        ]
+      },
+      "location": [
+        0,
+        0,
+        0.1496
+      ],
+      "material": "sage_paint",
+      "bevel": 0.0006,
+      "bevel_segments": 3,
+      "smooth": false
+    },
+    {
+      "name": "hook_left",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.0015
+      },
+      "location": [
+        -0.1634,
+        0,
+        0.1584
+      ],
+      "material": "blush_fabric",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    },
+    {
+      "name": "hook_right",
+      "primitive": "sphere",
+      "dimensions": {
+        "radius": 0.0015
+      },
+      "location": [
+        0.1634,
+        0,
+        0.1584
+      ],
+      "material": "butter_yellow",
+      "segments": 24,
+      "ring_count": 12,
+      "smooth": true
+    }
+  ],
+  "validation": {
+    "bounds_tolerance_m": 0.004,
+    "bounds_relative_tolerance": 0.03
+  }
+}

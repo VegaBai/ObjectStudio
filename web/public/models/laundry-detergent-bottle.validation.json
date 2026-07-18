@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-07-17T07:14:50.944116+00:00",
+  "input": "work/collection-stage/20260717T071056485Z/127-laundry-detergent-bottle/models/laundry-detergent-bottle.glb",
+  "sourceSpec": "designs/household-200/specs/laundry-detergent-bottle.json",
+  "blenderVersion": "5.2.0 LTS",
+  "minimumBlenderVersion": "5.2.0",
+  "passed": true,
+  "container": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 58044,
+    "assetVersion": "2.0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "sceneCount": 1,
+    "nodeCount": 5,
+    "meshCount": 4,
+    "materialCount": 3
+  },
+  "geometry": {
+    "meshCount": 4,
+    "vertexCount": 1435,
+    "polygonCount": 1668,
+    "materialCount": 3,
+    "materials": [
+      "butter_yellow",
+      "sage_paint",
+      "soft_white"
+    ],
+    "bounds": {
+      "min": [
+        -0.07999999821186066,
+        -0.054999999701976776,
+        0.0
+      ],
+      "max": [
+        0.08000001311302185,
+        0.05500000715255737,
+        0.30000001192092896
+      ],
+      "size": [
+        0.1600000113248825,
+        0.11000000685453415,
+        0.30000001192092896
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "bounds.width",
+      "passed": true,
+      "expected": 0.16,
+      "actual": 0.1600000113248825,
+      "tolerance": 0.0048
+    },
+    {
+      "name": "bounds.depth",
+      "passed": true,
+      "expected": 0.11,
+      "actual": 0.11000000685453415,
+      "tolerance": 0.004
+    },
+    {
+      "name": "bounds.height",
+      "passed": true,
+      "expected": 0.3,
+      "actual": 0.30000001192092896,
+      "tolerance": 0.009
+    },
+    {
+      "name": "origin.ground",
+      "passed": true,
+      "expected": 0.0,
+      "actual": 0.0,
+      "tolerance": 0.004
+    }
+  ],
+  "errors": []
+}

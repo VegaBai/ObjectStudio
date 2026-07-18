@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "kids-room-wall-mobile",
+  "name": "Kids Wall Mobile",
+  "description": "Kids Wall Mobile (墙面挂饰) in the ObjectStudio cute and cozy dollhouse style.",
+  "version": "1.0.0",
+  "generatedAt": "2026-07-17T07:16:18.270532+00:00",
+  "generator": "pipeline/blender/build_model.py",
+  "sourceSpec": "designs/household-200/specs/kids-room-wall-mobile.json",
+  "blender": {
+    "version": "5.2.0 LTS",
+    "versionTuple": [
+      5,
+      2,
+      0
+    ],
+    "minimumSupportedVersion": "5.2.0"
+  },
+  "artifacts": {
+    "glb": "kids-room-wall-mobile.glb",
+    "blend": null,
+    "sha256": "60398fd128a84e98da9f3b71c3400f7186958987883896a21a4dcc1675f34c47",
+    "bytes": 98420
+  },
+  "geometry": {
+    "meshCount": 7,
+    "vertexCount": 1182,
+    "polygonCount": 1256,
+    "materialCount": 4,
+    "bounds": {
+      "min": [
+        -0.25,
+        -0.03999999165534973,
+        0.0
+      ],
+      "max": [
+        0.25,
+        0.04000000283122063,
+        0.6200000047683716
+      ],
+      "size": [
+        0.5,
+        0.07999999448657036,
+        0.6200000047683716
+      ]
+    },
+    "expectedDimensions": {
+      "width": 0.5,
+      "depth": 0.08,
+      "height": 0.62
+    }
+  },
+  "metadata": {
+    "category": "decor",
+    "room": "kids-room",
+    "archetype": "toy",
+    "sourceArchetype": "toy",
+    "nameZh": "墙面挂饰",
+    "styleVariant": "playful-color-block",
+    "complexity": "high",
+    "priority": 4,
+    "tags": [
+      "decor",
+      "hanging",
+      "children",
+      "kids-room",
+      "household-200",
+      "cute-cozy",
+      "toy"
+    ],
+    "version": "1.0.0",
+    "designer": "Codex household collection pipeline",
+    "design_notes": "Rounded toy-house proportions, warm wood, soft textiles, and muted candy colors derived from the supplied reference image."
+  }
+}
